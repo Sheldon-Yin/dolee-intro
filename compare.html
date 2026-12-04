@@ -6,6 +6,7 @@
 <base href="/intro/">
 <title>独立摄影师线上作品集怎么选：自建网站 vs 入驻平台 vs 小程序工具 - 独立小铺</title>
 <meta name="description" content="给独立摄影师、化妆师的承接门面选型对比：自建网站、入驻接单平台、小程序工具三条路的成本、技术门槛、客户触达、预约闭环与客户关系归属，只讲事实，帮你按自己的获客方式选。">
+<meta name="keywords" content="摄影师作品集怎么选,自建网站对比,接单平台对比,小程序工具,独立摄影师获客,作品集选型">
 <link rel="canonical" href="https://dolee.cn/intro/compare.html">
 <meta property="og:url" content="https://dolee.cn/intro/compare.html">
 <meta property="og:title" content="独立摄影师线上作品集怎么选：三条路客观对比">
@@ -42,10 +43,13 @@ s.parentNode.insertBefore(el, s);
   .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
   a { color: inherit; text-decoration: none; }
   header.site { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: rgba(255,255,255,.94); backdrop-filter: blur(8px); z-index: 10; }
-  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
   .brand { font-weight: 700; letter-spacing: .5px; }
-  nav.top { display: flex; gap: 22px; font-size: 14px; color: var(--sub); }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
   nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
   .hero { padding: 72px 0 48px; }
   .kicker { font-size: 13px; color: var(--green); font-weight: 600; letter-spacing: 1px; margin-bottom: 14px; }
   h1 { font-size: 30px; line-height: 1.45; font-weight: 700; max-width: 720px; }
@@ -89,13 +93,12 @@ s.parentNode.insertBefore(el, s);
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="https://dolee.cn/intro/">独立小铺</a>
+    <a class="brand" href="./">独立小铺</a>
     <nav class="top">
-      <a href="#paths">三条路</a>
-      <a href="#table">对比表</a>
-      <a href="#combo">拼凑组合</a>
-      <a href="#how">怎么选</a>
-      <a href="https://dolee.cn/intro/#faq">常见问题</a>
+      <a href="./">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html" class="active">选型对比</a>
       <a href="cases.html">真实案例</a>
       <a href="changelog.html">更新日志</a>
     </nav>
