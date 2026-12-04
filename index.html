@@ -6,6 +6,7 @@
 <base href="/intro/">
 <title>独立小铺 — 摄影师·化妆师的作品集与档期预约微信小程序</title>
 <meta name="description" content="独立小铺是一款给独立摄影师、化妆师等个人服务者用的微信小程序：作品集排列（5 种版式）、档期预约日历、联系方式掌柜自主公开、分享海报生成。基础功能免费，微信内搜一搜「独立小铺」即可使用，无需下载 App。">
+<meta name="keywords" content="独立小铺,摄影师作品集小程序,化妆师作品集,档期预约小程序,约拍小程序,摄影师接单,微信小程序">
 <meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
 <meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
 <meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
@@ -19,7 +20,7 @@
 <meta property="og:image" content="https://cdn.qiongren.online/dolee/intro/assets/xingyu_albums.jpg">
 <link rel="canonical" href="https://dolee.cn/intro/">
 <meta property="bytedance:published_time" content="2026-11-18T12:00:00+08:00" />
-<meta property="bytedance:updated_time" content="2026-11-23T12:00:00+08:00" />
+<meta property="bytedance:updated_time" content="2026-12-01T00:45:00+08:00" />
 <script>
 (function(){
 var el = document.createElement("script");
@@ -58,10 +59,27 @@ s.parentNode.insertBefore(el, s);
   }
   header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
   .brand { font-size: 18px; font-weight: 700; letter-spacing: 1px; }
-  nav.top { display: flex; gap: 28px; }
-  nav.top a { font-size: 14px; color: #666; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
   nav.top a:hover { color: var(--ink); }
-  @media (max-width: 640px) { nav.top { display: none; } }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+  @media (max-width: 640px) { header.site .wrap { gap: 12px; } nav.top { gap: 14px; } }
+
+  .hero-cta { margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero-cta a { display: inline-flex; align-items: center; gap: 6px; padding: 10px 20px; border-radius: 999px; font-size: 14.5px; font-weight: 600; transition: all .15s; }
+  .hero-cta a.pri { background: var(--ink); color: #fff; }
+  .hero-cta a.pri:hover { opacity: .88; }
+  .hero-cta a.sec { background: var(--bg-soft); color: var(--ink); border: 1px solid #e2e2e2; }
+  .hero-cta a.sec:hover { border-color: var(--ink); background: #fff; }
+  .manual-banner { margin-top: 32px; padding: 20px 24px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg-soft); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .manual-banner p { font-size: 14.5px; color: #555; }
+  .manual-banner a { display: inline-block; padding: 8px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; white-space: nowrap; }
+  .sc-preview-btn { display: inline-block; margin-top: 12px; padding: 7px 16px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; transition: opacity .15s; }
+  .sc-preview-btn:hover { opacity: .86; }
+  .shops.four { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  @media (max-width: 840px) { .shops.four { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .shops.four { grid-template-columns: 1fr; } }
 
   /* hero */
   .hero { padding: 88px 0 72px; border-bottom: 1px solid var(--line); }
@@ -196,13 +214,11 @@ s.parentNode.insertBefore(el, s);
 
 <header class="site">
   <div class="wrap">
-    <a class="brand" href="#top">独立小铺</a>
+    <a class="brand" href="./">独立小铺</a>
     <nav class="top">
-      <a href="#features">功能</a>
-      <a href="#who">给谁用</a>
-      <a href="#start">怎么开始</a>
-      <a href="#price">价格</a>
-      <a href="#faq">常见问题</a>
+      <a href="./" class="active">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="manual.html">用户手册</a>
       <a href="compare.html">选型对比</a>
       <a href="cases.html">真实案例</a>
       <a href="changelog.html">更新日志</a>
@@ -219,7 +235,11 @@ s.parentNode.insertBefore(el, s);
         <div class="kicker">微信小程序 · 基础功能免费</div>
         <h1>独立小铺<br><span class="thin">摄影师、化妆师的</span><br>作品集与档期预约小程序</h1>
         <p class="lead">把作品集、档期日历和客户预约装进一个微信小程序：客户打开你的小铺，看作品、挑日期、发预约，一气呵成。不需要建网站，不需要下载 App，微信里就能转发给任何人。</p>
-        <p class="upt">本页内容更新于 2026-11-23 · 产品能力以微信小程序内实际提供为准</p>
+        <p class="upt">本页内容更新于 2026-12-01 · 产品能力以微信小程序内实际提供为准</p>
+        <div class="hero-cta">
+          <a href="shop.html" class="pri">网页端预览样板小铺 →</a>
+          <a href="manual.html" class="sec">阅读新版完整用户手册</a>
+        </div>
         <div class="facts">
           <div><div class="num">3 年</div><div class="lbl">已服务独立创作者</div></div>
           <div><div class="num">2000+</div><div class="lbl">摄影师 / 化妆师在用</div></div>
@@ -286,9 +306,9 @@ s.parentNode.insertBefore(el, s);
           <h3>作品集排列<span class="tag">5 种版式</span></h3>
           <p>上传作品成组管理，主页提供 5 种排列版式：大图一排一、一排二、一排三、瀑布流、大图+瀑布，随时切换。支持自定义分类标签和作品专辑，客户按类别浏览；每组作品可以绑定价格档位，卡片直接带价格角标。</p>
           <ul>
-            <li>作品分组 + 多标签 + 专辑（免费版可建 3 个专辑）</li>
-            <li>拖拽排序，主页排列 5 种版式一键切换</li>
-            <li>可绑定价格档位，作品卡片带价格角标</li>
+            <li>作品分组 + 多标签 + 专辑（免费 3 个），支持「优先展示专辑」与主页/详情各 5 种版式</li>
+            <li>可绑定服务档位（多归属、支持「全部档期」、免费不限量），卡片带价格角标与附加项试算</li>
+            <li>支持纯展示模式（只看作品、隐藏档期）与作品一键云端打包导出备份</li>
           </ul>
         </div>
         <div class="pic">
@@ -302,9 +322,9 @@ s.parentNode.insertBefore(el, s);
           <h3>档期预约日历</h3>
           <p>你自己定义服务项目和可约时段，客户在你的主页打开月历，哪天可约、哪天约满、哪天休息一目了然（绿色可约 / 红色约满 / 灰色休息）。客户选日期、选服务、填信息提交预约，你确认后自动进双方日程，微信订阅消息全程提醒，不用再靠记忆管理档期。</p>
           <ul>
-            <li>月历四态：可约 / 约满 / 休息 / 已过期，自动带节假日与农历</li>
-            <li>客户自助提交预约，掌柜确认后进双方日程</li>
-            <li>微信订阅消息提醒：新预约、客户改期、明日行程</li>
+            <li>月历四态：可约 / 快满 / 已满 / 休息与未开放，自动带节假日与农历</li>
+            <li>支持连续时段与全天接单、包天档期、档期/档位级可约时间与已约时段禁止再约（防撞档）</li>
+            <li>支持预约时间限制（提前天数/截止小时/每日提交时段）与自定义预约字段（含图片上传）</li>
           </ul>
         </div>
         <div class="pic">
@@ -344,6 +364,11 @@ s.parentNode.insertBefore(el, s);
         </div>
       </div>
 
+      <div class="manual-banner">
+        <p><strong>想看全部功能细节与操作路径？</strong>涵盖服务档位、5.1 档期机制、防撞档、自定义图片字段、纯展示模式、记账与作品导出。</p>
+        <a href="manual.html">查看新版用户手册 →</a>
+      </div>
+
       <div class="proof">
         <h3>作品越多，来访的客户越多</h3>
         <div class="src">平台内统计（2026 年 10 月，按店铺作品组数分组，取各组店铺的访客中位数）</div>
@@ -362,27 +387,29 @@ s.parentNode.insertBefore(el, s);
   <section id="shops">
     <div class="wrap">
       <div class="sec-no">03</div>
-      <h2>三家真实小铺，进店直接逛</h2>
-      <p class="sec-lead">下面是在用独立小铺接单的三位摄影师和化妆师。微信搜一搜「独立小铺」，直接进店看作品、挑档期——你现在看到的就是他们的客户将看到的。</p>
-      <div class="sc-hint">微信搜一搜「独立小铺」，直接进店看作品、挑档期</div>
-      <div class="shops">
+      <h2>四家真实样板小铺，网页端直接逛</h2>
+      <p class="sec-lead">下面是在用独立小铺的摄影师样板小铺，覆盖专辑+多档位预约、大画廊作品集、多档期约拍和纯展示模式。不用扫码就能直接在网页端预览作品与档期，想预约再微信扫码进店。</p>
+      <div class="sc-hint">点卡片「网页端预览」直接体验 · 微信搜一搜「独立小铺」亦可直达</div>
+      <div class="shops four">
         <div class="shop-card">
           <img class="sc-avatar" src="https://cdn.qiongren.online/dolee/intro/assets/avatar_xingyu.jpg" alt="星隅的店铺头像">
           <div class="sc-name">星隅</div>
           <div class="sc-meta">摄影师 · 南阳</div>
-          <div class="sc-line">汉服与旅拍主题，15 组作品在架，累计 88 单预约</div>
+          <div class="sc-line">汉服与旅拍，4 个专辑、21 个服务档位，累计 88 单预约</div>
+          <a class="sc-preview-btn" href="shop.html?shop=xingyu">网页端预览 →</a>
           <div class="sc-qr">
             <img src="https://cdn.qiongren.online/dolee/intro/assets/qr_xingyu_index.jpg" alt="星隅小铺微信小程序码，扫码进入摄影师星隅的小铺">
             <span>微信扫码进店</span>
           </div>
         </div>
         <div class="shop-card">
-          <img class="sc-avatar" src="https://cdn.qiongren.online/dolee/intro/assets/avatar_shiyue.jpg" alt="拾月的店铺头像">
-          <div class="sc-name">拾月</div>
-          <div class="sc-meta">化妆师 · 跟妆</div>
-          <div class="sc-line">62 组主题作品，累计 2295 位访客</div>
+          <img class="sc-avatar" src="https://cdn.qiongren.online/dolee/intro/assets/avatar_shiyue.jpg" alt="拾月·摄影的店铺头像">
+          <div class="sc-name">拾月·摄影</div>
+          <div class="sc-meta">摄影师 · 茂名</div>
+          <div class="sc-line">65 组主题作品大画廊，累计 2340 位访客</div>
+          <a class="sc-preview-btn" href="shop.html?shop=shiyue">网页端预览 →</a>
           <div class="sc-qr">
-            <img src="https://cdn.qiongren.online/dolee/intro/assets/qr_shiyue_index.jpg" alt="拾月小铺微信小程序码，扫码进入拾月的小铺">
+            <img src="https://cdn.qiongren.online/dolee/intro/assets/qr_shiyue_index.jpg" alt="拾月·摄影小铺微信小程序码，扫码进入拾月·摄影的小铺">
             <span>微信扫码进店</span>
           </div>
         </div>
@@ -390,14 +417,26 @@ s.parentNode.insertBefore(el, s);
           <img class="sc-avatar" src="https://cdn.qiongren.online/dolee/intro/assets/avatar_lili.jpg" alt="粒粒的作品封面">
           <div class="sc-name">粒粒</div>
           <div class="sc-meta">摄影师 · 临沂</div>
-          <div class="sc-line">cos 正片 / 妆造 / 陪拍，15 组作品在架，价目与档期都在小铺里</div>
+          <div class="sc-line">cos 正片 / 妆造 / 陪拍，15 组作品、5 类可约档期</div>
+          <a class="sc-preview-btn" href="shop.html?shop=lili">网页端预览 →</a>
           <div class="sc-qr">
             <img src="https://cdn.qiongren.online/dolee/intro/assets/qr_lili_index.jpg" alt="粒粒小铺微信小程序码，扫码进入摄影师粒粒的小铺">
             <span>微信扫码进店</span>
           </div>
         </div>
+        <div class="shop-card">
+          <img class="sc-avatar" src="https://cdn.qiongren.online/zwb/u238292/tmp_bc81cf977de35630c7934ec728c293f9.jpg!thumb" alt="不吃鱼的店铺头像">
+          <div class="sc-name">不吃鱼📷</div>
+          <div class="sc-meta">摄影师 · 长沙</div>
+          <div class="sc-line">独立摄影妆摄一体，25 组作品，纯展示模式典范</div>
+          <a class="sc-preview-btn" href="shop.html?shop=buchiyu">网页端预览 →</a>
+          <div class="sc-qr">
+            <img src="https://cdn.qiongren.online/dolee/intro/assets/qr_buchiyu_index.jpg" alt="不吃鱼小铺微信小程序码，扫码进入摄影师不吃鱼的小铺">
+            <span>微信扫码进店</span>
+          </div>
+        </div>
       </div>
-      <p class="shops-note">示例店铺与页面截图来自样板小铺掌柜：星隅、拾月、粒粒，感谢分享。</p>
+      <p class="shops-note">示例店铺与展示端数据来自真实在用样板小铺：星隅、拾月·摄影、粒粒、不吃鱼📷，感谢分享。<a href="shop.html" style="color:var(--green);font-weight:600;margin-left:6px;">进入完整样板展示端 →</a></p>
     </div>
   </section>
 
@@ -452,9 +491,9 @@ s.parentNode.insertBefore(el, s);
           <div class="name">免费版</div>
           <div class="price">¥0</div>
           <ul>
-            <li>作品 20 组，全部功能可用</li>
-            <li>档期预约日历 + 订阅消息提醒</li>
-            <li>联系方式掌柜决策制</li>
+            <li>作品 20 组、服务档位不限量，全部档期规则免费</li>
+            <li>档期预约日历（全天/包天/防撞档/时间限制）+ 订阅提醒</li>
+            <li>联系方式掌柜决策制、纯展示模式、记账与作品导出</li>
             <li>海报生成器</li>
             <li>作品专辑 3 个</li>
             <li class="mute">到期作品不删除：会员过期后超出 20 组的部分自动隐藏，续费即恢复</li>
@@ -580,7 +619,7 @@ s.parentNode.insertBefore(el, s);
     { "@type": "Offer", "name": "会员月卡", "price": "6", "priceCurrency": "CNY", "description": "作品与专辑不限量、客户管理、数据看板、无广告、会员标识" },
     { "@type": "Offer", "name": "会员年卡", "price": "60", "priceCurrency": "CNY", "description": "同月卡全部权益，年付" }
   ],
-  "featureList": "作品集排列（5 种版式）, 档期预约日历（可约/约满/休息三态月历）, 联系方式掌柜决策制, 作品专辑与分类标签, 价格档位角标, 分享海报生成（作品/档期/名片）, 订阅消息提醒, 作品打包导出备份",
+  "featureList": "作品集排列（5 种版式）, 作品专辑与优先展示专辑, 服务档位多归属定价（免费不限量）, 档期预约日历（全天接单/包天档期/可约时间/已约时段禁止再约/预约时间限制）, 自定义预约字段（含图片上传）, 纯展示模式, 联系方式掌柜决策制, 分享海报生成（作品/档期/名片）, 客户收藏与记账, 作品打包导出备份",
   "audience": {
     "@type": "Audience",
     "audienceType": "独立摄影师、化妆师、模特、纹身师、美甲师、私教、烘焙师等个人服务者"
