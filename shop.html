@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<base href="/intro/">
+<title>样板小铺在线预览：真实摄影师·化妆师小铺网页端体验 - 独立小铺</title>
+<meta name="description" content="在网页端直接预览独立小铺真实样板小铺：星隅、拾月·摄影、粒粒、不吃鱼。浏览 5 种作品集版式、主题专辑、服务档位定价与档期预约月历，扫码即可进入微信小程序预约。">
+<meta name="keywords" content="样板小铺,摄影师作品集案例,小程序在线预览,约拍档期月历,独立小铺样板店,作品集版式">
+<meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
+<meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
+<meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
+<meta name="sogou_site_verification" content="YC4y5Bygz6" />
+<meta name="bytedance-verification-code" content="j06SZm6KgNVeCYGxeBsI" />
+<meta property="og:title" content="样板小铺在线预览 - 独立小铺">
+<meta property="og:description" content="不用扫码就能先逛真实样板小铺：作品集 5 种版式、专辑、服务档位定价与真实档期月历，桌面端和手机端自适应预览。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dolee.cn/intro/shop.html">
+<meta property="og:image" content="https://cdn.qiongren.online/dolee/intro/assets/xingyu_albums.jpg">
+<link rel="canonical" href="https://dolee.cn/intro/shop.html">
+<meta property="bytedance:published_time" content="2026-12-01T00:30:00+08:00" />
+<meta property="bytedance:updated_time" content="2026-12-01T00:30:00+08:00" />
+<script>
+(function(){
+var el = document.createElement("script");
+el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?2401c34b88de4d38d136eea7a81daecaef91cdb255ad969a2ef5c715d5ed5baecaf7cd753709c168f20e6a2e9019123fd11e31a222d3a2fe01ad05c6b8f519b2";
+el.id = "ttzz";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(el, s);
+})(window)
+</script>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #888;
+    --weak: #b5b5b5;
+    --line: #efefef;
+    --green: #07C160;
+    --green-soft: rgba(7,193,96,.09);
+    --red: #D10706;
+    --orange: #ffa500;
+    --gold: #b8860b;
+    --bg: #ffffff;
+    --bg-soft: #f7f8fa;
+    --bg-page: #f5f6f8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: var(--bg-page);
+    font-size: 15px;
+    line-height: 1.65;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+  img { display: block; max-width: 100%; }
+
+  /* 官网顶栏 */
+  header.site {
+    position: sticky; top: 0; z-index: 40;
+    background: rgba(255,255,255,.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap {
+    max-width: 1080px; margin: 0 auto; padding: 0 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 54px; gap: 16px;
+  }
+  .brand { font-size: 17px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; flex: none; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+
+  /* 顶部店铺切换条 */
+  .switcher-bar {
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    max-width: 100%; overflow: hidden;
+  }
+  .switcher-inner {
+    max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    width: 100%;
+  }
+  .switcher-left { display: flex; align-items: center; gap: 10px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; padding: 2px 0; }
+  .switcher-left::-webkit-scrollbar { display: none; }
+  .shop-pill {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 7px 14px 7px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--bg-soft);
+    transition: all .18s ease;
+    flex: none;
+    text-align: left;
+  }
+  .shop-pill:hover { border-color: #d0d0d0; background: #fff; }
+  .shop-pill.active {
+    background: var(--ink); color: #fff; border-color: var(--ink);
+    box-shadow: 0 4px 12px rgba(0,0,0,.12);
+  }
+  .shop-pill img { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: #eee; flex: none; }
+  .shop-pill .sp-name { font-size: 13px; font-weight: 600; line-height: 1.25; }
+  .shop-pill .sp-tag { font-size: 11px; color: var(--sub); line-height: 1.25; margin-top: 1px; }
+  .shop-pill.active .sp-tag { color: rgba(255,255,255,.72); }
+
+  .view-toggle {
+    display: inline-flex; background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: 8px; padding: 3px; flex: none;
+  }
+  .view-toggle button {
+    font-size: 12px; color: #666; padding: 5px 11px; border-radius: 6px; transition: all .15s;
+  }
+  .view-toggle button.active { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  @media (max-width: 760px) { .view-toggle { display: none; } }
+
+  /* 舞台容器（宽屏 vs 手机预览模式） */
+  .stage {
+    max-width: 1080px; margin: 22px auto 48px; padding: 0 20px;
+    transition: max-width .25s ease;
+  }
+  .app-shell {
+    background: #fff;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    box-shadow: 0 10px 34px rgba(0,0,0,.04);
+    overflow: hidden;
+    min-height: 680px;
+    position: relative;
+  }
+  .phone-status { display: none; }
+
+  /* 桌面手机仿真框 */
+  body.mode-phone .stage { max-width: 440px; }
+  body.mode-phone .app-shell {
+    border-radius: 36px;
+    border: 8px solid #1e1e1e;
+    box-shadow: 0 24px 64px rgba(0,0,0,.16);
+    padding-bottom: 62px;
+  }
+  body.mode-phone .phone-status {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 22px 6px; font-size: 12px; font-weight: 600; color: var(--ink);
+    background: #fff;
+  }
+  body.mode-phone .phone-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    border: 1px solid #e5e5e5; border-radius: 999px; padding: 2px 10px; font-size: 11px; color: #666; font-weight: 500;
+  }
+
+  /* 小铺头部名片 */
+  .shop-head {
+    padding: 28px 30px 20px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+  }
+  .sh-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  .sh-id { display: flex; align-items: center; gap: 16px; min-width: 0; flex: 1; }
+  .sh-avatar {
+    width: 68px; height: 68px; border-radius: 50%; object-fit: cover;
+    border: 1px solid var(--line); background: var(--bg-soft); flex: none;
+  }
+  .sh-info { min-width: 0; flex: 1; }
+  .sh-name-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .sh-name { font-size: 22px; font-weight: 700; line-height: 1.3; }
+  .badge-featured {
+    display: inline-flex; align-items: center; gap: 3px;
+    background: var(--gold); color: #fff; font-size: 11px; font-weight: 600;
+    padding: 2px 8px; border-radius: 999px; line-height: 1.4; white-space: nowrap;
+  }
+  .badge-display {
+    display: inline-flex; align-items: center;
+    background: var(--bg-soft); color: #666; border: 1px solid #e4e4e4;
+    font-size: 11px; padding: 1px 8px; border-radius: 999px; white-space: nowrap;
+  }
+  .sh-meta { font-size: 13px; color: var(--sub); margin-top: 4px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .sh-stats { display: flex; gap: 16px; margin-top: 8px; flex-wrap: wrap; }
+  .sh-stat { font-size: 13px; color: #666; }
+  .sh-stat b { font-family: Georgia, serif; font-size: 16px; color: var(--ink); margin-right: 3px; }
+  .sh-actions { display: flex; gap: 10px; align-items: center; flex: none; }
+  .btn-primary {
+    background: var(--green); color: #fff; font-size: 14px; font-weight: 600;
+    padding: 9px 20px; border-radius: 999px; transition: opacity .15s; white-space: nowrap;
+  }
+  .btn-primary:hover { opacity: .9; }
+  .btn-ghost {
+    background: var(--bg-soft); color: var(--ink); border: 1px solid #e6e6e6;
+    font-size: 14px; font-weight: 500; padding: 8px 16px; border-radius: 999px; white-space: nowrap;
+  }
+  .btn-ghost:hover { border-color: #ccc; background: #fff; }
+  .sh-bio {
+    margin-top: 14px; font-size: 13.5px; color: #555; line-height: 1.75;
+    white-space: pre-line; max-width: 760px;
+  }
+  .sh-bio.clamped {
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .sh-bio-toggle { font-size: 12px; color: #576b95; margin-top: 4px; display: inline-block; }
+
+  /* 主 Tab 栏（宽屏在头部下方，手机/手机模式在底部吸底） */
+  .tabs-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 30px; border-bottom: 1px solid var(--line); background: #fff;
+    position: sticky; top: 54px; z-index: 20;
+  }
+  .tabs-nav { display: flex; gap: 28px; }
+  .tab-btn {
+    padding: 13px 2px; font-size: 15px; color: #666; position: relative; font-weight: 500;
+  }
+  .tab-btn.active { color: var(--ink); font-weight: 700; }
+  .tab-btn.active::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 0;
+    height: 2.5px; background: var(--ink); border-radius: 2px;
+  }
+  .tab-tip { font-size: 12px; color: var(--weak); }
+
+  /* 底部原生 Tab 栏（仅手机或 mode-phone 出现） */
+  .bottom-tabs { display: none; }
+  body.mode-phone .tabs-bar { display: none; }
+  body.mode-phone .bottom-tabs {
+    display: flex; position: absolute; left: 0; right: 0; bottom: 0; height: 56px;
+    background: rgba(255,255,255,.96); backdrop-filter: blur(8px);
+    border-top: 1px solid var(--line); z-index: 25;
+  }
+  .btab {
+    flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 11px; color: #888; gap: 2px;
+  }
+  .btab svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; }
+  .btab.active { color: var(--ink); font-weight: 600; }
+
+  /* 面板主内容 */
+  .panel { padding: 22px 30px 34px; }
+
+  /* 作品集控制栏 */
+  .works-toolbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    flex-wrap: wrap; margin-bottom: 16px;
+  }
+  .seg-ctrl {
+    display: inline-flex; background: var(--bg-soft); border: 1px solid var(--line);
+    border-radius: 999px; padding: 3px;
+  }
+  .seg-ctrl button {
+    font-size: 13px; color: #666; padding: 5px 15px; border-radius: 999px; transition: all .15s;
+  }
+  .seg-ctrl button.active { background: var(--ink); color: #fff; font-weight: 600; }
+  .album-first-note { font-size: 12px; color: var(--sub); margin-left: 8px; }
+
+  .layout-switcher {
+    display: inline-flex; align-items: center; gap: 4px;
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 8px; padding: 3px;
+  }
+  .layout-switcher span { font-size: 11px; color: var(--sub); padding: 0 6px; }
+  .layout-switcher button {
+    font-size: 12px; color: #666; padding: 4px 8px; border-radius: 6px;
+  }
+  .layout-switcher button.active { background: #fff; color: var(--ink); font-weight: 600; box-shadow: 0 1px 2px rgba(0,0,0,.07); }
+
+  /* 标签栏 */
+  .tag-chips {
+    display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+    padding-bottom: 14px; margin-bottom: 4px;
+  }
+  .tag-chips::-webkit-scrollbar { display: none; }
+  .tag-chip {
+    flex: none; font-size: 13px; color: #555; background: var(--bg-soft);
+    border: 1px solid transparent; border-radius: 999px; padding: 5px 14px;
+    transition: all .15s;
+  }
+  .tag-chip:hover { border-color: #dcdcdc; }
+  .tag-chip.active { background: var(--ink); color: #fff; font-weight: 600; }
+
+  /* 作品集 5 种版式 */
+  .works-grid { display: grid; gap: 14px; }
+  .works-grid.layout-waterfall2 {
+    display: block; column-count: 3; column-gap: 14px;
+  }
+  .works-grid.layout-waterfall2 .wcard { break-inside: avoid; margin-bottom: 14px; }
+  .works-grid.layout-grid2 { grid-template-columns: repeat(3, 1fr); }
+  .works-grid.layout-grid3 { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .works-grid.layout-one_big { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .works-grid.layout-art_mix { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .works-grid.layout-art_mix .wcard:first-child { grid-column: 1 / -1; }
+  .works-grid.layout-art_mix .wcard:first-child .wcard-img-wrap { aspect-ratio: 16 / 9; }
+
+  /* 手机模式下的版式列数还原小程序真机 */
+  body.mode-phone .works-grid.layout-waterfall2 { column-count: 2; column-gap: 8px; }
+  body.mode-phone .works-grid.layout-waterfall2 .wcard { margin-bottom: 8px; }
+  body.mode-phone .works-grid.layout-grid2 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  body.mode-phone .works-grid.layout-grid3 { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  body.mode-phone .works-grid.layout-one_big { grid-template-columns: 1fr; gap: 12px; }
+  body.mode-phone .works-grid.layout-art_mix { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  body.mode-phone .works-grid.layout-art_mix .wcard:first-child .wcard-img-wrap { aspect-ratio: 4 / 3; }
+
+  .wcard {
+    position: relative; border-radius: 12px; overflow: hidden;
+    background: #f2f3f5; cursor: pointer;
+    border: 1px solid rgba(0,0,0,.04);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .wcard:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+  .wcard-img-wrap { position: relative; width: 100%; overflow: hidden; background: #eee; }
+  .layout-grid2 .wcard-img-wrap { aspect-ratio: 3 / 4; }
+  .layout-grid3 .wcard-img-wrap { aspect-ratio: 1 / 1; }
+  .layout-one_big .wcard-img-wrap { aspect-ratio: 4 / 3; }
+  .layout-art_mix .wcard-img-wrap { aspect-ratio: 3 / 4; }
+  .layout-waterfall2 .wcard-img-wrap img { width: 100%; height: auto; object-fit: cover; }
+  .wcard-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+
+  .wcard-top-badge {
+    position: absolute; top: 8px; left: 8px;
+    background: var(--orange); color: #fff; font-size: 10px; font-weight: 600;
+    padding: 2px 7px; border-radius: 4px;
+  }
+  .wcard-cnt {
+    position: absolute; top: 8px; right: 8px;
+    background: rgba(0,0,0,.48); color: #fff; font-size: 11px;
+    padding: 1px 7px; border-radius: 999px; backdrop-filter: blur(4px);
+  }
+  .wcard-overlay {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 28px 11px 10px;
+    background: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.62) 100%);
+    color: #fff;
+  }
+  .wcard-desc {
+    font-size: 11px; color: rgba(255,255,255,.84);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    margin-bottom: 2px;
+  }
+  .wcard-foot { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+  .wcard-title {
+    font-size: 13.5px; font-weight: 600; color: #fff;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0;
+  }
+  .wcard-price {
+    font-family: Georgia, serif; font-size: 13px; font-weight: 700; color: #fff;
+    background: rgba(0,0,0,.45); padding: 1px 6px; border-radius: 4px; white-space: nowrap; flex: none;
+  }
+
+  /* 专辑双栏视图 */
+  .album-split { display: flex; gap: 20px; align-items: flex-start; }
+  .album-sidebar {
+    width: 210px; flex: none; display: flex; flex-direction: column; gap: 8px;
+    position: sticky; top: 116px;
+  }
+  .album-nav-item {
+    display: flex; align-items: center; gap: 10px; padding: 9px 10px;
+    border-radius: 10px; border: 1px solid var(--line); background: #fff;
+    text-align: left; transition: all .15s;
+  }
+  .album-nav-item:hover { border-color: #d0d0d0; }
+  .album-nav-item.active { border-color: var(--ink); background: var(--bg-soft); }
+  .album-nav-item img { width: 42px; height: 42px; border-radius: 6px; object-fit: cover; flex: none; background: #eee; }
+  .album-nav-item .an-name { font-size: 13.5px; font-weight: 600; line-height: 1.3; }
+  .album-nav-item .an-cnt { font-size: 11.5px; color: var(--sub); margin-top: 2px; }
+  .album-content { flex: 1; min-width: 0; }
+  .album-head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+  .album-head h3 { font-size: 18px; font-weight: 700; }
+  .album-head span { font-size: 12.5px; color: var(--sub); }
+  .album-works-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .album-card {
+    border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff;
+    cursor: pointer; transition: transform .18s, box-shadow .18s;
+  }
+  .album-card:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0,0,0,.07); }
+  .album-card .ac-img { aspect-ratio: 3 / 4; position: relative; background: #eee; overflow: hidden; }
+  .album-card .ac-img img { width: 100%; height: 100%; object-fit: cover; }
+  .album-card .ac-body { padding: 10px 11px 11px; }
+  .album-card .ac-row { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; }
+  .album-card .ac-title { font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; }
+  .album-card .ac-price { font-family: Georgia, serif; font-size: 13px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .album-card .ac-desc { font-size: 12px; color: var(--sub); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  body.mode-phone .album-split { flex-direction: column; gap: 12px; }
+  body.mode-phone .album-sidebar { position: static; width: 100%; flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+  body.mode-phone .album-nav-item { flex: none; min-width: 148px; }
+  body.mode-phone .album-works-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+
+  /* 档期 Tab */
+  .cal-layout { display: grid; grid-template-columns: 380px 1fr; gap: 26px; align-items: start; }
+  body.mode-phone .cal-layout { grid-template-columns: 1fr; gap: 18px; }
+  .cal-box {
+    border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: #fff;
+  }
+  .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .cal-month-title { font-size: 17px; font-weight: 700; font-family: Georgia, serif; }
+  .cal-nav-btn {
+    width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line);
+    display: inline-flex; align-items: center; justify-content: center; color: #555;
+  }
+  .cal-nav-btn:disabled { opacity: .35; cursor: not-allowed; }
+  .cal-nav-btn:not(:disabled):hover { border-color: #ccc; color: var(--ink); }
+  .cal-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; font-size: 12px; color: var(--sub); margin-bottom: 8px; }
+  .cal-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+  .cal-cell {
+    aspect-ratio: 1 / 1; border-radius: 10px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 13.5px; position: relative; transition: all .14s;
+    border: 1.5px solid transparent;
+  }
+  .cal-cell.empty { pointer-events: none; }
+  .cal-cell.st-past { color: #ccc; cursor: default; }
+  .cal-cell.st-rest { color: #aaa; background: #fafafa; }
+  .cal-cell.st-available { color: var(--ink); background: var(--green-soft); font-weight: 600; }
+  .cal-cell.st-available:hover { border-color: var(--green); }
+  .cal-cell.st-busy { color: var(--ink); background: rgba(255,165,0,.11); font-weight: 600; }
+  .cal-cell.st-busy:hover { border-color: var(--orange); }
+  .cal-cell.st-full { color: var(--red); background: rgba(209,7,6,.07); }
+  .cal-cell.st-locked { color: #bbb; background: #fafafa; }
+  .cal-cell.selected { border-color: var(--ink) !important; box-shadow: 0 2px 8px rgba(0,0,0,.09); }
+  .cal-cell .cd-lbl { font-size: 10px; line-height: 1.1; margin-top: 2px; font-weight: 500; }
+  .st-available .cd-lbl { color: var(--green); }
+  .st-busy .cd-lbl { color: #d98200; }
+  .st-full .cd-lbl { color: var(--red); }
+  .st-rest .cd-lbl, .st-locked .cd-lbl { color: #bbb; }
+  .cal-legend {
+    display: flex; gap: 14px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px;
+    border-top: 1px solid var(--line); font-size: 12px; color: #666;
+  }
+  .cal-legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .dot-g { background: var(--green); }
+  .dot-o { background: var(--orange); }
+  .dot-r { background: var(--red); }
+  .dot-x { background: #ccc; }
+
+  .limit-banner {
+    margin-bottom: 16px; padding: 12px 15px; border-radius: 10px;
+    background: #fff9f0; border: 1px solid #f4dfb8; font-size: 13px; color: #7a5210;
+  }
+  .day-status-box {
+    margin-top: 12px; padding: 11px 14px; border-radius: 10px;
+    background: var(--bg-soft); font-size: 13px; color: #555;
+    display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  }
+
+  /* 档期与档位列表 */
+  .svc-list { display: flex; flex-direction: column; gap: 14px; }
+  .svc-card {
+    border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; background: #fff;
+  }
+  .svc-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .svc-title { display: flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 700; }
+  .svc-color { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .svc-meta { font-size: 12.5px; color: var(--sub); margin-top: 5px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .svc-desc { font-size: 13px; color: #666; margin-top: 8px; }
+  .tier-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+  body.mode-phone .tier-grid { grid-template-columns: 1fr; }
+  .tier-mini {
+    border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px;
+    background: var(--bg-soft);
+  }
+  .tier-mini-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .tier-mini-name { font-size: 14px; font-weight: 700; }
+  .tier-mini-price { font-family: Georgia, serif; font-size: 16px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .tier-mini-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .tier-mini-tags span {
+    font-size: 11px; color: #555; background: #fff; border: 1px solid #e8e8e8;
+    padding: 1px 7px; border-radius: 4px;
+  }
+  .tier-mini-specs { font-size: 12px; color: #666; margin-top: 6px; }
+  .tier-mini-wt { font-size: 11.5px; color: var(--green); margin-top: 5px; }
+
+  .book-cta-card {
+    margin-top: 16px; padding: 18px 20px; border-radius: 14px;
+    background: var(--ink); color: #fff;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .book-cta-card h4 { font-size: 15px; font-weight: 700; }
+  .book-cta-card p { font-size: 12.5px; color: rgba(255,255,255,.72); margin-top: 2px; }
+  .book-cta-card .btn-primary { background: var(--green); }
+
+  /* 关于 TA Tab */
+  .about-sec { margin-bottom: 28px; }
+  .about-sec h3 { font-size: 16px; font-weight: 700; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
+  .featured-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+  body.mode-phone .featured-strip { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .feat-thumb {
+    aspect-ratio: 3 / 4; border-radius: 10px; overflow: hidden; position: relative;
+    cursor: pointer; background: #eee;
+  }
+  .feat-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .2s; }
+  .feat-thumb:hover img { transform: scale(1.04); }
+  .feat-thumb span {
+    position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 7px 6px;
+    background: linear-gradient(transparent, rgba(0,0,0,.62)); color: #fff;
+    font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .about-card {
+    border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: var(--bg-soft);
+    font-size: 14px; color: #444; white-space: pre-line; line-height: 1.85;
+  }
+  .contact-box {
+    border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px; background: #fff;
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  }
+  .contact-box h4 { font-size: 15px; font-weight: 700; }
+  .contact-box p { font-size: 13px; color: var(--sub); margin-top: 4px; max-width: 520px; }
+
+  /* 弹窗通用 */
+  .modal-mask {
+    position: fixed; inset: 0; z-index: 100;
+    background: rgba(0,0,0,.56); backdrop-filter: blur(4px);
+    display: none; align-items: center; justify-content: center; padding: 18px;
+  }
+  .modal-mask.open { display: flex; }
+
+  /* 作品详情弹窗 */
+  .work-dialog {
+    background: #fff; border-radius: 18px; width: 100%; max-width: 960px; max-height: 90vh;
+    display: grid; grid-template-columns: 1.25fr 1fr; overflow: hidden;
+    box-shadow: 0 24px 64px rgba(0,0,0,.25);
+  }
+  .wd-gallery {
+    background: #141414; overflow-y: auto; padding: 18px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .wd-gallery.d-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); align-content: start; gap: 8px; }
+  .wd-gallery.d-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); align-content: start; gap: 6px; }
+  .wd-gallery img {
+    width: 100%; border-radius: 8px; cursor: zoom-in; background: #222;
+  }
+  .wd-gallery.d-grid2 img, .wd-gallery.d-grid3 img { aspect-ratio: 3 / 4; object-fit: cover; }
+  .wd-info {
+    display: flex; flex-direction: column; max-height: 90vh; background: #fff;
+  }
+  .wd-head {
+    padding: 18px 22px 14px; border-bottom: 1px solid var(--line);
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  }
+  .wd-head h3 { font-size: 18px; font-weight: 700; line-height: 1.4; }
+  .wd-close {
+    width: 32px; height: 32px; border-radius: 50%; background: var(--bg-soft);
+    display: inline-flex; align-items: center; justify-content: center; font-size: 18px; color: #555; flex: none;
+  }
+  .wd-close:hover { background: #eaeaea; }
+  .wd-scroll { padding: 18px 22px; overflow-y: auto; flex: 1; }
+  .wd-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .wd-tags span { font-size: 12px; color: #666; background: var(--bg-soft); padding: 2px 9px; border-radius: 999px; }
+  .wd-desc { font-size: 14px; color: #555; white-space: pre-line; margin-bottom: 16px; line-height: 1.75; }
+
+  /* 详情内服务档位卡 */
+  .wd-tier {
+    border: 1px solid #e6e6e6; border-radius: 14px; padding: 16px; background: var(--bg-soft);
+  }
+  .wd-tier-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .wd-tier-label { font-size: 11px; color: var(--green); font-weight: 600; letter-spacing: .5px; }
+  .wd-tier-name { font-size: 16px; font-weight: 700; margin-top: 2px; }
+  .wd-tier-price { font-family: Georgia, serif; font-size: 24px; font-weight: 700; color: var(--ink); }
+  .wd-tier-items { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .wd-tier-items span { font-size: 12px; background: #fff; border: 1px solid #e8e8e8; padding: 3px 9px; border-radius: 6px; color: #444; }
+  .wd-tier-specs {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-top: 12px;
+    padding-top: 12px; border-top: 1px dashed #e2e2e2;
+  }
+  .wd-spec { font-size: 12.5px; color: #666; }
+  .wd-spec b { color: var(--ink); font-weight: 600; }
+  .wd-addons { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #e2e2e2; }
+  .wd-addons-title { font-size: 12px; color: var(--sub); margin-bottom: 8px; }
+  .addon-opt {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 7px 10px; border-radius: 8px; background: #fff; border: 1px solid #e8e8e8;
+    margin-bottom: 6px; font-size: 13px; cursor: pointer;
+  }
+  .addon-opt.checked { border-color: var(--green); background: var(--green-soft); }
+  .wd-est {
+    margin-top: 10px; font-size: 13px; color: #555; display: flex; justify-content: space-between; align-items: baseline;
+  }
+  .wd-est b { font-family: Georgia, serif; font-size: 18px; color: var(--ink); }
+  .wd-agree {
+    margin-top: 12px; padding-top: 10px; border-top: 1px dashed #e2e2e2;
+    font-size: 12px; color: #666; white-space: pre-line; line-height: 1.7;
+  }
+  .wd-foot {
+    padding: 14px 22px; border-top: 1px solid var(--line); background: #fff;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .wd-foot .hint { font-size: 12px; color: var(--sub); }
+
+  /* 灯箱 */
+  .lightbox {
+    position: fixed; inset: 0; z-index: 150; background: rgba(0,0,0,.94);
+    display: none; align-items: center; justify-content: center; flex-direction: column;
+  }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 92vw; max-height: 82vh; object-fit: contain; border-radius: 6px; }
+  .lb-bar {
+    position: fixed; top: 16px; left: 20px; right: 20px;
+    display: flex; justify-content: space-between; align-items: center; color: #fff; font-size: 14px;
+  }
+  .lb-nav {
+    position: fixed; top: 50%; transform: translateY(-50%);
+    width: 46px; height: 46px; border-radius: 50%;
+    background: rgba(255,255,255,.14); color: #fff; font-size: 22px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .lb-nav:hover { background: rgba(255,255,255,.26); }
+  .lb-prev { left: 18px; }
+  .lb-next { right: 18px; }
+
+  /* 扫码弹窗 */
+  .qr-dialog {
+    background: #fff; border-radius: 18px; width: 100%; max-width: 360px;
+    padding: 26px 24px 24px; text-align: center;
+    box-shadow: 0 20px 56px rgba(0,0,0,.22); position: relative;
+  }
+  .qr-dialog .wd-close { position: absolute; top: 14px; right: 14px; }
+  .qr-dialog h3 { font-size: 18px; font-weight: 700; margin-top: 4px; }
+  .qr-dialog .qr-sub { font-size: 13px; color: var(--sub); margin-top: 6px; }
+  .qr-dialog .qr-img {
+    width: 210px; height: 210px; margin: 18px auto 14px; border-radius: 12px;
+    border: 1px solid var(--line); padding: 8px; background: #fff;
+  }
+  .qr-dialog .qr-note { font-size: 12.5px; color: #666; line-height: 1.7; background: var(--bg-soft); border-radius: 10px; padding: 10px 12px; }
+
+  /* 页脚 */
+  footer.site { padding: 28px 20px 52px; text-align: center; }
+  footer.site .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 18px; }
+  footer.site .links { font-size: 13px; color: var(--sub); }
+  footer.site .links a { text-decoration: underline; text-underline-offset: 3px; }
+  footer.site .links .sep { margin: 0 10px; color: var(--weak); }
+  footer.site .cp { font-size: 12px; color: var(--weak); margin-top: 10px; }
+  .sync-meta { text-align: center; font-size: 12px; color: var(--weak); margin-top: 14px; }
+
+  /* 移动端自适应 */
+  @media (max-width: 820px) {
+    .cal-layout { grid-template-columns: 1fr; }
+    .work-dialog { grid-template-columns: 1fr; max-height: 92vh; overflow-y: auto; display: flex; flex-direction: column; }
+    .wd-gallery { max-height: 46vh; }
+    .wd-info { max-height: none; }
+    .album-split { flex-direction: column; }
+    .album-sidebar { position: static; width: 100%; flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+    .album-nav-item { flex: none; min-width: 150px; }
+    .album-works-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  }
+  @media (max-width: 640px) {
+    body { background: #fff; padding-bottom: 64px; }
+    .stage { margin: 0; padding: 0; }
+    .app-shell { border-radius: 0; border: none; box-shadow: none; min-height: calc(100vh - 140px); }
+    .shop-head { padding: 18px 16px 14px; }
+    .sh-avatar { width: 56px; height: 56px; }
+    .sh-name { font-size: 19px; }
+    .sh-actions { width: 100%; }
+    .sh-actions button { flex: 1; text-align: center; }
+    .tabs-bar { display: none; }
+    .bottom-tabs {
+      display: flex; position: fixed; left: 0; right: 0; bottom: 0;
+      height: calc(56px + env(safe-area-inset-bottom));
+      padding-bottom: env(safe-area-inset-bottom);
+      background: rgba(255,255,255,.96); backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line); z-index: 50;
+    }
+    .panel { padding: 14px 14px 24px; }
+    .works-grid.layout-waterfall2 { column-count: 2; column-gap: 8px; }
+    .works-grid.layout-waterfall2 .wcard { margin-bottom: 8px; }
+    .works-grid.layout-grid2 { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .works-grid.layout-grid3 { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .works-grid.layout-one_big { grid-template-columns: 1fr; gap: 12px; }
+    .works-grid.layout-art_mix { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .featured-strip { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .tier-grid { grid-template-columns: 1fr; }
+    .layout-switcher span { display: none; }
+  }
+</style>
+</head>
+<body>
+<noscript>
+  <div style="max-width:1080px;margin:16px auto 0;padding:12px 20px;background:#fff;border:1px solid #efefef;border-radius:12px;font-size:14px;line-height:1.8">
+    本展示端需要浏览器 JavaScript 支持。你也可以直接访问四家样板小铺的静态介绍页：
+    <a href="shop-xingyu.html" style="color:#07C160;font-weight:600">星隅（南阳）</a> ·
+    <a href="shop-shiyue.html" style="color:#07C160;font-weight:600">拾月·摄影（茂名）</a> ·
+    <a href="shop-lili.html" style="color:#07C160;font-weight:600">粒粒（临沂）</a> ·
+    <a href="shop-buchiyu.html" style="color:#07C160;font-weight:600">不吃鱼（长沙）</a>
+  </div>
+</noscript>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">独立小铺</a>
+    <nav class="top">
+      <a href="./">产品介绍</a>
+      <a href="shop.html" class="active">样板预览</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html">选型对比</a>
+      <a href="cases.html">真实案例</a>
+      <a href="changelog.html">更新日志</a>
+    </nav>
+  </div>
+</header>
+
+<div class="switcher-bar">
+  <div class="switcher-inner">
+    <div class="switcher-left" id="shopSwitcher" aria-label="切换样板小铺">
+      <span style="font-size:13px;color:#999;">正在加载真实样板小铺…</span>
+    </div>
+    <div class="view-toggle" id="viewToggle" title="在桌面端切换宽屏画廊或手机仿真预览">
+      <button type="button" data-mode="wide" class="active">宽屏画廊</button>
+      <button type="button" data-mode="phone">手机预览</button>
+    </div>
+  </div>
+</div>
+
+<main class="stage">
+  <div class="app-shell" id="appShell">
+    <div class="phone-status">
+      <span>9:41</span>
+      <span class="phone-pill">独立小铺 · 小程序预览</span>
+    </div>
+
+    <div id="shopHeader" class="shop-head"></div>
+
+    <div class="tabs-bar" id="desktopTabs">
+      <div class="tabs-nav" id="desktopTabsNav"></div>
+      <div class="tab-tip" id="tabTip">网页预览端 · 预约与联系请扫码进入微信小程序</div>
+    </div>
+
+    <div class="panel" id="panelBody">
+      <div style="padding:60px 0;text-align:center;color:#999;">正在载入真实样板小铺数据…</div>
+    </div>
+
+    <nav class="bottom-tabs" id="mobileTabs" aria-label="小铺导航"></nav>
+  </div>
+  <div class="sync-meta" id="syncMeta"></div>
+</main>
+
+<!-- 作品详情弹窗 -->
+<div class="modal-mask" id="workModal" role="dialog" aria-modal="true">
+  <div class="work-dialog" id="workDialog"></div>
+</div>
+
+<!-- 扫码弹窗 -->
+<div class="modal-mask" id="qrModal" role="dialog" aria-modal="true">
+  <div class="qr-dialog" id="qrDialog"></div>
+</div>
+
+<!-- 全屏灯箱 -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-bar">
+    <span id="lbCounter">1 / 1</span>
+    <button type="button" id="lbClose" style="color:#fff;font-size:26px;padding:4px 10px;">×</button>
+  </div>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev">‹</button>
+  <img id="lbImg" src="" alt="作品高清大图">
+  <button type="button" class="lb-nav lb-next" id="lbNext">›</button>
+</div>
+
+<footer class="site">
+  <div class="foot-rule"></div>
+  <div class="links">
+    <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank" rel="noopener">浙ICP备2023041446号-3</a>
+    <span class="sep">|</span>
+    <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33012702000538" rel="nofollow" target="_blank" rel="noopener">浙公网安备 33012702000538号</a>
+  </div>
+  <div class="cp">独立小铺 · 摄影师化妆师的作品集与档期预约微信小程序 · © 2026 杭州微铺科技</div>
+</footer>
+
+<script>
+(function(){
+  const state = {
+    data: null,
+    shop: null,
+    tab: 'works',           // works | calendar | about
+    worksMode: 'category',  // category | album
+    activeTag: '全部',
+    activeAlbumId: null,
+    layout: 'waterfall2',
+    calMonthIdx: 0,
+    selectedDate: null,
+    bioExpanded: false,
+    lbImages: [],
+    lbIndex: 0,
+    modalWork: null,
+    checkedAddons: new Set(),
+  };
+
+  const LAYOUTS = [
+    { id: 'waterfall2', label: '瀑布流' },
+    { id: 'grid2', label: '一排二' },
+    { id: 'grid3', label: '一排三' },
+    { id: 'one_big', label: '大图' },
+    { id: 'art_mix', label: '大图+瀑布' },
+  ];
+
+  function esc(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  function fmtPrice(tier) {
+    if (!tier || tier.price == null) return '';
+    const n = Number(tier.price);
+    const numStr = Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/\.?0+$/, '');
+    return '¥' + numStr + (tier.price_from ? '起' : '');
+  }
+
+  function todayStr() {
+    const d = new Date();
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, '0');
+    const day = String(d.getDate()).padStart(2, '0');
+    return `${y}-${m}-${day}`;
+  }
+
+  function selectShop(shop) {
+    state.shop = shop;
+    state.tab = 'works';
+    state.activeTag = '全部';
+    state.layout = shop.works_layout || 'waterfall2';
+    state.worksMode = (shop.album_first && shop.albums && shop.albums.length) ? 'album' : 'category';
+    state.activeAlbumId = (shop.albums && shop.albums.length) ? shop.albums[0].id : null;
+    state.calMonthIdx = 0;
+    state.selectedDate = null;
+    state.bioExpanded = false;
+
+    const url = new URL(window.location.href);
+    url.searchParams.set('shop', shop.slug);
+    url.searchParams.delete('id');
+    window.history.replaceState({}, '', url.toString());
+    document.title = `${shop.name}（${shop.career}）的小铺在线预览 - 独立小铺`;
+
+    renderAll();
+  }
+
+  function renderSwitcher() {
+    const el = document.getElementById('shopSwitcher');
+    el.innerHTML = state.data.shops.map(s => `
+      <button type="button" class="shop-pill ${state.shop && state.shop.id === s.id ? 'active' : ''}" data-shop-id="${s.id}">
+        <img src="${esc(s.avatar)}" alt="${esc(s.name)}">
+        <div>
+          <div class="sp-name">${esc(s.name)}</div>
+          <div class="sp-tag">${esc(s.tag)}</div>
+        </div>
+      </button>
+    `).join('');
+    el.querySelectorAll('.shop-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const s = state.data.shops.find(x => String(x.id) === btn.dataset.shopId);
+        if (s) selectShop(s);
+      });
+    });
+  }
+
+  function renderHeader() {
+    const s = state.shop;
+    const statsParts = [];
+    if (s.stats.worksOpen > 0) statsParts.push(`<span class="sh-stat"><b>${s.stats.worksOpen}</b>组作品</span>`);
+    if (s.stats.albumsCount > 0) statsParts.push(`<span class="sh-stat"><b>${s.stats.albumsCount}</b>个作品集</span>`);
+    if (!s.hide_calendar && s.stats.ordersTotal > 0) statsParts.push(`<span class="sh-stat"><b>${s.stats.ordersTotal}</b>单预约</span>`);
+    if (s.stats.visitors > 0) statsParts.push(`<span class="sh-stat"><b>${s.stats.visitors}</b>位访客</span>`);
+
+    const compactBio = s.desc ? s.desc.replace(/\n{2,}/g, ' · ').replace(/\n/g, ' ') : '';
+    const bioHtml = s.desc ? `
+      <div class="sh-bio ${state.bioExpanded ? '' : 'clamped'}" id="shopBio">${esc(state.bioExpanded ? s.desc : compactBio)}</div>
+      ${s.desc.length > 75 || s.desc.includes('\n') ? `<button type="button" class="sh-bio-toggle" id="bioToggle">${state.bioExpanded ? '收起简介' : '展开全部简介'}</button>` : ''}
+    ` : '';
+
+    document.getElementById('shopHeader').innerHTML = `
+      <div class="sh-top">
+        <div class="sh-id">
+          <img class="sh-avatar" src="${esc(s.avatar)}" alt="${esc(s.name)}的头像">
+          <div class="sh-info">
+            <div class="sh-name-row">
+              <span class="sh-name">${esc(s.name)}</span>
+              <span class="badge-featured">★ 平台精选</span>
+              ${s.hide_calendar ? '<span class="badge-display">纯展示模式</span>' : ''}
+            </div>
+            <div class="sh-meta">
+              <span>${esc(s.career)}${s.city ? ' · ' + esc(s.city) : ''}</span>
+              ${!s.hide_calendar && s.services.length ? `<span>可约 ${s.services.length} 类档期</span>` : ''}
+            </div>
+            <div class="sh-stats">${statsParts.join('')}</div>
+          </div>
+        </div>
+        <div class="sh-actions">
+          ${!s.hide_calendar
+            ? `<button type="button" class="btn-primary" id="btnHeadBook">微信扫码预约</button>
+               <button type="button" class="btn-ghost" id="btnHeadContact">联系 TA</button>`
+            : `<button type="button" class="btn-primary" id="btnHeadBook">微信扫码进店</button>`
+          }
+        </div>
+      </div>
+      ${bioHtml}
+    `;
+
+    const bioBtn = document.getElementById('bioToggle');
+    if (bioBtn) {
+      bioBtn.addEventListener('click', () => {
+        state.bioExpanded = !state.bioExpanded;
+        renderHeader();
+      });
+    }
+    const bookBtn = document.getElementById('btnHeadBook');
+    if (bookBtn) bookBtn.addEventListener('click', () => openQrModal(s.hide_calendar ? '微信扫码逛完整小铺' : `扫码预约「${s.name}」的档期`));
+    const contactBtn = document.getElementById('btnHeadContact');
+    if (contactBtn) contactBtn.addEventListener('click', () => openQrModal(`扫码向「${s.name}」申请联系方式`, '独立小铺保护掌柜隐私，微信号默认不公开。请在小程序内发起申请，掌柜同意后即可查看并复制。'));
+  }
+
+  function renderTabs() {
+    const s = state.shop;
+    const tabs = [
+      { id: 'works', label: '作品集', icon: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>' },
+    ];
+    if (!s.hide_calendar) {
+      tabs.push({ id: 'calendar', label: '档期', icon: '<rect x="3" y="4" width="18" height="17" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>' });
+    }
+    tabs.push({ id: 'about', label: '关于 TA', icon: '<circle cx="12" cy="8" r="4"/><path d="M4 20c1.6-3.8 5-5.5 8-5.5s6.4 1.7 8 5.5"/>' });
+
+    if (!tabs.some(t => t.id === state.tab)) state.tab = 'works';
+
+    document.getElementById('desktopTabsNav').innerHTML = tabs.map(t => `
+      <button type="button" class="tab-btn ${state.tab === t.id ? 'active' : ''}" data-tab="${t.id}">${t.label}</button>
+    `).join('');
+
+    document.getElementById('mobileTabs').innerHTML = tabs.map(t => `
+      <button type="button" class="btab ${state.tab === t.id ? 'active' : ''}" data-tab="${t.id}">
+        <svg viewBox="0 0 24 24">${t.icon}</svg>
+        <span>${t.label}</span>
+      </button>
+    `).join('');
+
+    document.querySelectorAll('[data-tab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.tab = btn.dataset.tab;
+        renderTabs();
+        renderPanel();
+      });
+    });
+  }
+
+  function renderPanel() {
+    if (state.tab === 'works') renderWorksTab();
+    else if (state.tab === 'calendar') renderCalendarTab();
+    else renderAboutTab();
+  }
+
+  function renderWorksTab() {
+    const s = state.shop;
+    const hasAlbums = s.albums && s.albums.length > 0;
+    const panel = document.getElementById('panelBody');
+
+    const toolbar = `
+      <div class="works-toolbar">
+        <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
+          ${hasAlbums ? `
+            <div class="seg-ctrl" id="modeSeg">
+              <button type="button" data-wmode="category" class="${state.worksMode === 'category' ? 'active' : ''}">分类浏览</button>
+              <button type="button" data-wmode="album" class="${state.worksMode === 'album' ? 'active' : ''}">作品集（${s.albums.length}）</button>
+            </div>
+            ${s.album_first && state.worksMode === 'album' ? '<span class="album-first-note">掌柜已开启「优先展示专辑」</span>' : ''}
+          ` : `<span style="font-size:13px;color:var(--sub);">共 ${s.works.length} 组公开作品</span>`}
+        </div>
+        ${state.worksMode === 'category' ? `
+          <div class="layout-switcher" id="layoutSw">
+            <span>版式体验</span>
+            ${LAYOUTS.map(l => `<button type="button" data-layout="${l.id}" class="${state.layout === l.id ? 'active' : ''}">${l.label}</button>`).join('')}
+          </div>
+        ` : ''}
+      </div>
+    `;
+
+    let bodyHtml = '';
+    if (state.worksMode === 'album' && hasAlbums) {
+      const curAlbum = s.albums.find(a => a.id === state.activeAlbumId) || s.albums[0];
+      const workMap = new Map(s.works.map(w => [w.id, w]));
+      const albumWorks = curAlbum.works.map(id => workMap.get(id)).filter(Boolean);
+
+      bodyHtml = `
+        <div class="album-split">
+          <div class="album-sidebar" id="albumSidebar">
+            ${s.albums.map(a => `
+              <button type="button" class="album-nav-item ${a.id === curAlbum.id ? 'active' : ''}" data-album-id="${a.id}">
+                <img src="${esc(a.cover)}" alt="${esc(a.name)}" loading="lazy">
+                <div style="min-width:0;">
+                  <div class="an-name">${esc(a.name)}</div>
+                  <div class="an-cnt">${a.workCount} 组作品</div>
+                </div>
+              </button>
+            `).join('')}
+          </div>
+          <div class="album-content">
+            <div class="album-head">
+              <h3>${esc(curAlbum.name)}</h3>
+              <span>${albumWorks.length} 组作品 · 点击卡片看高清大图与档位</span>
+            </div>
+            <div class="album-works-grid">
+              ${albumWorks.map(w => {
+                const p = fmtPrice(w.tier);
+                return `
+                  <article class="album-card" data-work-id="${w.id}">
+                    <div class="ac-img">
+                      <img src="${esc(w.cover)}" alt="${esc(w.title)}" loading="lazy">
+                      ${w.count > 1 ? `<span class="wcard-cnt">${w.count}图</span>` : ''}
+                    </div>
+                    <div class="ac-body">
+                      <div class="ac-row">
+                        <div class="ac-title">${esc(w.title)}</div>
+                        ${p ? `<div class="ac-price">${esc(p)}</div>` : ''}
+                      </div>
+                      ${w.desc ? `<div class="ac-desc">${esc(w.desc)}</div>` : ''}
+                    </div>
+                  </article>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    } else {
+      // 收集标签计数
+      const tagCounts = new Map();
+      s.works.forEach(w => (w.tags || []).forEach(t => tagCounts.set(t, (tagCounts.get(t) || 0) + 1)));
+      const tags = ['全部', ...Array.from(tagCounts.keys())];
+      if (!tags.includes(state.activeTag)) state.activeTag = '全部';
+
+      const filtered = state.activeTag === '全部'
+        ? s.works
+        : s.works.filter(w => (w.tags || []).includes(state.activeTag));
+
+      const chipsHtml = tags.length > 1 ? `
+        <div class="tag-chips" id="tagChips">
+          ${tags.map(t => `
+            <button type="button" class="tag-chip ${state.activeTag === t ? 'active' : ''}" data-tag="${esc(t)}">
+              ${esc(t)} ${t === '全部' ? s.works.length : tagCounts.get(t)}
+            </button>
+          `).join('')}
+        </div>
+      ` : '';
+
+      bodyHtml = `
+        ${chipsHtml}
+        <div class="works-grid layout-${esc(state.layout)}">
+          ${filtered.map(w => {
+            const p = fmtPrice(w.tier);
+            return `
+              <article class="wcard" data-work-id="${w.id}">
+                <div class="wcard-img-wrap">
+                  <img src="${esc(w.cover)}" alt="${esc(w.title)}" loading="lazy">
+                  ${w.is_top ? '<span class="wcard-top-badge">置顶</span>' : ''}
+                  ${w.count > 1 ? `<span class="wcard-cnt">${w.count}图</span>` : ''}
+                  <div class="wcard-overlay">
+                    ${w.desc ? `<div class="wcard-desc">${esc(w.desc)}</div>` : ''}
+                    <div class="wcard-foot">
+                      <div class="wcard-title">${esc(w.title)}</div>
+                      ${p ? `<span class="wcard-price">${esc(p)}</span>` : ''}
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    panel.innerHTML = toolbar + bodyHtml;
+
+    panel.querySelectorAll('[data-wmode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.worksMode = btn.dataset.wmode;
+        renderWorksTab();
+      });
+    });
+    panel.querySelectorAll('[data-layout]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.layout = btn.dataset.layout;
+        renderWorksTab();
+      });
+    });
+    panel.querySelectorAll('[data-tag]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.activeTag = btn.dataset.tag;
+        renderWorksTab();
+      });
+    });
+    panel.querySelectorAll('[data-album-id]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.activeAlbumId = Number(btn.dataset.albumId);
+        renderWorksTab();
+      });
+    });
+    panel.querySelectorAll('[data-work-id]').forEach(card => {
+      card.addEventListener('click', () => {
+        const w = s.works.find(x => String(x.id) === card.dataset.workId);
+        if (w) openWorkModal(w);
+      });
+    });
+  }
+
+  function renderCalendarTab() {
+    const s = state.shop;
+    const panel = document.getElementById('panelBody');
+    const months = s.calendar_months || [];
+    if (!months.length) {
+      panel.innerHTML = `<div style="padding:50px 0;text-align:center;color:var(--sub);">暂无公开档期月历，可扫码进入小程序查看实时档期。</div>`;
+      return;
+    }
+    const cur = months[state.calMonthIdx] || months[0];
+    const today = todayStr();
+    const firstDow = new Date(cur.year, cur.month - 1, 1).getDay();
+    const dayMap = new Map(cur.days.map(d => [d.date, d]));
+    const maxDate = s.book_limit && s.book_limit.maxDate ? s.book_limit.maxDate : null;
+
+    const statusLabel = { available: '可约', busy: '快满', full: '已满', rest: '休', locked: '未开放', past: '' };
+    let cells = '';
+    for (let i = 0; i < firstDow; i++) cells += '<div class="cal-cell empty"></div>';
+    cur.days.forEach(d => {
+      let st = d.status || 'rest';
+      if (d.date < today) st = 'past';
+      else if (maxDate && d.date > maxDate) st = 'locked';
+      const dayNum = Number(d.date.slice(8, 10));
+      const sel = state.selectedDate === d.date ? 'selected' : '';
+      const clickable = st !== 'past';
+      cells += `
+        <button type="button" class="cal-cell st-${st} ${sel}" ${clickable ? `data-cdate="${d.date}" data-cst="${st}"` : 'disabled'}>
+          <span>${dayNum}</span>
+          ${statusLabel[st] ? `<span class="cd-lbl">${statusLabel[st]}</span>` : ''}
+        </button>
+      `;
+    });
+
+    const selObj = state.selectedDate ? dayMap.get(state.selectedDate) : null;
+    let selHint = '点击上方绿色「可约」或橙色「快满」日期查看当天状态';
+    if (state.selectedDate && selObj) {
+      let st = selObj.date < today ? 'past' : (maxDate && selObj.date > maxDate ? 'locked' : selObj.status);
+      if (st === 'available') selHint = `${selObj.date}：当天可约（余 ${selObj.remain || 1} 档），扫码进小程序选时刻提交预约`;
+      else if (st === 'busy') selHint = `${selObj.date}：当天档期紧张（快满），建议尽早扫码预约`;
+      else if (st === 'full') selHint = `${selObj.date}：当天已约满，请挑选其他绿色日期`;
+      else if (st === 'locked') selHint = `${selObj.date}：超出掌柜「最多提前预约」范围，暂未开放`;
+      else selHint = `${selObj.date}：掌柜当天休息`;
+    }
+
+    const limitHtml = s.book_limit && s.book_limit.text ? `
+      <div class="limit-banner">
+        <strong>预约时间规则：</strong>${esc(s.book_limit.text)}
+        ${s.book_limit.note ? `<div style="margin-top:4px;opacity:.88;">掌柜提示：${esc(s.book_limit.note)}</div>` : ''}
+      </div>
+    ` : '';
+
+    const svcsHtml = s.services.map(svc => {
+      const tiersHtml = svc.tiers && svc.tiers.length ? `
+        <div class="tier-grid">
+          ${svc.tiers.map(t => {
+            const p = fmtPrice(t);
+            const specsTxt = (t.specs || []).map(sp => `${sp.label} ${sp.value}${sp.unit || ''}`).join(' · ');
+            return `
+              <div class="tier-mini">
+                <div class="tier-mini-head">
+                  <div class="tier-mini-name">${esc(t.name)}</div>
+                  ${p ? `<div class="tier-mini-price">${esc(p)}</div>` : ''}
+                </div>
+                ${t.items && t.items.length ? `<div class="tier-mini-tags">${t.items.map(it => `<span>${esc(it)}</span>`).join('')}</div>` : ''}
+                ${specsTxt ? `<div class="tier-mini-specs">${esc(specsTxt)}</div>` : ''}
+                ${t.valid_time_text ? `<div class="tier-mini-wt">可约时间：${esc(t.valid_time_text)}</div>` : ''}
+              </div>
+            `;
+          }).join('')}
+        </div>
+      ` : '';
+      return `
+        <div class="svc-card">
+          <div class="svc-head">
+            <div class="svc-title">
+              <span class="svc-color" style="background:${esc(svc.color)}"></span>
+              <span>${esc(svc.name)}</span>
+              ${svc.full_day ? '<span class="badge-display">包天档期</span>' : ''}
+            </div>
+            ${svc.price ? `<span style="font-family:Georgia,serif;font-weight:700;">¥${esc(svc.price)}</span>` : ''}
+          </div>
+          <div class="svc-meta">
+            <span>${esc(svc.days_text)}</span>
+            <span>每天 ${svc.counts_per_day} 单</span>
+            ${svc.duration_text ? `<span>${esc(svc.duration_text)}</span>` : ''}
+            ${svc.valid_time_text ? `<span>${esc(svc.valid_time_text)}</span>` : ''}
+          </div>
+          ${svc.desc ? `<div class="svc-desc">${esc(svc.desc)}</div>` : ''}
+          ${tiersHtml}
+        </div>
+      `;
+    }).join('');
+
+    panel.innerHTML = `
+      ${limitHtml}
+      <div class="cal-layout">
+        <div class="cal-box">
+          <div class="cal-head">
+            <button type="button" class="cal-nav-btn" id="calPrev" ${state.calMonthIdx <= 0 ? 'disabled' : ''}>‹</button>
+            <div class="cal-month-title">${cur.year} 年 ${cur.month} 月</div>
+            <button type="button" class="cal-nav-btn" id="calNext" ${state.calMonthIdx >= months.length - 1 ? 'disabled' : ''}>›</button>
+          </div>
+          <div class="cal-weekdays"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+          <div class="cal-days">${cells}</div>
+          <div class="cal-legend">
+            <span><i class="dot dot-g"></i>可约</span>
+            <span><i class="dot dot-o"></i>快满</span>
+            <span><i class="dot dot-r"></i>已满</span>
+            <span><i class="dot dot-x"></i>休息 / 未开放</span>
+          </div>
+          <div class="day-status-box">
+            <span>${esc(selHint)}</span>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:15px;font-weight:700;margin-bottom:12px;">可约档期与服务档位（${s.services.length}）</div>
+          <div class="svc-list">${svcsHtml || '<div style="color:var(--sub);font-size:14px;">掌柜暂未配置开放中的档期</div>'}</div>
+          <div class="book-cta-card">
+            <div>
+              <h4>看中日期和档位了吗？</h4>
+              <p>微信扫码进入「${esc(s.name)}」小程序，选开始时刻提交预约，双方微信订阅消息自动提醒。</p>
+            </div>
+            <button type="button" class="btn-primary" id="calCtaBtn">扫码预约档期</button>
+          </div>
+        </div>
+      </div>
+    `;
+
+    const prev = document.getElementById('calPrev');
+    const next = document.getElementById('calNext');
+    if (prev) prev.addEventListener('click', () => { state.calMonthIdx--; state.selectedDate = null; renderCalendarTab(); });
+    if (next) next.addEventListener('click', () => { state.calMonthIdx++; state.selectedDate = null; renderCalendarTab(); });
+    panel.querySelectorAll('[data-cdate]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.selectedDate = btn.dataset.cdate;
+        renderCalendarTab();
+      });
+    });
+    const cta = document.getElementById('calCtaBtn');
+    if (cta) cta.addEventListener('click', () => openQrModal(`扫码预约「${s.name}」的档期`, state.selectedDate ? `你在网页端选中了 ${state.selectedDate}，微信扫码进入小程序即可选具体开始时间并提交预约。` : ''));
+  }
+
+  function renderAboutTab() {
+    const s = state.shop;
+    const panel = document.getElementById('panelBody');
+    const workMap = new Map(s.works.map(w => [w.id, w]));
+    const featured = (s.featured_ids || []).map(id => workMap.get(id)).filter(Boolean);
+
+    panel.innerHTML = `
+      ${featured.length ? `
+        <div class="about-sec">
+          <h3><span>精选作品</span><span style="font-size:12px;color:var(--sub);font-weight:400;">点击看详情</span></h3>
+          <div class="featured-strip">
+            ${featured.map(w => `
+              <div class="feat-thumb" data-work-id="${w.id}">
+                <img src="${esc(w.cover)}" alt="${esc(w.title)}" loading="lazy">
+                <span>${esc(w.title)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : ''}
+
+      <div class="about-sec">
+        <h3>掌柜简介</h3>
+        <div class="about-card">${s.desc ? esc(s.desc) : `${esc(s.name)}（${esc(s.career)}${s.city ? ' · ' + esc(s.city) : ''}），欢迎在微信小程序「独立小铺」中浏览更多作品与档期。`}</div>
+      </div>
+
+      ${s.notice && s.notice.text ? `
+        <div class="about-sec">
+          <h3>店铺默认服务约定</h3>
+          <div class="about-card">${esc(s.notice.text)}</div>
+        </div>
+      ` : ''}
+
+      <div class="about-sec" style="margin-bottom:0;">
+        <h3>联系方式</h3>
+        <div class="contact-box">
+          <div>
+            <h4>联系方式掌柜决策制</h4>
+            <p>为防止骚扰，独立小铺网页预览端不公开微信号。如需联系「${esc(s.name)}」，请微信扫码进入小程序，在「关于 TA」页发起联系申请，掌柜同意后即可定向查看并一键复制。</p>
+          </div>
+          <button type="button" class="btn-primary" id="aboutContactBtn">扫码申请联系</button>
+        </div>
+      </div>
+    `;
+
+    panel.querySelectorAll('[data-work-id]').forEach(el => {
+      el.addEventListener('click', () => {
+        const w = workMap.get(Number(el.dataset.workId));
+        if (w) openWorkModal(w);
+      });
+    });
+    const cb = document.getElementById('aboutContactBtn');
+    if (cb) cb.addEventListener('click', () => openQrModal(`扫码联系「${s.name}」`, '在小程序内发起联系申请，掌柜同意后微信号定向公开、一键复制。'));
+  }
+
+  /* 作品详情弹窗 */
+  function openWorkModal(work) {
+    state.modalWork = work;
+    state.checkedAddons = new Set();
+    renderWorkModal();
+    document.getElementById('workModal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function renderWorkModal() {
+    const w = state.modalWork;
+    const s = state.shop;
+    const dClass = w.layout === 'grid2' ? 'd-grid2' : (w.layout === 'grid3' ? 'd-grid3' : '');
+
+    let tierHtml = '';
+    if (w.tier) {
+      const t = w.tier;
+      const basePrice = t.price != null ? Number(t.price) : null;
+      let addonSum = 0;
+      (t.addons || []).forEach((ad, idx) => {
+        if (state.checkedAddons.has(idx) && ad.price != null) addonSum += Number(ad.price);
+      });
+      const estTotal = basePrice != null ? (basePrice + addonSum) : null;
+
+      tierHtml = `
+        <div class="wd-tier">
+          <div class="wd-tier-top">
+            <div>
+              <div class="wd-tier-label">关联服务档位</div>
+              <div class="wd-tier-name">${esc(t.name)}</div>
+            </div>
+            ${fmtPrice(t) ? `<div class="wd-tier-price">${esc(fmtPrice(t))}</div>` : ''}
+          </div>
+          ${t.items && t.items.length ? `<div class="wd-tier-items">${t.items.map(it => `<span>${esc(it)}</span>`).join('')}</div>` : ''}
+          ${t.specs && t.specs.length ? `
+            <div class="wd-tier-specs">
+              ${t.specs.map(sp => `<div class="wd-spec">${esc(sp.label)}：<b>${esc(sp.value)}${esc(sp.unit || '')}</b></div>`).join('')}
+            </div>
+          ` : ''}
+          ${t.addons && t.addons.length ? `
+            <div class="wd-addons">
+              <div class="wd-addons-title">可选附加服务（点选体验预估合计）</div>
+              ${t.addons.map((ad, idx) => `
+                <div class="addon-opt ${state.checkedAddons.has(idx) ? 'checked' : ''}" data-addon-idx="${idx}">
+                  <span>${state.checkedAddons.has(idx) ? '☑ ' : '☐ '}${esc(ad.name)}</span>
+                  <span style="font-family:Georgia,serif;font-weight:600;">+¥${esc(ad.price)}${ad.unit ? '/' + esc(ad.unit) : ''}</span>
+                </div>
+              `).join('')}
+              ${estTotal != null ? `<div class="wd-est"><span>预估合计（以实际服务为准）</span><b>¥${Number.isInteger(estTotal) ? estTotal : estTotal.toFixed(2).replace(/\.?0+$/, '')}${t.price_from ? '起' : ''}</b></div>` : ''}
+            </div>
+          ` : ''}
+          ${t.agreement && t.agreement.text ? `<div class="wd-agree"><strong>档位补充约定：</strong>\n${esc(t.agreement.text)}</div>` : ''}
+        </div>
+      `;
+    }
+
+    document.getElementById('workDialog').innerHTML = `
+      <div class="wd-gallery ${dClass}" id="wdGallery">
+        ${w.images.map((src, idx) => `<img src="${esc(src)}" alt="${esc(w.title)} 第${idx + 1}张" data-lb-idx="${idx}" loading="lazy">`).join('')}
+      </div>
+      <div class="wd-info">
+        <div class="wd-head">
+          <div>
+            <h3>${esc(w.title)}</h3>
+            <div style="font-size:12px;color:var(--sub);margin-top:3px;">${esc(s.name)} · 共 ${w.images.length} 张大图（点图全屏查看）</div>
+          </div>
+          <button type="button" class="wd-close" id="wdCloseBtn" aria-label="关闭">×</button>
+        </div>
+        <div class="wd-scroll">
+          ${w.tags && w.tags.length ? `<div class="wd-tags">${w.tags.map(t => `<span>#${esc(t)}</span>`).join('')}</div>` : ''}
+          ${w.desc ? `<div class="wd-desc">${esc(w.desc)}</div>` : ''}
+          ${tierHtml || `
+            <div style="border:1px solid var(--line);border-radius:12px;padding:15px 16px;background:var(--bg-soft);">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <img src="${esc(s.avatar)}" alt="${esc(s.name)}" style="width:40px;height:40px;border-radius:50%;object-fit:cover;border:1px solid var(--line);">
+                <div>
+                  <div style="font-size:14px;font-weight:700;">${esc(s.name)} <span class="badge-featured" style="margin-left:4px;">★ 平台精选</span></div>
+                  <div style="font-size:12px;color:var(--sub);">${esc(s.career)}${s.city ? ' · ' + esc(s.city) : ''}</div>
+                </div>
+              </div>
+              <div style="font-size:13px;color:#666;margin-top:10px;line-height:1.7;">
+                ${s.hide_calendar
+                  ? '该小铺开启了纯展示模式，点击左侧任意图片可全屏高清浏览。'
+                  : '点击左侧任意图片可全屏高清浏览；想看同款可约日期或收藏这组作品，可微信扫码进入小程序。'}
+              </div>
+            </div>
+          `}
+        </div>
+        <div class="wd-foot">
+          <span class="hint">${s.hide_calendar ? '纯展示小铺 · 扫码看更多' : '微信扫码收藏或预约同款'}</span>
+          <button type="button" class="btn-primary" id="wdBookBtn">${s.hide_calendar ? '微信扫码进店' : '扫码预约同款'}</button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('wdCloseBtn').addEventListener('click', closeWorkModal);
+    document.getElementById('wdBookBtn').addEventListener('click', () => {
+      closeWorkModal();
+      openQrModal(s.hide_calendar ? `扫码进入「${s.name}」小铺` : `扫码预约「${w.title}」同款服务`);
+    });
+    document.querySelectorAll('[data-addon-idx]').forEach(el => {
+      el.addEventListener('click', () => {
+        const idx = Number(el.dataset.addonIdx);
+        if (state.checkedAddons.has(idx)) state.checkedAddons.delete(idx);
+        else state.checkedAddons.add(idx);
+        renderWorkModal();
+      });
+    });
+    document.querySelectorAll('[data-lb-idx]').forEach(img => {
+      img.addEventListener('click', () => openLightbox(w.images, Number(img.dataset.lbIdx)));
+    });
+  }
+
+  function closeWorkModal() {
+    document.getElementById('workModal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  /* 扫码弹窗 */
+  function openQrModal(title, note) {
+    const s = state.shop;
+    document.getElementById('qrDialog').innerHTML = `
+      <button type="button" class="wd-close" id="qrCloseBtn" aria-label="关闭">×</button>
+      <h3>${esc(title || '微信扫码进店')}</h3>
+      <div class="qr-sub">${esc(s.name)} · ${esc(s.career)}${s.city ? ' · ' + esc(s.city) : ''}</div>
+      <img class="qr-img" src="${esc(s.qr_url)}" alt="${esc(s.name)}微信小程序码">
+      <div class="qr-note">${esc(note || `用微信「扫一扫」识别上方小程序码，或在微信「搜一搜」搜索「独立小铺」进入「${s.name}」的真实小铺。`)}</div>
+    `;
+    document.getElementById('qrModal').classList.add('open');
+    document.getElementById('qrCloseBtn').addEventListener('click', closeQrModal);
+  }
+
+  function closeQrModal() {
+    document.getElementById('qrModal').classList.remove('open');
+  }
+
+  /* 灯箱 */
+  function openLightbox(images, index) {
+    state.lbImages = images;
+    state.lbIndex = index;
+    updateLightbox();
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function updateLightbox() {
+    document.getElementById('lbImg').src = state.lbImages[state.lbIndex] || '';
+    document.getElementById('lbCounter').textContent = `${state.lbIndex + 1} / ${state.lbImages.length}`;
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+
+  document.getElementById('lbClose').addEventListener('click', closeLightbox);
+  document.getElementById('lbPrev').addEventListener('click', () => {
+    state.lbIndex = (state.lbIndex - 1 + state.lbImages.length) % state.lbImages.length;
+    updateLightbox();
+  });
+  document.getElementById('lbNext').addEventListener('click', () => {
+    state.lbIndex = (state.lbIndex + 1) % state.lbImages.length;
+    updateLightbox();
+  });
+  document.getElementById('workModal').addEventListener('click', (e) => { if (e.target.id === 'workModal') closeWorkModal(); });
+  document.getElementById('qrModal').addEventListener('click', (e) => { if (e.target.id === 'qrModal') closeQrModal(); });
+  document.addEventListener('keydown', (e) => {
+    if (document.getElementById('lightbox').classList.contains('open')) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') document.getElementById('lbPrev').click();
+      if (e.key === 'ArrowRight') document.getElementById('lbNext').click();
+    } else if (e.key === 'Escape') {
+      closeWorkModal();
+      closeQrModal();
+    }
+  });
+
+  // 宽屏 / 手机视图切换
+  document.querySelectorAll('#viewToggle button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#viewToggle button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.body.classList.toggle('mode-phone', btn.dataset.mode === 'phone');
+    });
+  });
+
+  function renderAll() {
+    renderSwitcher();
+    renderHeader();
+    renderTabs();
+    renderPanel();
+  }
+
+  // 加载样板小铺数据
+  fetch('data/showcase.json')
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(data => {
+      state.data = data;
+      document.getElementById('syncMeta').textContent =
+        `样板小铺公开展示数据快照生成于 ${data.generated_at} · 全部来自真实在用小铺，无虚构数据 · 想开一家同款？微信搜一搜「独立小铺」免费开张`;
+      const params = new URLSearchParams(window.location.search);
+      const qId = params.get('id');
+      const qSlug = params.get('shop');
+      const qTab = params.get('tab');
+      const qMode = params.get('mode');
+      const qWork = params.get('work');
+      if (qMode === 'phone') {
+        document.body.classList.add('mode-phone');
+        document.querySelectorAll('#viewToggle button').forEach(b => b.classList.toggle('active', b.dataset.mode === 'phone'));
+      }
+      const target = data.shops.find(s => (qId && String(s.id) === qId) || (qSlug && s.slug === qSlug)) || data.shops[0];
+      if (target) {
+        selectShop(target);
+        if (qTab && ['works', 'calendar', 'about'].includes(qTab) && !(qTab === 'calendar' && target.hide_calendar)) {
+          state.tab = qTab;
+          renderTabs();
+          renderPanel();
+        }
+        if (qWork) {
+          const w = target.works.find(x => String(x.id) === qWork);
+          if (w) openWorkModal(w);
+        }
+      }
+    })
+    .catch(err => {
+      document.getElementById('panelBody').innerHTML =
+        `<div style="padding:60px 20px;text-align:center;color:#999;">样板小铺数据加载失败（${esc(err.message)}），请刷新重试或微信搜一搜「独立小铺」直接逛。</div>`;
+    });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "独立小铺样板小铺在线预览",
+  "url": "https://dolee.cn/intro/shop.html",
+  "description": "在网页端直接浏览独立小铺真实样板小铺的作品集、专辑、服务档位价格与档期月历，支持桌面宽屏与手机自适应预览。"
+}
+</script>
+</body>
+</html>
