@@ -1,23 +1,38 @@
 #!/usr/bin/env node
 /**
- * gen_shop_pages.js — 从 data/showcase.json 生成 4 家样板小铺的独立静态 SEO 页
- * 输出: shop-<slug>.html（纯静态、零 JS、全部正文烘进 HTML，供搜索引擎与 AI 爬虫直接读取）
+ * gen_shop_pages.js — 从 data/showcase.json 为每家样板店生成独立静态页
+ * 输出: <out>/shop/<uid>/index.html（URL = /intro/shop/90/，目录式 uid 路由，纯静态零 JS）
+ *        <out>/data/sitemap.xml 若指定 --sitemap 则只重写 <!-- SHOPS:AUTO --> 标记区间
  *
- * 用法:  node tools/gen_shop_pages.js            （在 dolee-intro/ 目录下）
- * 数据:  服务器每日 export_showcase.js 刷新 data/showcase.json 后重跑本脚本再部署
- * 红线:  只引用 showcase.json 已有公开字段（该管线已过滤 contact/wxid/openid，零统计污染）
+ * 用法:
+ *   本地:  node tools/gen_shop_pages.js
+ *   服务器: node /var/www/dolee/tools/gen_shop_pages.js \
+ *             --data /var/www/dolee/intro/data/showcase.json \
+ *             --out  /tmp/shop_stage --sitemap /var/www/dolee/sitemap.xml
+ *
+ * 加摄影师 = 给该店打 is_model 标（showcase 导出管线自动带上）→ 重跑本脚本即出新页，零代码。
+ * SEO_COPY 为可选覆盖：uid 命中用人工文案，未命中按店铺数据自动拟标题/描述/关键词。
+ * 红线: 只引用 showcase.json 已有公开字段（该管线已过滤 contact/wxid/openid，零统计污染）。
  */
 const fs = require('fs');
 const path = require('path');
 
-const DATA = path.join(__dirname, '..', 'data', 'showcase.json');
-const OUTDIR = path.join(__dirname, '..');
+/* ---------- CLI ---------- */
+const argv = process.argv.slice(2);
+function argOf(name, def) {
+  const i = argv.indexOf(name);
+  return i >= 0 && argv[i + 1] ? argv[i + 1] : def;
+}
+const DATA = path.resolve(argOf('--data', path.join(__dirname, '..', 'data', 'showcase.json')));
+const OUT = path.resolve(argOf('--out', path.join(__dirname, '..')));
+const SITEMAP = argOf('--sitemap', null) ? path.resolve(argOf('--sitemap', '')) : null;
+
 const SITE = 'https://dolee.cn/intro/';
 const j = JSON.parse(fs.readFileSync(DATA, 'utf8'));
 
-/* ---------- 每店 SEO 文案（人工定稿，改这里） ---------- */
-const SEO = {
-  xingyu: {
+/* ---------- 每店 SEO 人工文案（可选覆盖，key=uid 字符串；没写的字段自动拟） ---------- */
+const SEO_COPY = {
+  90: { // 星隅
     cityShort: '南阳',
     knowsAbout: ['汉服写真', '国风写真', '婚纱照', '旅拍', '约拍'],
     title: '星隅 · 南阳摄影师汉服写真与约拍档期 | 独立小铺样板小铺',
@@ -26,7 +41,7 @@ const SEO = {
     blurb: '星隅是一位常驻南阳的摄影师，主打汉服国风写真、定制婚纱照与旅拍跟拍。作品集按「花期、旅拍、节日、定制婚纱」四张专辑策展，档位覆盖情侣写真、求婚、领证跟拍、婚礼、孕妇照、满月百天周岁、亲子照等全场景，支持更换服装妆造与个性化定制。',
     ogImage: 'https://cdn.qiongren.online/dolee/intro/assets/xingyu_albums.jpg'
   },
-  shiyue: {
+  140: { // 拾月·摄影
     cityShort: '茂名',
     knowsAbout: ['生日跟拍', '日系写真', '人像摄影', '约拍'],
     title: '拾月·摄影 · 茂名摄影师作品集与约拍档期 | 独立小铺样板小铺',
@@ -35,7 +50,7 @@ const SEO = {
     blurb: '拾月·摄影是一位常驻茂名的人像摄影师，以生日跟拍与日系纯欲风格见长。作品按「纯欲」「生日」两张专辑策展，作品页直接挂价签、从 399 到 599 明码标价，看中风格即可挑档期下单。',
     ogImage: 'https://cdn.qiongren.online/dolee/intro/assets/avatar_shiyue.jpg'
   },
-  lili: {
+  214057: { // 粒粒
     cityShort: '临沂',
     knowsAbout: ['CCD 陪拍', '委托跟拍', '外景写真', '约拍'],
     title: '粒粒 · 临沂摄影师 CCD 陪拍与约拍作品集 | 独立小铺样板小铺',
@@ -44,14 +59,14 @@ const SEO = {
     blurb: '粒粒是一位常驻临沂的年轻摄影师，主打 CCD 相机陪拍、委托跟拍与外景创作，取景地包括王羲之故居等临沂本地地标。风格偏网感、强对比与情绪张力，白棚棚拍与夜景都有成熟作品，另提供化妆条（妆造+拍摄一体）服务。',
     ogImage: 'https://cdn.qiongren.online/dolee/intro/assets/avatar_lili.jpg'
   },
-  buchiyu: {
+  238292: { // 不吃鱼📷
     cityShort: '长沙',
     knowsAbout: ['独立摄影', '妆摄一体', '外景写真', '长沙约拍'],
     title: '不吃鱼 · 长沙摄影师作品集 | 妆摄一体外景内景全包 | 独立小铺样板小铺',
     description: '长沙摄影师「不吃鱼」作品集在线欣赏：独立摄影、妆摄一体（化妆+摄影一人包办），外景全包与内景全包一站式套餐，20 余组作品。纯展示小铺，微信扫码进店查看更多并联系掌柜。',
     keywords: '长沙摄影师,长沙约拍,妆摄一体,长沙写真,外景全包,摄影师作品集,独立小铺样板小铺',
     blurb: '不吃鱼是一位常驻长沙的独立摄影师，妆摄一体——化妆与摄影一人包办。套餐只有两种简单形态：外景全包、内景全包，一次沟通全部搞定。本小铺当前为纯展示模式：作品可在线欣赏，更多作品与约拍方式请扫码进微信小程序查看。',
-    ogImage: ''
+    ogImage: '' // 该店无 assets 头像，回退数据头像
   }
 };
 
@@ -68,6 +83,27 @@ function fmtPrice(t) {
   const n = Number(t.price);
   const s = Number.isInteger(n) ? String(n) : n.toFixed(1).replace(/\.0$/, '');
   return '¥' + s + (t.price_from ? ' 起' : '');
+}
+
+/* 未命中人工文案时按店铺数据自动拟（加摄影师零配置出页的关键） */
+function autoCopy(shop) {
+  const city = cityShort(shop.city);
+  const st = shop.stats || {};
+  const parts = [];
+  if (st.worksOpen != null) parts.push(`${st.worksOpen} 组在架作品`);
+  if (st.albumsCount) parts.push(`${st.albumsCount} 张策展专辑`);
+  if (st.tiersCount) parts.push(`${st.tiersCount} 档服务价位`);
+  const act = shop.hide_calendar ? '查看更多并联系掌柜' : '挑选档期预约拍摄';
+  const desc = `${city}${shop.career || '摄影师'}「${shop.name}」的小铺主页：${parts.join('、') || '真实作品集在线浏览'}，网页端直接浏览${shop.hide_calendar ? '全部作品' : '档期月历'}，微信扫码即可进店${act}。`;
+  return {
+    cityShort: city,
+    knowsAbout: [shop.career || '摄影', `${city}约拍`],
+    title: `${shop.name} · ${city}${shop.career || '摄影师'}${shop.hide_calendar ? '作品集在线欣赏' : '作品集与约拍档期'} | 独立小铺样板小铺`,
+    description: desc,
+    keywords: [`${city}摄影师`, `${city}约拍`, shop.career || '摄影师', '作品集', '独立小铺样板小铺'].join(','),
+    blurb: `${shop.name}是一位常驻${city}的${shop.career || '摄影师'}${shop.tag ? `，小铺主打「${shop.tag}」` : ''}${parts.length ? `。目前在架 ${parts.join('、')}` : ''}，全部作品与档期信息可在微信小程序内查看。`,
+    ogImage: ''
+  };
 }
 
 /* ---------- 页头（与官网其余 6 页一致的验证 meta + 头条推送） ---------- */
@@ -163,7 +199,7 @@ h3.album-name{font-size:15px;font-weight:600;margin-bottom:10px}
 .wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .wcard{background:var(--bg-soft);border-radius:10px;overflow:hidden;border:1px solid var(--line);transition:.15s}
 .wcard:hover{border-color:#d8d8d8;box-shadow:0 3px 10px rgba(0,0,0,.06)}
-.wcard .ph{aspect-ratio:3/4;background:#eee url("") center/cover;position:relative}
+.wcard .ph{aspect-ratio:3/4;background:#eee;position:relative}
 .wcard img{width:100%;height:100%;object-fit:cover}
 .wcard .ph .topflag{position:absolute;top:6px;left:6px;font-size:11px;background:rgba(0,0,0,.55);color:#fff;padding:1px 7px;border-radius:999px}
 .wcard .info{padding:8px 10px 10px}
@@ -310,11 +346,12 @@ function calendarSection(shop) {
 }
 
 function otherShops(shop) {
-  const others = j.shops.filter(s => s.slug !== shop.slug);
+  const others = j.shops.filter(s => s.id !== shop.id);
+  if (!others.length) return '';
   return `<section class="block" id="others">
     <h2 class="sec">其他样板小铺</h2>
     <div class="other-shops">${others.map(s => `
-      <a class="os-card" href="shop-${esc(s.slug)}.html">
+      <a class="os-card" href="shop/${s.id}/">
         <img src="${esc(s.avatar)}" alt="${esc(s.name)}头像">
         <span><span class="on">${esc(s.name)}</span><br><span class="om">${esc(s.career)} · ${esc(cityShort(s.city))}</span></span>
       </a>`).join('')}
@@ -322,8 +359,7 @@ function otherShops(shop) {
   </section>`;
 }
 
-function jsonld(shop, seo) {
-  const url = SITE + 'shop-' + shop.slug + '.html';
+function jsonld(shop, seo, url) {
   const offers = (shop.all_tiers || []).filter(t => t.price != null).slice(0, 12).map(t => ({
     '@type': 'Offer',
     itemOffered: { '@type': 'Service', name: t.name },
@@ -354,10 +390,8 @@ function jsonld(shop, seo) {
 }
 
 /* ---------- 主渲染 ---------- */
-function renderPage(shop) {
-  const seo = SEO[shop.slug];
-  if (!seo) throw new Error('missing SEO copy for ' + shop.slug);
-  const url = SITE + 'shop-' + shop.slug + '.html';
+function renderPage(shop, seo) {
+  const url = `${SITE}shop/${shop.id}/`;
   const city = seo.cityShort;
   const now = j.generated_date || TODAY;
   const stats = shop.stats || {};
@@ -387,7 +421,7 @@ ${HEAD_COMMON}
 <meta property="bytedance:published_time" content="2026-12-05T00:00:00+08:00" />
 <meta property="bytedance:updated_time" content="${esc(now)}T00:00:00+08:00" />
 <script type="application/ld+json">
-${jsonld(shop, seo)}
+${jsonld(shop, seo, url)}
 </script>
 <style>${CSS}</style>
 </head>
@@ -438,9 +472,38 @@ ${FOOTER(now)}
 </html>`;
 }
 
+/* ---------- sitemap 店铺区自动维护（只动标记区间） ---------- */
+const S_MARK_OPEN = '<!-- SHOPS:AUTO(由 tools/gen_shop_pages.js 维护,勿手改本区间) -->';
+const S_MARK_CLOSE = '<!-- /SHOPS:AUTO -->';
+
+function updateSitemap(shops) {
+  if (!SITEMAP) return;
+  if (!fs.existsSync(SITEMAP)) { console.log('WARN sitemap not found, skip:', SITEMAP); return; }
+  let xml = fs.readFileSync(SITEMAP, 'utf8');
+  const date = j.generated_date || TODAY;
+  const block = shops.map(s => `  <url>
+    <loc>${SITE}shop/${s.id}/</loc>
+    <lastmod>${date}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>`).join('\n');
+  const replacement = `${S_MARK_OPEN}\n${block}\n  ${S_MARK_CLOSE}`;
+  const re = new RegExp(`(\\s*)${S_MARK_OPEN.replace(/[()]/g, '\\$&')}[\\s\\S]*?${S_MARK_CLOSE.replace(/[()]/g, '\\$&')}`);
+  if (re.test(xml)) xml = xml.replace(re, '\n  ' + replacement);
+  else console.log('WARN sitemap markers missing, skip');
+  fs.writeFileSync(SITEMAP, xml, 'utf8');
+  console.log('OK sitemap shops block =', shops.length, 'urls @', date);
+}
+
+/* ---------- 主流程 ---------- */
+fs.mkdirSync(path.join(OUT, 'shop'), { recursive: true });
 j.shops.forEach(shop => {
-  const file = path.join(OUTDIR, `shop-${shop.slug}.html`);
-  fs.writeFileSync(file, renderPage(shop), 'utf8');
-  console.log('OK', file, fs.statSync(file).size, 'bytes');
+  const seo = Object.assign(autoCopy(shop), SEO_COPY[shop.id] || {});
+  const dir = path.join(OUT, 'shop', String(shop.id));
+  fs.mkdirSync(dir, { recursive: true });
+  const file = path.join(dir, 'index.html');
+  fs.writeFileSync(file, renderPage(shop, seo), 'utf8');
+  console.log('OK', file, fs.statSync(file).size, 'bytes', SEO_COPY[shop.id] ? '(人工文案)' : '(自动文案)');
 });
-console.log('done, snapshot =', j.generated_date);
+updateSitemap(j.shops);
+console.log('done, shops =', j.shops.length, ', snapshot =', j.generated_date);
