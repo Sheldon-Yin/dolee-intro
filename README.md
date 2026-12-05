@@ -9,8 +9,11 @@
 | 页面 | 地址 | 内容 |
 |---|---|---|
 | 产品介绍 | [/intro/](https://dolee.cn/intro/) | 功能说明、价格、真实截图、常见问题 10 问 |
+| 样板预览 | [/intro/shop.html](https://dolee.cn/intro/shop.html) | 样板小铺自适应网页展示端（宽屏画廊 / 手机仿真双视图，作品/专辑/档位/月历预览） |
+| 样板店独立页 | [/intro/shop-xingyu.html](https://dolee.cn/intro/shop-xingyu.html) 等 4 页 | 每家样板店一张纯静态 SEO 介绍页（作品画廊/档位价格/静态月历/JSON-LD，由 `tools/gen_shop_pages.js` 从 showcase.json 生成） |
+| 用户手册 | [/intro/manual.html](https://dolee.cn/intro/manual.html) | 新版全功能用户手册（覆盖 5.1 档期机制升级、掌柜/顾客双指南、站内即时搜索与排障） |
 | 选型对比 | [/intro/compare.html](https://dolee.cn/intro/compare.html) | 自建网站 / 入驻平台 / 小程序工具三条路的成本与取舍，另有「多工具拼凑 vs 一体化」专节 |
-| 真实案例 | [/intro/cases.html](https://dolee.cn/intro/cases.html) | 三位在用掌柜的小铺案例，可扫码进店 |
+| 真实案例 | [/intro/cases.html](https://dolee.cn/intro/cases.html) | 四位在用样板掌柜的小铺案例，支持网页端在线预览与扫码进店 |
 | 更新日志 | [/intro/changelog.html](https://dolee.cn/intro/changelog.html) | 逐条发版记录，如实区分正式版与体验版 |
 
 ## 面向搜索引擎与 AI 的设计
@@ -35,6 +38,8 @@
 ├── llms.txt        AI 爬虫结构化摘要
 ├── assets/         页面图片（含三张店铺小程序码）
 └── tools/          运维脚本
+    ├── export_showcase.js       只读导出样板店公开数据 → data/showcase.json（零统计污染）
+    ├── gen_shop_pages.js        从 showcase.json 生成 4 张样板店静态 SEO 页
     ├── upload_assets_to_oss.js   图片批量上传阿里云 OSS（走 CDN）
     ├── gen_shop_qrcodes.js       微信小程序码批量生成（getwxacodeunlimit）
     ├── dolee_uv.sh               基于 nginx access.log 的 UV/PV 统计
