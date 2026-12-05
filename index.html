@@ -171,6 +171,8 @@ s.parentNode.insertBefore(el, s);
   /* who */
   .who-list { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
   .who-list span { border: 1px solid var(--line); background: var(--bg-soft); border-radius: 999px; padding: 8px 20px; font-size: 15px; color: #444; }
+  .who-list a { border: 1px solid var(--line); background: var(--bg-soft); border-radius: 999px; padding: 8px 20px; font-size: 15px; color: #444; }
+  .who-list a:hover { border-color: #c9c9c9; color: var(--ink); }
 
   /* steps */
   .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
@@ -219,6 +221,7 @@ s.parentNode.insertBefore(el, s);
     <nav class="top">
       <a href="./" class="active">产品介绍</a>
       <a href="shop.html">样板预览</a>
+      <a href="city/">摄影师·化妆师</a>
       <a href="manual.html">用户手册</a>
       <a href="compare.html">选型对比</a>
       <a href="cases.html">真实案例</a>
@@ -441,10 +444,34 @@ s.parentNode.insertBefore(el, s);
     </div>
   </section>
 
+  <!-- cities -->
+  <section id="cities">
+    <div class="wrap">
+      <div class="sec-no">04</div>
+      <h2>全国 49 城，掌柜作品集按城市逛</h2>
+      <p class="sec-lead">在用独立小铺的摄影师与化妆师已覆盖全国 49 个城市。每位掌柜的小铺在网页端有独立作品集页：真实作品、服务档位与价格，微信扫码即可进店查看档期。以下为掌柜最集中的城市：</p>
+      <div class="who-list">
+        <a href="city/chongqing/">重庆</a>
+        <a href="city/chengdu/">成都</a>
+        <a href="city/luoyang/">洛阳 · 汉服妆造</a>
+        <a href="city/hangzhou/">杭州</a>
+        <a href="city/guangzhou/">广州</a>
+        <a href="city/nanning/">南宁</a>
+        <a href="city/qingdao/">青岛</a>
+        <a href="city/shenzhen/">深圳</a>
+        <a href="city/nanjing/">南京</a>
+        <a href="city/lijiang/">丽江 · 旅拍</a>
+        <a href="city/beijing/">北京</a>
+        <a href="city/xishuangbanna/">西双版纳 · 旅拍</a>
+      </div>
+      <p class="shops-note">城市页与掌柜作品集页每日随小铺数据自动更新，新开店自动收录。<a href="city/" style="color:var(--green);font-weight:600;margin-left:6px;">进入全部城市导航 →</a></p>
+    </div>
+  </section>
+
   <!-- who -->
   <section id="who">
     <div class="wrap">
-      <div class="sec-no">04</div>
+      <div class="sec-no">05</div>
       <h2>给谁用</h2>
       <p class="sec-lead">凡是「靠手艺接单、需要给客户看作品、按档期干活」的独立手艺人，都适合用它开门面。开店时职业可以自定义，不限于下面这些：</p>
       <div class="who-list">
@@ -456,7 +483,7 @@ s.parentNode.insertBefore(el, s);
   <!-- start -->
   <section id="start">
     <div class="wrap">
-      <div class="sec-no">05</div>
+      <div class="sec-no">06</div>
       <h2>三步开张，手机上 1 分钟</h2>
       <div class="steps">
         <div class="step">
@@ -484,7 +511,7 @@ s.parentNode.insertBefore(el, s);
   <!-- price -->
   <section id="price">
     <div class="wrap">
-      <div class="sec-no">06</div>
+      <div class="sec-no">07</div>
       <h2>价格：先免费用起来</h2>
       <p class="sec-lead">作品集、档期预约、联系申请、海报生成，全部基础功能免费。作品超过 20 组、或需要客户管理和数据看板时，再考虑开通会员。</p>
       <div class="plans">
@@ -520,7 +547,7 @@ s.parentNode.insertBefore(el, s);
   <!-- faq -->
   <section id="faq">
     <div class="wrap">
-      <div class="sec-no">07</div>
+      <div class="sec-no">08</div>
       <h2>常见问题</h2>
 
       <div class="faq-item">
