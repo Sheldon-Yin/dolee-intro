@@ -12,30 +12,32 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <!-- SHOPS:AUTO(由 tools/gen_shop_pages.js 维护,勿手改本区间) -->
   <url>
-    <loc>https://dolee.cn/intro/shop-xingyu.html</loc>
+    <loc>https://dolee.cn/intro/shop/90/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dolee.cn/intro/shop-shiyue.html</loc>
+    <loc>https://dolee.cn/intro/shop/140/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dolee.cn/intro/shop-lili.html</loc>
+    <loc>https://dolee.cn/intro/shop/214057/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dolee.cn/intro/shop-buchiyu.html</loc>
+    <loc>https://dolee.cn/intro/shop/238292/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <!-- /SHOPS:AUTO -->
   <url>
     <loc>https://dolee.cn/intro/manual.html</loc>
     <lastmod>2026-12-04</lastmod>
