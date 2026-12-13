@@ -203,7 +203,7 @@ s.parentNode.insertBefore(el, s);
   .layouts-head { display: flex; align-items: baseline; gap: 4px 14px; flex-wrap: wrap; }
   .layouts-head b { font-size: 16.5px; }
   .layouts-head span { font-size: 13.5px; color: var(--sub); }
-  .layout-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; }
+  .layout-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 14px; }
   .layout-strip a { display: block; border-radius: 14px; }
   .layout-strip figure { margin: 0; }
   .layout-strip img {
@@ -450,7 +450,7 @@ s.parentNode.insertBefore(el, s);
         <div class="kicker">独立小铺 · 用户手册</div>
         <h1>你的作品集、价目表和档期，装进一个小程序</h1>
         <p class="lead">顾客点开就能看作品、看价格、自己挑日子约你，不用再一遍遍私信报价、翻日历对档期。这份手册先给你看<b>搭好的小铺长什么样</b>，再告诉你<b>怎么搭</b>——跟着「10 分钟开张」走完，就能开门接单。</p>
-        <p class="upt">手册更新于 2026-12-05 · 适用于小程序 5.2 及以上版本 · 配图全部来自真实小铺</p>
+        <p class="upt">手册更新于 2026-12-13 · 适用于小程序 5.4 及以上版本（顾客主页新版界面）· 配图全部来自真实小铺</p>
 
         <div class="manual-controls">
           <div class="search-box">
@@ -522,7 +522,7 @@ s.parentNode.insertBefore(el, s);
             <span class="no">02</span><span><span class="t">档期月历</span><span class="d">哪天可约、哪天已满、哪天休息，顾客自己看，不用来问你。</span></span>
           </button>
           <button type="button" class="show-tab" role="tab" data-i="2" aria-selected="false">
-            <span class="no">03</span><span><span class="t">顾客自助预约</span><span class="d">选档期、选档位和开始时间、填信息，提交后等你确认。</span></span>
+            <span class="no">03</span><span><span class="t">顾客自助预约</span><span class="d">选档期、选档位和开始时间、填信息，顾客先核对一遍再提交，之后等你确认。</span></span>
           </button>
           <button type="button" class="show-tab" role="tab" data-i="3" aria-selected="false">
             <span class="no">04</span><span><span class="t">作品带价格</span><span class="d">每组作品可以挂一个档位：价格、含什么、几张底片，一眼看清。</span></span>
@@ -531,7 +531,7 @@ s.parentNode.insertBefore(el, s);
             <span class="no">05</span><span><span class="t">专辑落地页</span><span class="d">把一类作品打包成专辑发给顾客，看完直接约。</span></span>
           </button>
           <button type="button" class="show-tab" role="tab" data-i="5" aria-selected="false">
-            <span class="no">06</span><span><span class="t">关于TA 名片</span><span class="d">简介、预约事项、作品和预约数；填了微信号，顾客点一下就能复制。</span></span>
+            <span class="no">06</span><span><span class="t">关于 名片</span><span class="d">简介、预约事项、联系方式和精选作品；填了微信号，顾客点一下就能复制。</span></span>
           </button>
           <button type="button" class="show-tab" role="tab" data-i="6" aria-selected="false">
             <span class="no">07</span><span><span class="t">分享海报</span><span class="d">拿自己的作品生成带小程序码的海报，发朋友圈、发群。</span></span>
@@ -541,33 +541,33 @@ s.parentNode.insertBefore(el, s);
         <div class="show-stage">
           <p class="show-line" id="showLine"></p>
           <div class="show-fig on" data-fig>
-            <a class="phone" href="assets/manual/gallery_works.jpg" target="_blank" rel="noopener" title="点击看大图"><img loading="lazy" src="assets/manual/gallery_works.jpg" alt="顾客看到的作品集：三列画廊加标签筛选" width="560" height="1220" style="height:auto"></a>
-            <div class="show-cap">样板店「不吃鱼」的作品集 · 三列画廊</div>
+            <a class="phone" href="assets/manual/gallery_works_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img loading="lazy" src="assets/manual/gallery_works_1213.jpg" alt="顾客看到的作品集：顶部按标签筛选，三列画廊" width="560" height="1213" style="height:auto"></a>
+            <div class="show-cap">样板店「不吃鱼」的作品集 · 顶部按标签筛选，三列画廊</div>
             <a class="show-go" href="#r-works-layout">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
-            <a class="phone" href="assets/manual/gallery_calendar.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_calendar.jpg" alt="顾客看到的档期月历：可约、有约、已满、休息四种状态" loading="lazy"></a>
-            <div class="show-cap">样板店「星隅」的档期月历 · 绿=可约 橙=有约 红=已满</div>
+            <a class="phone" href="assets/manual/gallery_calendar_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_calendar_1213.jpg" alt="顾客看到的档期月历：快满、已满、排不进、休息各有标记，其余可约" loading="lazy"></a>
+            <div class="show-cap">样板店「星隅」的档期 · 日子上标着快满、已满、来不及和休息，没标的就是可约</div>
             <a class="show-go" href="#r-schedule">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
-            <a class="phone" href="assets/manual/gallery_booking.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_booking.jpg" alt="顾客自助预约页：选档期、选档位和开始时间" loading="lazy"></a>
-            <div class="show-cap">顾客提交预约的页面 · 当天可约 5 个档期，价格和余量一目了然</div>
+            <a class="phone" href="assets/manual/gallery_booking_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_booking_1213.jpg" alt="顾客自助预约页：选档期、选档位和开始时间" loading="lazy"></a>
+            <div class="show-cap">顾客提交预约的页面 · 当天能约的档期和余量一目了然，选好档位再提交</div>
             <a class="show-go" href="#r-accept">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
-            <a class="phone" href="assets/manual/gallery_detail.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_detail.jpg" alt="作品详情页顶部的档位卡：价格、核心内容、底片精修数量" loading="lazy"></a>
+            <a class="phone" href="assets/manual/gallery_detail_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_detail_1213.jpg" alt="作品详情页顶部的档位卡：价格、核心内容、底片精修数量" loading="lazy"></a>
             <div class="show-cap">作品详情里的档位卡 · 价格和「含什么」写在最上面</div>
             <a class="show-go" href="#r-price">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
-            <a class="phone" href="assets/manual/gallery_album.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_album.jpg" alt="专辑落地页：一类作品加可约档期" loading="lazy"></a>
+            <a class="phone" href="assets/manual/gallery_album_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_album_1213.jpg" alt="专辑落地页：一类作品加可约档期" loading="lazy"></a>
             <div class="show-cap">专辑「定制婚纱照」的落地页 · 看完往下滑就能约</div>
             <a class="show-go" href="#r-album">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
-            <a class="phone" href="assets/manual/gallery_about.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_about.jpg" alt="关于TA 名片页：简介、预约事项、数据，微信号一行已做遮盖" loading="lazy"></a>
-            <div class="show-cap">「关于TA」名片 · 微信号一行已做遮盖处理</div>
+            <a class="phone" href="assets/manual/gallery_about_1213.jpg" target="_blank" rel="noopener" title="点击看大图"><img src="assets/manual/gallery_about_1213.jpg" alt="关于页：简介、预约事项、数据，微信号一行已做遮盖" loading="lazy"></a>
+            <div class="show-cap">主页的「关于」页 · 微信号一行已做遮盖处理</div>
             <a class="show-go" href="#r-contact">怎么做到 →</a>
           </div>
           <div class="show-fig" data-fig>
@@ -589,15 +589,14 @@ s.parentNode.insertBefore(el, s);
       <div class="layouts" id="layouts">
         <div class="layouts-head">
           <b>同一组作品，主页排版可以随便换</b>
-          <span>同一家店的同一批作品：默认排法之外，还能换 5 种排法。<em class="swipe-tip">左右滑动看，</em>点任意一张看大图。</span>
+          <span>同一家店的同一批作品，共 5 种排法：默认是一排二，还能换成大图一排一、瀑布流、大图+瀑布、一排三。<em class="swipe-tip">左右滑动看，</em>点任意一张看大图。</span>
         </div>
         <div class="layout-strip">
-          <a href="assets/manual/lay_default_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_default.jpg" alt="默认排版：置顶作品做大幅头图，下面一排两个" width="320" height="529" loading="lazy"><figcaption>默认 · 头图+一排二</figcaption></figure></a>
-          <a href="assets/manual/lay_grid2_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_grid2.jpg" alt="一排二：没有头图，作品两两并排" width="320" height="529" loading="lazy"><figcaption>一排二</figcaption></figure></a>
-          <a href="assets/manual/lay_one_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_one.jpg" alt="大图一排一：每组作品独占一行" width="320" height="529" loading="lazy"><figcaption>大图一排一</figcaption></figure></a>
-          <a href="assets/manual/lay_water_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_water.jpg" alt="瀑布流：左右两列高低错落" width="320" height="529" loading="lazy"><figcaption>瀑布流</figcaption></figure></a>
-          <a href="assets/manual/lay_art_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_art.jpg" alt="大图加瀑布：头图下面接瀑布流" width="320" height="529" loading="lazy"><figcaption>大图+瀑布</figcaption></figure></a>
-          <a href="assets/manual/lay_grid3_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_grid3.jpg" alt="一排三：三列小图，一屏看到更多作品" width="320" height="529" loading="lazy"><figcaption>一排三</figcaption></figure></a>
+          <a href="assets/manual/lay_default_1213_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_default_1213.jpg" alt="默认：一排二，置顶的作品排在最前" width="320" height="529" loading="lazy"><figcaption>默认 · 一排二</figcaption></figure></a>
+          <a href="assets/manual/lay_one_1213_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_one_1213.jpg" alt="大图一排一：每组作品独占一行" width="320" height="529" loading="lazy"><figcaption>大图一排一</figcaption></figure></a>
+          <a href="assets/manual/lay_water_1213_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_water_1213.jpg" alt="瀑布流：左右两列按原图比例高低错落" width="320" height="529" loading="lazy"><figcaption>瀑布流</figcaption></figure></a>
+          <a href="assets/manual/lay_art_1213_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_art_1213.jpg" alt="大图+瀑布：第一组作品做成头图，下面接两列" width="320" height="529" loading="lazy"><figcaption>大图+瀑布</figcaption></figure></a>
+          <a href="assets/manual/lay_grid3_1213_lg.jpg" target="_blank" rel="noopener" title="点开看大图"><figure><img src="assets/manual/lay_grid3_1213.jpg" alt="一排三：三列小图，一屏看到更多作品" width="320" height="529" loading="lazy"><figcaption>一排三</figcaption></figure></a>
         </div>
         <a class="show-go" href="#r-works-layout">怎么做到 →</a>
       </div>
@@ -633,8 +632,8 @@ s.parentNode.insertBefore(el, s);
         <article class="step">
           <div class="n">4</div>
           <h3>发给顾客</h3>
-          <p>主页右上角<b>「分享」</b>发给顾客，或生成一张海报。顾客自己看作品、挑日子、提交预约，你在<b>「消息 → 预约」</b>里点接受就成。</p>
-          <span class="path-pill">我的主页 → 右上角分享</span>
+          <p>主页右上角「···」里<b>转发</b>给顾客，或生成一张海报。顾客自己看作品、挑日子、提交预约，你在<b>「消息 → 预约」</b>里点接受就成。</p>
+          <span class="path-pill">我的主页 → 右上角「···」→ 转发</span>
         </article>
       </div>
 
@@ -651,9 +650,9 @@ s.parentNode.insertBefore(el, s);
         <ul class="ex-list">
           <li><b>档期 6 个</b>：写真约拍、婚礼跟拍、情侣写真、旅拍……各自规定哪天接、每天几单、每单多久。</li>
           <li><b>档位 20 多个</b>：按妆造时间和场景分，如「外景·八点妆造」「夜景·四点妆造」。</li>
-          <li><b>专辑 4 张</b>：把 15 组作品分装进去——定制婚纱照、节日系列、花期系列、旅拍系列。</li>
+          <li><b>专辑 5 张</b>：把 17 组作品分装进去——定制婚纱照、节日系列、花期系列、旅拍系列、室内拍摄。</li>
         </ul>
-        顾客进店先看专辑，点进档期月历就能约。
+        顾客进店先看专辑，点底部的「档期」就能约。
       </div>
       <div class="example-box plain">
         <b>只想展示作品、不接单？</b>跳过第 2、3 步，到「预约设置」打开<b>「关闭档期功能」</b>就行。
@@ -673,9 +672,9 @@ s.parentNode.insertBefore(el, s);
         <summary><span class="g">A</span><span class="rt">作品与门面</span><span class="rc">5 件事</span></summary>
         <div class="recipes">
                     <article class="recipe" id="r-works-layout">
-            <a class="thumb-link" href="assets/manual/thumb_layout.jpg" target="_blank" rel="noopener" title="点开看大图：瀑布流排版的主页"><img class="thumb tall" src="assets/manual/thumb_layout.jpg" alt="瀑布流排版的主页" loading="lazy"><img class="thumb wide" src="assets/manual/wide_layout.jpg" alt="" loading="lazy"><span class="thumb-hint">点开看大图</span></a>
+            <a class="thumb-link" href="assets/manual/thumb_layout_1213.jpg" target="_blank" rel="noopener" title="点开看大图：瀑布流排版的主页"><img class="thumb tall" src="assets/manual/thumb_layout_1213.jpg" alt="瀑布流排版的主页" loading="lazy"><img class="thumb wide" src="assets/manual/wide_layout_1213.jpg" alt="" loading="lazy"><span class="thumb-hint">点开看大图</span></a>
             <h4>换一种主页排版</h4>
-            <p class="eff">瀑布流、一排二、一排三、大图一排一、大图加瀑布，<b>随时换</b>，同一套作品不同的气质。<a class="go" href="#layouts">看排版对比 →</a></p>
+            <p class="eff">默认一排二，还能换成瀑布流、大图一排一、大图加瀑布、一排三，<b>随时换</b>，同一套作品不同的气质。<a class="go" href="#layouts">看排版对比 →</a></p>
             <span class="path-pill">作品 → 管理 → 主页排列</span>
             <ul>
               <li>点开一组作品后的看图排版，在<b>作品编辑页「展示排列」</b>里单独设。</li>
@@ -685,7 +684,7 @@ s.parentNode.insertBefore(el, s);
           <article class="recipe" id="r-album">
             <a class="thumb-link" href="assets/manual/thumb_albums.jpg" target="_blank" rel="noopener" title="点开看大图：专辑管理页"><img class="thumb tall" src="assets/manual/thumb_albums.jpg" alt="专辑管理页" loading="lazy"><img class="thumb wide" src="assets/manual/wide_albums.jpg" alt="" loading="lazy"><span class="thumb-hint">点开看大图</span></a>
             <h4>把一类作品打包成专辑，直接发给对口的顾客</h4>
-            <p class="eff">顾客打开只看到这一类作品，<b>往下滑就能约你的档期</b>。</p>
+            <p class="eff">顾客打开只看到这一类作品，<b>往下滑就能约你的档期</b>；在你主页的「专辑」里也能按专辑翻看。</p>
             <span class="path-pill">作品 → 专辑管理 → 新建专辑</span>
             <ul>
               <li>免费可建 <b>3 个</b>专辑，会员不限；编辑作品时顺手勾「加入专辑」。</li>
@@ -694,13 +693,16 @@ s.parentNode.insertBefore(el, s);
           </article>
           <article class="recipe" id="r-tags">
             <h4>让顾客按类型快速找到想看的</h4>
-            <p class="eff">主页顶部出现标签按钮，点「汉服」只看汉服，点「夜景」只看夜景。</p>
+            <p class="eff">主页顶部的分类条出现标签按钮，点「汉服」只看汉服，点「夜景」只看夜景。</p>
             <span class="path-pill">作品编辑 → 作品标签（最多 5 个）</span>
+            <ul>
+              <li>标签超过 4 个时，分类条右端出<b>「全部 N 个」</b>，点开是全部标签；点选哪个，分类条就把它挪到前面，方便来回切。</li>
+            </ul>
           </article>
           <article class="recipe" id="r-featured">
-            <h4>把最拿手的 6 组作品放在名片页顶部</h4>
-            <p class="eff">顾客点「关于TA」第一眼就是你的代表作。</p>
-            <span class="path-pill">个人主页 → 关于TA → 精选作品</span>
+            <h4>把最拿手的 6 组作品放进「关于」页</h4>
+            <p class="eff">顾客点主页底部的<b>「关于」</b>，往下滑就能看到你的代表作。</p>
+            <span class="path-pill">我的主页 → 关于 → 精选作品「管理」</span>
             <ul>
               <li>最多选 <b>6 组</b>，可调顺序；不设置就自动用最新公开的作品。</li>
             </ul>
@@ -874,19 +876,19 @@ s.parentNode.insertBefore(el, s);
           </article>
           <article class="recipe" id="r-contact">
             <h4>让顾客能联系到你</h4>
-            <p class="eff">两种方式：<b>微信号直接展示</b>在名片页；或者只留「联系方式」，顾客申请、<b>你同意后才看得到</b>。</p>
-            <span class="path-pill">个人设置 → 个人资料 → 微信号 / 联系方式</span>
+            <p class="eff">两种方式：<b>微信号直接展示</b>在主页的「关于」页；或者只留「联系方式」，顾客申请、<b>你同意后才看得到</b>。</p>
+            <span class="path-pill">个人设置 → 个人资料 → 微信号 / 小红书号 / 抖音号 / 联系方式</span>
             <ul>
-              <li>「微信号」填了就显示在「关于TA」，顾客点一下复制——想省事就填这个。</li>
-              <li>「联系方式」（手机号或微信）不公开：顾客点「联系TA」发申请，你同意后对方才看得到；不同意，对方不会收到打扰提示。</li>
+              <li>「微信号」填了就显示在主页的「关于」页和「联系」面板里，顾客点一下复制——想省事就填这个。小红书号、抖音号同样填了就展示在「关于」页。</li>
+              <li>「联系方式」（手机号或微信）不公开：顾客点主页的「联系」发申请，你同意后对方才看得到；不同意，对方不会收到打扰提示。</li>
             </ul>
           </article>
           <article class="recipe" id="r-share">
             <h4>把小铺发出去</h4>
             <p class="eff">顾客点开就是你的小铺，看作品、约档期都在里面完成。</p>
-            <span class="path-pill">我的主页 → 右上角「分享」 · 生成海报</span>
+            <span class="path-pill">我的主页 → 右上角「···」→ 转发 · 关于页「生成名片海报」</span>
             <ul>
-              <li>「分享」发给微信好友或发朋友圈；「生成海报」做一张带小程序码的作品海报。</li>
+              <li>「转发」发给微信好友或发朋友圈；作品详情页和「关于」页都能生成带小程序码的海报。</li>
             </ul>
           </article>
         </div>
@@ -950,7 +952,7 @@ s.parentNode.insertBefore(el, s);
             </details>
             <details class="faq-item" id="q-escape">
               <summary>打开后一直是别人的店，找不到自己的主页？</summary>
-              <div class="faq-a">你是通过别人分享的卡片或码进来的，小程序会先把你当成那家店的顾客——这是故意的，掌柜的顾客不该被导走。想开自己的店：在那家店主页底部点<b>「关于TA」</b>，拉到最下面点<b>「独立小铺支持」</b>，就回到首页了，从那里开店。</div>
+              <div class="faq-a">你是通过别人分享的卡片或码进来的，小程序会先把你当成那家店的顾客——这是故意的，掌柜的顾客不该被导走。想开自己的店：在那家店主页底部点<b>「关于」</b>，拉到最下面点<b>「独立小铺技术支持」</b>，就回到首页了，从那里开店。</div>
             </details>
             <details class="faq-item" id="q-free">
               <summary>要钱吗？免费版有什么限制？</summary>
@@ -1060,11 +1062,11 @@ s.parentNode.insertBefore(el, s);
             <h3>顾客那边</h3>
             <details class="faq-item" id="q-customer-enter">
               <summary>顾客怎么进我的小铺？有店铺二维码吗？</summary>
-              <div class="faq-a">把主页分享给 TA：主页右上角「分享」发给微信好友、发朋友圈，或者用「生成海报」做一张带小程序码的图。独立小铺是私域工具，顾客都是通过你分享的卡片、海报进来的。</div>
+              <div class="faq-a">把主页分享给 TA：主页右上角「···」里转发给微信好友、发朋友圈，或者用「生成海报」做一张带小程序码的图。独立小铺是私域工具，顾客都是通过你分享的卡片、海报进来的。</div>
             </details>
             <details class="faq-item" id="q-customer-contact">
               <summary>顾客怎么加我微信？</summary>
-              <div class="faq-a">在「个人设置 → 个人资料」填好<b>微信号</b>，它会显示在「关于TA」页，顾客点一下就能复制。不想公开就留空，只填「联系方式」：顾客点「联系TA」发申请，你同意后对方才看得到。<a class="go" href="#r-contact">怎么做到 →</a></div>
+              <div class="faq-a">在「个人设置 → 个人资料」填好<b>微信号</b>，它会显示在主页的「关于」页和「联系」面板里，顾客点一下就能复制。不想公开就留空，只填「联系方式」：顾客点主页的「联系」发申请，你同意后对方才看得到。<a class="go" href="#r-contact">怎么做到 →</a></div>
             </details>
             <details class="faq-item" id="q-customer-pay">
               <summary>顾客提交预约要付钱吗？</summary>
@@ -1096,7 +1098,7 @@ s.parentNode.insertBefore(el, s);
           <h4>找店、看作品</h4>
           <ul>
             <li>点掌柜发的分享卡片或扫海报上的码进入。</li>
-            <li>上方切<b>「分类」</b>按标签筛，或<b>「专辑」</b>按主题成册看。</li>
+            <li>底部切<b>「作品」</b>看全部（顶部按标签筛），或<b>「专辑」</b>按主题成册看；<b>「关于」</b>里是掌柜的介绍和联系方式。</li>
             <li>带价格的作品点开，能看到这档<b>含什么</b>、有哪些可选的加项。</li>
           </ul>
         </article>
@@ -1104,8 +1106,8 @@ s.parentNode.insertBefore(el, s);
           <div class="c">C2</div>
           <h4>自己约档期</h4>
           <ul>
-            <li>月历上<b>绿色可约</b>、橙色有约未满、红色已满、灰色休息。</li>
-            <li>点一个可约的日子，选档期、档位和开始时间，填掌柜要的信息，提交后等确认。</li>
+            <li>点底部的<b>「档期」</b>看月历：日子下面标着快满、已满、排不进或休息，没标的就是可约。</li>
+            <li>点一个可约的日子，选档期、档位和开始时间，填掌柜要的信息；提交前会让你核对一遍，确认后等掌柜确认。</li>
             <li>提交预约<b>免费</b>，不在线扣款。改期或取消在「我的预约」里。</li>
           </ul>
         </article>
@@ -1114,7 +1116,7 @@ s.parentNode.insertBefore(el, s);
           <h4>收藏和联系掌柜</h4>
           <ul>
             <li>点作品上的<b>心形</b>收藏喜欢的风格，预约时会一起带给掌柜参考（掌柜会看到你的昵称）。</li>
-            <li>想加微信：掌柜展示了微信号的话，在「关于TA」点一下就能复制；没展示就点「联系TA」发申请，掌柜同意后能看到联系方式。</li>
+            <li>想加微信：掌柜展示了微信号的话，在「关于」页或点主页的「联系」都能复制；没展示就点「联系」发申请，掌柜同意后能看到联系方式。</li>
           </ul>
         </article>
       </div>
@@ -1336,13 +1338,14 @@ s.parentNode.insertBefore(el, s);
 </script>
 
 <script type="application/ld+json">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "独立小铺用户手册：10 分钟开张，作品集、价格与档期预约怎么搭",
-  "description": "面向摄影师、化妆师与独立手艺人的使用手册：先看搭好的小铺长什么样（作品集、价格标签、档期月历、顾客自助预约、专辑、分享海报），再按「我想……」找到设置入口，附摄影师和化妆师最常问的 28 个问题。",
+  "description": "面向摄影师、化妆师与独立手艺人的使用手册：先看搭好的小铺长什么样（作品集、档期、顾客自助预约、作品带价格、专辑、关于页、分享海报），再按「我想……」找到设置入口，附掌柜们最常问的 28 个问题。",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-05",
+  "dateModified": "2026-12-13",
   "url": "https://dolee.cn/intro/manual.html",
   "publisher": {
     "@type": "Organization",
@@ -1368,7 +1371,7 @@ s.parentNode.insertBefore(el, s);
       "name": "打开后一直是别人的店，找不到自己的主页？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "你是通过别人分享的卡片或码进来的，小程序会先把你当成那家店的顾客——这是故意的，掌柜的顾客不该被导走。想开自己的店：在那家店主页底部点「关于TA」，拉到最下面点「独立小铺支持」，就回到首页了，从那里开店。"
+        "text": "你是通过别人分享的卡片或码进来的，小程序会先把你当成那家店的顾客——这是故意的，掌柜的顾客不该被导走。想开自己的店：在那家店主页底部点「关于」，拉到最下面点「独立小铺技术支持」，就回到首页了，从那里开店。"
       }
     },
     {
@@ -1544,7 +1547,7 @@ s.parentNode.insertBefore(el, s);
       "name": "顾客怎么进我的小铺？有店铺二维码吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "把主页分享给 TA：主页右上角「分享」发给微信好友、发朋友圈，或者用「生成海报」做一张带小程序码的图。独立小铺是私域工具，顾客都是通过你分享的卡片、海报进来的。"
+        "text": "把主页分享给 TA：主页右上角「···」里转发给微信好友、发朋友圈，或者用「生成海报」做一张带小程序码的图。独立小铺是私域工具，顾客都是通过你分享的卡片、海报进来的。"
       }
     },
     {
@@ -1552,7 +1555,7 @@ s.parentNode.insertBefore(el, s);
       "name": "顾客怎么加我微信？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "在「个人设置 → 个人资料」填好微信号，它会显示在「关于TA」页，顾客点一下就能复制。不想公开就留空，只填「联系方式」：顾客点「联系TA」发申请，你同意后对方才看得到。"
+        "text": "在「个人设置 → 个人资料」填好微信号，它会显示在主页的「关于」页和「联系」面板里，顾客点一下就能复制。不想公开就留空，只填「联系方式」：顾客点主页的「联系」发申请，你同意后对方才看得到。"
       }
     },
     {
@@ -1581,6 +1584,7 @@ s.parentNode.insertBefore(el, s);
     }
   ]
 }
+</script>
 </script>
 </body>
 </html>
