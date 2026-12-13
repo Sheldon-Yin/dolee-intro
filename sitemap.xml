@@ -15,32 +15,38 @@
   <!-- SHOPS:AUTO(由 tools/gen_shop_pages.js 维护,勿手改本区间) -->
   <url>
     <loc>https://dolee.cn/intro/shop/90/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/140/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/214057/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/238292/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/shop/242002/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <!-- /SHOPS:AUTO -->
   <url>
     <loc>https://dolee.cn/intro/manual.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -89,7 +95,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/191/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -137,7 +143,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/550/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -173,7 +179,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1273/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -185,7 +191,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1322/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -209,13 +215,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1473/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1551/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -232,14 +238,20 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dolee.cn/intro/shop/1632/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dolee.cn/intro/shop/1634/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1648/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -251,7 +263,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1686/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -269,7 +281,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1794/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -287,7 +299,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/1875/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -311,7 +323,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/2070/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -353,7 +365,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/2163/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -455,7 +467,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/2875/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -485,7 +497,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/2955/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -539,7 +551,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/3518/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -581,13 +593,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/3653/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/3657/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -611,7 +623,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/4240/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -659,7 +671,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/5952/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -671,7 +683,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/5985/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -707,13 +719,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/6843/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/7140/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -731,19 +743,19 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/8209/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/9133/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/9153/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -821,7 +833,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/13974/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -851,7 +863,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/35319/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -875,7 +887,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/36991/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -941,7 +953,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/44062/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -971,7 +983,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/44952/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1001,7 +1013,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/45786/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1013,7 +1025,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/46688/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1061,13 +1073,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/49828/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/50076/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1259,7 +1271,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/52841/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1277,7 +1289,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/52967/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1301,7 +1313,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/53175/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1319,7 +1331,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/53337/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1361,7 +1373,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/54255/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1379,7 +1391,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/54585/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1403,7 +1415,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/56956/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1427,7 +1439,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/58077/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1439,13 +1451,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/58159/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/58723/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1457,7 +1469,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/59187/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1619,7 +1631,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/72452/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1661,7 +1673,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/74614/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1691,7 +1703,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/76315/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1709,7 +1721,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/76795/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1769,7 +1781,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/78933/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1865,7 +1877,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/83248/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1883,7 +1895,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/84267/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1985,7 +1997,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/91451/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2003,19 +2015,19 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/92571/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/93760/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/93892/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2051,7 +2063,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/98607/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2123,7 +2135,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/107955/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2141,7 +2153,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/109532/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2165,7 +2177,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/111662/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2231,7 +2243,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/122433/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2243,7 +2255,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/125844/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2267,7 +2279,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/137511/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2326,6 +2338,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dolee.cn/intro/shop/203914/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://dolee.cn/intro/shop/205276/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -2339,7 +2357,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/212921/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2387,7 +2405,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/216735/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2405,7 +2423,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/223272/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2429,7 +2447,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/233564/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2447,7 +2465,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/235002/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2471,7 +2489,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/236589/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/shop/236721/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2495,13 +2519,13 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/238699/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/239119/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2530,12 +2554,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dolee.cn/intro/shop/242002/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://dolee.cn/intro/shop/242809/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -2549,7 +2567,7 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/244904/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2561,7 +2579,25 @@
   </url>
   <url>
     <loc>https://dolee.cn/intro/shop/246039/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/shop/247034/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/shop/247066/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/shop/247290/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2569,289 +2605,289 @@
   <!-- CITIES:AUTO(由 tools/gen_city_pages.js 维护,勿手改本区间) -->
   <url>
     <loc>https://dolee.cn/intro/city/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/chongqing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/chengdu/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/luoyang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/guangzhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/nanning/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/hangzhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/shenzhen/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/qingdao/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/nanjing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/hefei/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/lijiang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/jinhua/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/beijing/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/kunming/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/ningbo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/guiyang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/yinchuan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/chizhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/xishuangbanna/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/linyi/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/quanzhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/nanyang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/huainan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/taiyuan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/foshan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/chengde/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/shaoyang/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/jiangmen/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/dongguan/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/zhuhai/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/zhongshan/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/fuzhou2/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/zhengzhou/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/taian/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/shenyang/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/maoming/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/fuyang/</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://dolee.cn/intro/city/xian/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/jinan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/shaoyang/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/jiangmen/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/dongguan/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/zhuhai/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/zhongshan/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/fuzhou2/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/zhengzhou/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/taian/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/shenyang/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/maoming/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/fuyang/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://dolee.cn/intro/city/xian/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/shanghai/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/langfang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/huizhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/wuhan/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/zibo/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/suzhou/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/jiujiang/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://dolee.cn/intro/city/dalian/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
