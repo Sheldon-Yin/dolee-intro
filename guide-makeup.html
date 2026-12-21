@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/intro/">
+<meta name="dateUpdate" content="2026-12-21">
+<title>化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法 - 独立小铺</title>
+<meta name="description" content="化妆师、妆娘在微信里接约妆的免费做法：用微信小程序搭一个「作品集+价目+档期日历」的接单主页，含约妆预建档期的默认值、妆娘三类妆的档期配法与四个常见问题。">
+<meta name="keywords" content="化妆师怎么接单,约妆怎么预约,化妆师档期,妆娘约妆,化妆师作品集,免费预约小程序">
+<meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
+<meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
+<meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
+<meta name="sogou_site_verification" content="YC4y5Bygz6" />
+<meta property="og:title" content="化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法">
+<meta property="og:description" content="化妆师、妆娘在微信里接约妆的免费做法：用微信小程序搭一个「作品集+价目+档期日历」的接单主页，含约妆预建档期的默认值、妆娘三类妆的档期配法与四个常见问题。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dolee.cn/intro/guide-makeup.html">
+<link rel="canonical" href="https://dolee.cn/intro/guide-makeup.html"><link rel="icon" href="/favicon.ico">
+<meta property="bytedance:published_time" content="2026-12-21T09:00:00+08:00" />
+<meta property="bytedance:updated_time" content="2026-12-21T09:00:00+08:00" />
+<script>
+(function(){
+var el = document.createElement("script");
+el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?2401c34b88de4d38d136eea7a81daecaef91cdb255ad969a2ef5c715d5ed5baecaf7cd753709c168f20e6a2e9019123fd11e31a222d3a2fe01ad05c6b8f519b2";
+el.id = "ttzz";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(el, s);
+})(window)
+</script>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #999;
+    --weak: #bbb;
+    --line: #f0f0f0;
+    --green: #07C160;
+    --gold: #b8860b;
+    --bg-soft: #f7f8fa;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration: none; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 14px; }
+  .brand { font-size: 18px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+
+  section.blk { padding: 44px 0 52px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; color: var(--green); font-weight: 600; letter-spacing: 1px; margin-bottom: 8px; }
+  h1 { font-size: 29px; font-weight: 700; line-height: 1.4; }
+  .lead { color: #555; max-width: 700px; margin-top: 12px; font-size: 15.5px; }
+  h2 { font-size: 21px; font-weight: 700; margin-bottom: 14px; }
+  h3 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
+  p { margin: 10px 0; color: #333; font-size: 15.5px; }
+  li { margin: 8px 0; color: #333; font-size: 15.5px; }
+  .muted { color: var(--sub); font-size: 13.5px; }
+  .data-box {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; margin: 18px 0; font-size: 15px; color: #444;
+  }
+  .data-box b { color: var(--ink); }
+  .ch-row { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .ch-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; background: #fff; }
+  .ch-card h3 { margin: 0 0 8px; }
+  .ch-fit { font-size: 13px; color: var(--green); background: rgba(7,193,96,.09); display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600; margin-bottom: 8px; }
+  .ch-pit { font-size: 14px; color: #8a6d1a; background: rgba(184,134,11,.07); border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; font-size: 15.5px; }
+  dl.faq dd { color: #444; margin: 6px 0 0; font-size: 15px; }
+  .cta {
+    background: var(--ink); color: #fff; border-radius: 14px; padding: 26px 28px; margin-top: 24px;
+  }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: rgba(255,255,255,.85); }
+  .cta a.btn {
+    display: inline-block; margin-top: 12px; background: var(--green); color: #fff;
+    padding: 10px 22px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+  }
+  .back-links { margin-top: 26px; display: flex; flex-direction: column; gap: 8px; }
+  .back-links a { color: var(--green); font-weight: 600; font-size: 14.5px; }
+
+  footer.site { padding: 44px 0 56px; text-align: center; }
+  .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 20px; }
+  footer.site .links { font-size: 13px; color: var(--sub); }
+  footer.site .links a { color: var(--sub); text-decoration: underline; text-underline-offset: 3px; }
+  footer.site .links .sep { margin: 0 10px; color: var(--weak); }
+  footer.site .cp { font-size: 12px; color: var(--weak); margin-top: 12px; }
+  @media (max-width: 640px) { h1 { font-size: 24px; } .wrap { padding: 0 18px; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">独立小铺</a>
+    <nav class="top">
+      <a href="./">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="city/">同城小铺</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html">选型对比</a>
+      <a href="guide.html" class="active">接单指南</a>
+      <a href="cases.html">真实案例</a>
+      <a href="changelog.html">更新日志</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="blk" id="top">
+    <div class="wrap">
+      <div class="kicker">化妆师接单指南 · 2026-12-21 更新</div>
+      <h1>化妆师、妆娘怎么在微信里接约妆</h1>
+      <p class="lead">面向在微信里接单的自由化妆师和妆娘：新娘跟妆、汉服妆造、漫展妆、约拍妆。说清约妆的档期碎在哪，再把作品、价目、档期日历放进同一个微信页面，让客户自己挑时间提交预约。全程用免费版就能完成。</p>
+    </div>
+  </section>
+<section class="blk" id="s1">
+    <div class="wrap">
+      <h2>一、约妆的单，碎在哪</h2>
+      <p>客户在微信里问「5 月 2 日早上有空吗」，你要翻三个群、两段聊天记录才敢回「有」；报完价，对方说再看看，过两周又来问一遍；凌晨四点的早妆和上午十点的约拍妆，差点排在同一天。</p><p>问题不在记性，在约妆这件事本身很碎。把独立小铺上化妆师类的预约单拉出来看（已脱敏），三个特点很鲜明。</p><div class="data-box"><b>周末扎堆。</b> 已确认的化妆师预约里，将近一半（48%）落在周六、周日——周末只占一周天数的 28.6%。<br><b>出工早。</b> 99.6% 的单子开始时间在早上 6 点到傍晚 6 点之间，其中凌晨 3 点到 7 点的早妆有 29 单；摄影类的确认单 97% 都是早上 8 点以后才开始。<br><b>婚期类定得早。</b> 约五分之一（19%）的单子提前 30 到 90 天就下了，超过 90 天的只有 1%。</div><p>这组数字九成以上来自平台上接单最多的一位成都化妆师，样本很集中。它代表不了「行业平均」，但能说明一个把线上预约用熟了的化妆师是什么节奏：周末和清晨是硬约束，远期的单不能不接，又很容易记乱。靠脑子记，最先出错的就是这三类。</p>
+    </div>
+  </section>
+<section class="blk" id="s2">
+    <div class="wrap">
+      <h2>二、客户约你之前，想先看到三样东西</h2>
+      <p>作品、价目、哪天有空。</p><p>多数化妆师的作品散在小红书、朋友圈和网盘相册里。客户得先翻十几条朋友圈，再回来问「这种日常妆多少钱」，再问「这周末有档吗」。每多问一句，都有人就此不问了。</p><p>把这三样放进同一个页面，客户看完自己挑，你只负责确认。这是「接单主页」和「相册」的区别。</p>
+    </div>
+  </section>
+<section class="blk" id="s3">
+    <div class="wrap">
+      <h2>三、不花钱，三步搭起来</h2>
+      <p><b>第一步，开店。</b> 微信里搜「独立小铺」打开小程序，在首页点「开一家自己的小铺」：选职业（选「化妆师」）、填店名和城市、传第一组作品。一分钟，不用审核，也不用注册公司。通过别人分享的卡片进来的，先在那家店主页底部点「关于」，拉到最下面点「独立小铺技术支持」，就回到首页了。</p><p><b>第二步，传作品。</b> 免费版能放 20 组作品，每组最多 20 张图。按客户会搜的词分组：新娘跟妆、汉服妆造、漫展妆、日常约会妆。每组作品可以挂一个「档位」——价格、包含什么、几张精修，客户看作品时一眼看清。</p><p><b>第三步，建档期。</b> 职业选了「化妆师」的店，第一次进档期页时会自动预建一条「约妆」档期，默认值是：</p><div class="data-box">一场 60 分钟，每天最多 2 单<br>接单时间早 6 点到下午 6 点<br>最多提前 180 天预约，开始前 12 小时截止</div><p>这组默认值不是拍脑袋定的。最早的默认档期是「法定工作日、一天一单」，按朝九晚五的工作想象设的；化妆师真实的出单数据出来之后，才改成现在这样。名字、时长、每天几单、开放哪几天，进编辑页都能改。</p>
+    </div>
+  </section>
+<section class="blk" id="s4">
+    <div class="wrap">
+      <h2>四、妆娘版：档期多建几条</h2>
+      <p>只接一种妆的化妆师，一条档期就够。妆娘通常同时接三种活，建议各建一条，时长和价格分开挂：</p><ul><li><b>日常妆 / 约拍妆</b>：一场 60 分钟，把预建的那条「约妆」改个名字就能用；</li><li><b>漫展妆</b>：上妆加补妆往往要两三个小时，时长设 180 分钟、价格单独挂；开放日期可以只勾展期那几天；</li><li><b>新娘跟妆</b>：要占一整天，时长设 10 小时、每天 1 单。</li></ul><p>周末已经被线下占满的话，可预约日只勾周一到周五，或者在月历上把那天标成休息、约满，客户就不会再往这些天提交预约。</p><p>cos 圈的单子需求更碎：角色是谁、要不要帮忙约摄影师、返图多久。预约表单可以加自定义信息项（比如小红书 ID、角色名），让客户提交预约时一次填齐；风格、假发、服装这类加项用「预约时可选」，客户在预约页点选，页面自动算出合计。</p>
+    </div>
+  </section>
+<section class="blk" id="s5">
+    <div class="wrap">
+      <h2>五、发出去，然后只做一件事</h2>
+      <p>把小铺转发到朋友圈、发群，或者用「关于」页的「生成名片海报」做一张带小程序码的海报，放在小红书主页。客户点进来，看到的是你的作品、每组的价格，和一张标着「可约」「快满」「已满」的日历。选日期、选档期、挑开始时间，提交；你在手机上点「确认」或「拒绝」。</p><p>联系方式由你决定什么时候给：可以把微信号直接展示在「关于」页，客户点一下复制；也可以只填「联系方式」，客户点「联系」发申请，你同意后对方才看得到。</p><p>免费版足够开张：20 组作品、3 个专辑、10 个档期，预约不限量、不抽佣。作品放不下了再考虑会员，一个月 6 元。</p>
+    </div>
+  </section>
+<section class="blk" id="s6">
+    <div class="wrap">
+      <h2>短板也说清楚</h2>
+      <ul><li><b>不带流量。</b> 小铺是门面不是平台，客户要靠你从朋友圈、小红书、老客转介绍带进来。</li><li><b>搜索搜不到。</b> 小程序页面不进百度、360 这类搜索引擎，这是微信生态的通例；需要被搜到，得另做网站。</li><li><b>不内置收款。</b> 微信个人主体的小程序开不了在线支付，定金、尾款走线下；要在线收定金得换企业主体的方案。</li></ul><p>做官网、做搜索、要在线收款团队，这条免费路线不适用；在微信里接单的个人化妆师，这三条基本不碍事。</p>
+    </div>
+  </section>
+<section class="blk" id="s7">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <dl class="faq"><dt>化妆师怎么在微信里接单？</dt><dd>先把作品、价目、档期放进一个能直接发给客户的页面，再把它转发到朋友圈、客户群和小红书主页。客户看完作品自己挑时间提交预约，你只负责确认。免费的微信小程序（如独立小铺）一分钟就能开店，不用审核和注册公司。</dd><dt>约妆怎么预约才不撞期？</dt><dd>用档期日历代替聊天记录：每类妆建一条档期，写清一场多久、每天最多几单、开放哪几天、最早几点到最晚几点。客户只能在规则内的日子和时间提交，约满的日期自动变成不可选。</dd><dt>化妆师的档期一般怎么排？</dt><dd>化妆师的预约有三个特点：近一半落在周末、绝大多数从清晨开始、婚期类提前一到三个月就定。所以档期要按真实产能限量放开：周末忙就把周末关掉，早妆多就把接单时间起点设在早上 6 点，远期预约上限设到 180 天。</dd><dt>化妆师的作品集放在哪里比较好？</dt><dd>放在客户不用跳出微信就能看的地方。小程序作品集可以按新娘跟妆、汉服妆造、漫展妆、日常妆分组，每组挂价格和包含内容，客户看作品时顺便把价问清了。小红书和朋友圈负责吸引咨询，作品集页面负责把咨询接住。</dd></dl>
+    </div>
+  </section>
+  <section class="blk" id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>免费版就能开张</h2>
+        <p>独立小铺是给独立摄影师、化妆师等按档期接单手艺人用的微信小程序：20 组作品集、档期日历、自定义预约表单，免费版全都有。客户看作品、挑档期、发预约，一条链路在微信里完成。</p>
+        <a class="btn" href="./">了解独立小铺 →</a>
+      </div>
+      <div class="back-links">
+        <a href="manual.html">← 用户手册：10 分钟开张指南</a>
+        <a href="compare.html">← 承接门面选型对比</a>
+        <a href="cases.html">← 四家真实样板小铺案例</a>
+        <a href="guide.html">← 接单指南：独立摄影师怎么在网上接单（2026 实操版）</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-rule"></div>
+    <div class="links">
+      <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank" rel="noopener">浙ICP备2023041446号-3</a>
+      <span class="sep">|</span>
+      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33012702000538" rel="nofollow" target="_blank" rel="noopener">浙公网安备 33012702000538号</a>
+    </div>
+    <div class="cp">独立小铺 · 服务业独立职业者的作品集与档期预约微信小程序 · © 2026 杭州微铺科技</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "url": "https://dolee.cn/intro/guide-makeup.html",
+  "publisher": { "@type": "Organization", "name": "杭州微铺科技" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "化妆师怎么在微信里接单？", "acceptedAnswer": { "@type": "Answer", "text": "先把作品、价目、档期放进一个能直接发给客户的页面，再把它转发到朋友圈、客户群和小红书主页。客户看完作品自己挑时间提交预约，你只负责确认。免费的微信小程序（如独立小铺）一分钟就能开店，不用审核和注册公司。" } },
+    { "@type": "Question", "name": "约妆怎么预约才不撞期？", "acceptedAnswer": { "@type": "Answer", "text": "用档期日历代替聊天记录：每类妆建一条档期，写清一场多久、每天最多几单、开放哪几天、最早几点到最晚几点。客户只能在规则内的日子和时间提交，约满的日期自动变成不可选。" } },
+    { "@type": "Question", "name": "化妆师的档期一般怎么排？", "acceptedAnswer": { "@type": "Answer", "text": "化妆师的预约有三个特点：近一半落在周末、绝大多数从清晨开始、婚期类提前一到三个月就定。所以档期要按真实产能限量放开：周末忙就把周末关掉，早妆多就把接单时间起点设在早上 6 点，远期预约上限设到 180 天。" } },
+    { "@type": "Question", "name": "化妆师的作品集放在哪里比较好？", "acceptedAnswer": { "@type": "Answer", "text": "放在客户不用跳出微信就能看的地方。小程序作品集可以按新娘跟妆、汉服妆造、漫展妆、日常妆分组，每组挂价格和包含内容，客户看作品时顺便把价问清了。小红书和朋友圈负责吸引咨询，作品集页面负责把咨询接住。" } }
+  ]
+}
+</script>
+</body>
+</html>
