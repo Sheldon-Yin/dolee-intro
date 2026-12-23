@@ -1,8 +1,8 @@
 # dolee-intro — 独立小铺官网（dolee.cn）
 
-「独立小铺」是给独立摄影师、化妆师等个人服务者用的微信小程序：作品集排列（5 种版式）、档期预约日历、联系方式掌柜决策制、分享海报生成，基础功能免费。本仓库是官网 dolee.cn 的页面源码镜像，运营方为杭州微铺科技有限责任公司。
+「独立小铺」是给独立摄影师、化妆师等个人服务者用的微信小程序：作品集排列（5 种版式）、档期预约日历、联系方式掌柜决策制、分享海报生成，基础功能免费。2023 年 12 月上线，目前 20 多万注册用户、1,000 多家上传过作品的小铺。本仓库是官网 dolee.cn 的页面源码镜像，运营方为杭州微铺科技有限责任公司。
 
-**线上地址：[https://dolee.cn/intro/](https://dolee.cn/intro/)** · 微信「搜一搜」搜「独立小铺」也能直达小程序
+**线上地址：[https://dolee.cn/intro/](https://dolee.cn/intro/)** · 微信「搜一搜」搜「独立小铺」也能直达小程序 · 1 分钟视频介绍（B站）：[www.bilibili.com/video/BV1qBUSz3EAX](https://www.bilibili.com/video/BV1qBUSz3EAX/)
 
 ## 页面
 
@@ -14,6 +14,9 @@
 | 用户手册 | [/intro/manual.html](https://dolee.cn/intro/manual.html) | 2026-12-05 重组版：先看「搭出来长这样」（7 张真实界面效果图切换 + 同一组作品主页排版对比（默认排法之外还能换 5 种））→ 10 分钟开张四步 → 「我想……」6 组 22 条设置配方 + 3 个顺手小工具（电脑端全展开；手机端收起成 6 行目录，搜索和页内链接会自动展开）→ 掌柜们最常问的 28 问（带 FAQPage 结构化数据）→ 顾客指南与免费/会员对照；保留站内即时搜索与掌柜/顾客角色筛选 |
 | 选型对比 | [/intro/compare.html](https://dolee.cn/intro/compare.html) | 自建网站 / 入驻平台 / 小程序工具三条路的成本与取舍，另有「多工具拼凑 vs 一体化」专节 |
 | 真实案例 | [/intro/cases.html](https://dolee.cn/intro/cases.html) | 四位在用样板掌柜的小铺案例，支持网页端在线预览与扫码进店 |
+| 接单指南 | [/intro/guide.html](https://dolee.cn/intro/guide.html) 等 5 篇 | 按人群写的实操指南：[摄影师怎么在网上接单](https://dolee.cn/intro/guide.html) / [化妆师怎么接约妆](https://dolee.cn/intro/guide-makeup.html) / [免费做微信作品集](https://dolee.cn/intro/guide-free-portfolio.html) / [接单小程序怎么选](https://dolee.cn/intro/guide-choose.html) / [档期怎么排不撞期](https://dolee.cn/intro/guide-booking.html)，每篇带 FAQPage 结构化数据 |
+| 同城小铺 | [/intro/city/](https://dolee.cn/intro/city/) | 50 个城市的摄影师·化妆师作品集导航，每城只收录 ≥3 家开了公开作品的店 |
+| 掌柜店页 | /intro/shop/`<uid>`/ | 450 个开了公开作品的掌柜的纯静态页，每天 05:00 从生产库只读导出重建（`tools/export_shops_all.js` → `tools/gen_city_pages.js`） |
 | 更新日志 | [/intro/changelog.html](https://dolee.cn/intro/changelog.html) | 逐条发版记录，如实区分正式版与体验版 |
 
 ## 面向搜索引擎与 AI 的设计
