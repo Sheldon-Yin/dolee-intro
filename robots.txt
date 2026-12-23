@@ -35,6 +35,12 @@ Allow: /
 User-agent: Bytespider
 Allow: /
 
+User-agent: DoubaoBot
+Allow: /
+
+User-agent: PetalBot
+Allow: /
+
 User-agent: meta-externalagent
 Allow: /
 
