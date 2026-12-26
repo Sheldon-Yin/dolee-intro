@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/intro/">
+<meta name="dateUpdate" content="2026-12-26">
+<title>独立小铺主页风格怎么换？四套主题与邀请送会员玩法 - 独立小铺</title>
+<meta name="description" content="独立小铺主页风格教程：设置页「主页风格」四选一（素白、暖纸、豆沙、墨夜），新开摄影师店默认墨夜、自选永远优先，风格贯通作品详情、预约提交、专辑落地、预约记录；邀请送会员两条路：会员送朋友 30 天、邀请好友开店每月 3 个名额，附 6 问。">
+<meta name="keywords" content="独立小铺主页风格,独立小铺主题,独立小铺邀请好友,独立小铺会员,邀请好友开店,主页风格墨夜">
+<meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
+<meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
+<meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
+<meta name="sogou_site_verification" content="YC4y5Bygz6" />
+<meta property="og:title" content="独立小铺主页风格怎么换？四套主题与邀请送会员玩法">
+<meta property="og:description" content="独立小铺主页风格教程：设置页「主页风格」四选一（素白、暖纸、豆沙、墨夜），新开摄影师店默认墨夜、自选永远优先，风格贯通作品详情、预约提交、专辑落地、预约记录；邀请送会员两条路：会员送朋友 30 天、邀请好友开店每月 3 个名额，附 6 问。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dolee.cn/intro/guide-themes.html">
+<link rel="canonical" href="https://dolee.cn/intro/guide-themes.html"><link rel="icon" href="/favicon.ico">
+<meta property="bytedance:published_time" content="2026-12-26T09:00:00+08:00" />
+<meta property="bytedance:updated_time" content="2026-12-26T09:00:00+08:00" />
+<script>
+(function(){
+var el = document.createElement("script");
+el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?2401c34b88de4d38d136eea7a81daecaef91cdb255ad969a2ef5c715d5ed5baecaf7cd753709c168f20e6a2e9019123fd11e31a222d3a2fe01ad05c6b8f519b2";
+el.id = "ttzz";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(el, s);
+})(window)
+</script>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #999;
+    --weak: #bbb;
+    --line: #f0f0f0;
+    --green: #07C160;
+    --gold: #b8860b;
+    --bg-soft: #f7f8fa;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration: none; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 14px; }
+  .brand { font-size: 18px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+
+  section.blk { padding: 44px 0 52px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; color: var(--green); font-weight: 600; letter-spacing: 1px; margin-bottom: 8px; }
+  h1 { font-size: 29px; font-weight: 700; line-height: 1.4; }
+  .lead { color: #555; max-width: 700px; margin-top: 12px; font-size: 15.5px; }
+  h2 { font-size: 21px; font-weight: 700; margin-bottom: 14px; }
+  h3 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
+  p { margin: 10px 0; color: #333; font-size: 15.5px; }
+  li { margin: 8px 0; color: #333; font-size: 15.5px; }
+  .muted { color: var(--sub); font-size: 13.5px; }
+  .data-box {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; margin: 18px 0; font-size: 15px; color: #444;
+  }
+  .data-box b { color: var(--ink); }
+  .ch-row { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .ch-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; background: #fff; }
+  .ch-card h3 { margin: 0 0 8px; }
+  .ch-fit { font-size: 13px; color: var(--green); background: rgba(7,193,96,.09); display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600; margin-bottom: 8px; }
+  .ch-pit { font-size: 14px; color: #8a6d1a; background: rgba(184,134,11,.07); border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; font-size: 15.5px; }
+  dl.faq dd { color: #444; margin: 6px 0 0; font-size: 15px; }
+  .cta {
+    background: var(--ink); color: #fff; border-radius: 14px; padding: 26px 28px; margin-top: 24px;
+  }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: rgba(255,255,255,.85); }
+  .cta a.btn {
+    display: inline-block; margin-top: 12px; background: var(--green); color: #fff;
+    padding: 10px 22px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+  }
+  .back-links { margin-top: 26px; display: flex; flex-direction: column; gap: 8px; }
+  .back-links a { color: var(--green); font-weight: 600; font-size: 14.5px; }
+
+  footer.site { padding: 44px 0 56px; text-align: center; }
+  .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 20px; }
+  footer.site .links { font-size: 13px; color: var(--sub); }
+  footer.site .links a { color: var(--sub); text-decoration: underline; text-underline-offset: 3px; }
+  footer.site .links .sep { margin: 0 10px; color: var(--weak); }
+  footer.site .cp { font-size: 12px; color: var(--weak); margin-top: 12px; }
+  @media (max-width: 640px) { h1 { font-size: 24px; } .wrap { padding: 0 18px; } }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">独立小铺</a>
+    <nav class="top">
+      <a href="./">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="city/">同城小铺</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html">选型对比</a>
+      <a href="guide.html" class="active">接单指南</a>
+      <a href="cases.html">真实案例</a>
+      <a href="changelog.html">更新日志</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="blk" id="top">
+    <div class="wrap">
+      <div class="kicker">功能教程 · 2026-12-26 更新</div>
+      <h1>主页风格四选一，邀请好友送会员</h1>
+      <p class="lead">12 月两批更新给掌柜的两件事：顾客看到的主页可以四选一风格（素白、暖纸、豆沙、墨夜），新开店的摄影师默认墨夜、自己选过永远优先；邀请裂变送会员活动，付费会员能送朋友 30 天会员，邀请好友开店每月 3 个名额。规则取自官网更新日志，手册没写到的步骤只说功能在哪。</p>
+    </div>
+  </section>
+<section class="blk" id="intro">
+    <div class="wrap">
+      
+      <p>12 月的独立小铺动了两处一眼能看到的地方：顾客看到的主页，和邀请好友的会员活动。这篇把两件事讲清楚——主页风格在哪儿换、四套各叫什么、默认规则怎么算、风格会带到哪些页面；邀请送会员的两条路，各是谁发起、谁得多少、名额怎么算。两件事互不依赖，用哪件看哪节。两件事都已在正式版里：主页风格 12 月 17 日起、邀请活动 12 月上旬起；规则以官网<a href="changelog.html" style="color:var(--green);font-weight:600;">更新日志</a>为准。</p>
+    </div>
+  </section>
+<section class="blk" id="s2">
+    <div class="wrap">
+      <h2>主页风格：设置页里四选一</h2>
+      <p>顾客看的小铺主页，12 月中旬改版后分成作品、专辑、档期、关于四个 tab；顶部署名栏放头像、店名和「预约 / 联系」，往下滚动时自动收起，不挡内容。掌柜这边对应的设置是「主页风格」：素白、暖纸、豆沙、墨夜，四选一。</p><p>默认规则有两条。一是 2026-12-17 起新开店的摄影师店，默认给「墨夜」；二是只要你自己选过任何一套，永远以你选的为准——默认值只对没选过的店生效。</p><p>风格换的是墨色系：主页的字、线、底色、按钮跟着换；绿色「可约」、橙色「快满」、红色「满」这些表示档期状态的颜色不随主题变，顾客不会因为换了风格就看错日子。哪一套配你的作品，进设置页挨个选一遍最直观；选完不合意，随时换回别的——你自己选过的，永远优先。</p>
+    </div>
+  </section>
+<section class="blk" id="s3">
+    <div class="wrap">
+      <h2>风格会带到哪些页面</h2>
+      <p>风格不只套在主页上。从主页点进去的页面跟着换：作品详情、预约提交、专辑落地、预约记录。顾客从你分享的卡片进来，点开一组作品、挑好日子提交预约、回头查看预约记录，走的是同一套视觉。</p><p>这些页面本身也在 12 月的改版里重做过：提交预约前多一步确认面板，档期、档位、开始时间、合计摆在一起，点「确认提交」才发单；档期日历里的「休 / 满 / 排不进」可以点开看原因；进预约页时，档位默认选中第一个还能选的。风格换上去，这些交互照常工作。</p><p>改版和换风格都不动数据：顾客填写的内容、校验规则、提交的预约单都没有变。风格管的是「看起来怎么样」，不是「怎么运转」。</p>
+    </div>
+  </section>
+<section class="blk" id="s4">
+    <div class="wrap">
+      <h2>邀请裂变送会员：两条路</h2>
+      <p>这个活动随 12 月上旬那批更新上线，入口在会员页。两条路规则不同，别混淆：</p><ul><li><b>会员请客</b>：付费会员（¥6/月 或 ¥60/年）可以把 30 天会员送给朋友。朋友点开领取就得到 30 天会员；发起的你自己没有回报——这条路的规则就是单纯请客，只有付费会员能发起（付费过才算；靠邀请得到的赠送会员期不算）。</li><li><b>邀请开店</b>：非付费掌柜邀请好友开店。好友必须是第一次使用独立小铺的新人，点开邀请、开出自己的第一家店（上传第一组作品）才算成功；好友得 15 天会员，你得 30 天会员。每月 3 个名额，先到先得。</li></ul><p>两条路都在会员页的活动入口里，可以生成邀请海报。两点细节：请客的对象是现在不是会员、且从没被请过的朋友；请客卡和邀请卡都支持一卡多人——发进群里，几个人各领各的、各算各的。还没付费过的掌柜走邀请开店这条路；付费会员走请客。</p>
+    </div>
+  </section>
+<section class="blk" id="s5">
+    <div class="wrap">
+      <h2>几条边界，说在前面</h2>
+      <ul><li>靠邀请开店拿到会员期的，不算付费会员——这份赠送的会员不能拿去请客。想走请客那条路，得是付费会员（以是否付费过为准）。</li><li>名额每月 3 个、先到先得；邀请几个人各算各的进度，被邀请的必须是没用过独立小铺的新人。</li><li>风格怎么换都不碰你的数据：作品、价目、档期和已提交的预约单都照旧。</li></ul>
+    </div>
+  </section>
+<section class="blk" id="s6">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <dl class="faq"><dt>独立小铺主页风格在哪儿设置？</dt><dd>在掌柜的设置页里找「主页风格」，素白、暖纸、豆沙、墨夜四选一。这套风格用在顾客看的主页上，并贯通到作品详情、预约提交、专辑落地、预约记录页。</dd><dt>四套风格分别长什么样？</dt><dd>四套的差别在墨色系：字、线、底色、按钮不同；绿可约、橙快满、红满这些状态色四套都一样。哪套配你的作品，进设置页挨个选一遍最直观；自己选过的永远优先，新店默认的墨夜不合意就换。</dd><dt>新开店为什么默认是墨夜？</dt><dd>2026-12-17 起的规则：新开店的摄影师店默认「墨夜」。这是默认值，不是强制——你自己选过任何一套之后，永远以你选的为准。</dd><dt>邀请好友能得什么？</dt><dd>两条路。付费会员请客：朋友领 30 天会员，自己无回报；非付费掌柜邀请开店：好友开店成功，好友得 15 天、你得 30 天，每月 3 个名额先到先得。入口都在会员页，可生成邀请海报。</dd><dt>靠邀请得的会员算付费会员吗？</dt><dd>不算。邀请开店拿到的是赠送的会员期，你的付费状态不变，这份赠送会员也不能拿去请客；请客只对付费会员开放（以是否付费过为准）。</dd><dt>换风格、参加活动，会影响我的作品和预约吗？</dt><dd>不会。改版与四套风格只管顾客看到的样子，填写的内容、校验和提交的预约单都没有变；邀请活动的奖励是会员天数，不碰作品与预约数据。</dd></dl>
+    </div>
+  </section>
+  <section class="blk" id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>主页换个样子，就趁今天</h2>
+        <p>独立小铺是给按档期接单的摄影师、化妆师用的微信小程序：作品集、价目、档期日历装进一个页面，客户看作品、挑日子、发预约。主页风格四选一、邀请送会员都在小程序里，免费版就能开店——微信搜「独立小铺」先搭起来。</p>
+        <a class="btn" href="./">了解独立小铺 →</a>
+      </div>
+      <div class="back-links">
+        <a href="manual.html">← 用户手册：10 分钟开张指南</a>
+        <a href="compare.html">← 承接门面选型对比</a>
+        <a href="cases.html">← 四家真实样板小铺案例</a>
+        <a href="guide.html">← 接单指南：独立摄影师怎么在网上接单（2026 实操版）</a>
+        <a href="guide-makeup.html">← 接单指南：化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法</a>
+        <a href="guide-free-portfolio.html">← 接单指南：不花一分钱，摄影师怎么做微信作品集和预约主页</a>
+        <a href="guide-choose.html">← 接单指南：摄影师接单小程序怎么选？免费版和年费版差在哪</a>
+        <a href="guide-booking.html">← 接单指南：约拍档期怎么排才不撞期？摄影师、化妆师的档期设置指南</a>
+        <a href="guide-cities.html">← 接单指南：小城市摄影师怎么接单？非一线城市网上接单的实操与数据</a>
+        <a href="guide-works-count.html">← 接单指南：作品集要放多少组作品？882 家小铺的数据与排布建议</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-rule"></div>
+    <div class="links">
+      <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank" rel="noopener">浙ICP备2023041446号-3</a>
+      <span class="sep">|</span>
+      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33012702000538" rel="nofollow" target="_blank" rel="noopener">浙公网安备 33012702000538号</a>
+    </div>
+    <div class="cp">独立小铺 · 服务业独立职业者的作品集与档期预约微信小程序 · © 2026 杭州微铺科技</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "独立小铺主页风格怎么换？四套主题与邀请送会员玩法",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "url": "https://dolee.cn/intro/guide-themes.html",
+  "publisher": { "@type": "Organization", "name": "杭州微铺科技" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "独立小铺主页风格在哪儿设置？", "acceptedAnswer": { "@type": "Answer", "text": "在掌柜的设置页里找「主页风格」，素白、暖纸、豆沙、墨夜四选一。这套风格用在顾客看的主页上，并贯通到作品详情、预约提交、专辑落地、预约记录页。" } },
+    { "@type": "Question", "name": "四套风格分别长什么样？", "acceptedAnswer": { "@type": "Answer", "text": "四套的差别在墨色系：字、线、底色、按钮不同；绿可约、橙快满、红满这些状态色四套都一样。哪套配你的作品，进设置页挨个选一遍最直观；自己选过的永远优先，新店默认的墨夜不合意就换。" } },
+    { "@type": "Question", "name": "新开店为什么默认是墨夜？", "acceptedAnswer": { "@type": "Answer", "text": "2026-12-17 起的规则：新开店的摄影师店默认「墨夜」。这是默认值，不是强制——你自己选过任何一套之后，永远以你选的为准。" } },
+    { "@type": "Question", "name": "邀请好友能得什么？", "acceptedAnswer": { "@type": "Answer", "text": "两条路。付费会员请客：朋友领 30 天会员，自己无回报；非付费掌柜邀请开店：好友开店成功，好友得 15 天、你得 30 天，每月 3 个名额先到先得。入口都在会员页，可生成邀请海报。" } },
+    { "@type": "Question", "name": "靠邀请得的会员算付费会员吗？", "acceptedAnswer": { "@type": "Answer", "text": "不算。邀请开店拿到的是赠送的会员期，你的付费状态不变，这份赠送会员也不能拿去请客；请客只对付费会员开放（以是否付费过为准）。" } },
+    { "@type": "Question", "name": "换风格、参加活动，会影响我的作品和预约吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。改版与四套风格只管顾客看到的样子，填写的内容、校验和提交的预约单都没有变；邀请活动的奖励是会员天数，不碰作品与预约数据。" } }
+  ]
+}
+</script>
+</body>
+</html>
