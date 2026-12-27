@@ -14,10 +14,25 @@
 | 用户手册 | [/intro/manual.html](https://dolee.cn/intro/manual.html) | 2026-12-05 重组版：先看「搭出来长这样」（7 张真实界面效果图切换 + 同一组作品主页排版对比（默认排法之外还能换 5 种））→ 10 分钟开张四步 → 「我想……」6 组 22 条设置配方 + 3 个顺手小工具（电脑端全展开；手机端收起成 6 行目录，搜索和页内链接会自动展开）→ 掌柜们最常问的 28 问（带 FAQPage 结构化数据）→ 顾客指南与免费/会员对照；保留站内即时搜索与掌柜/顾客角色筛选 |
 | 选型对比 | [/intro/compare.html](https://dolee.cn/intro/compare.html) | 自建网站 / 入驻平台 / 小程序工具三条路的成本与取舍，另有「多工具拼凑 vs 一体化」专节 |
 | 真实案例 | [/intro/cases.html](https://dolee.cn/intro/cases.html) | 四位在用样板掌柜的小铺案例，支持网页端在线预览与扫码进店 |
-| 接单指南 | [/intro/guide.html](https://dolee.cn/intro/guide.html) 等 5 篇 | 按人群写的实操指南：[摄影师怎么在网上接单](https://dolee.cn/intro/guide.html) / [化妆师怎么接约妆](https://dolee.cn/intro/guide-makeup.html) / [免费做微信作品集](https://dolee.cn/intro/guide-free-portfolio.html) / [接单小程序怎么选](https://dolee.cn/intro/guide-choose.html) / [档期怎么排不撞期](https://dolee.cn/intro/guide-booking.html)，每篇带 FAQPage 结构化数据 |
+| 接单指南 | [/intro/guide.html](https://dolee.cn/intro/guide.html) 等 8 篇 | 按人群与场景写的实操指南（清单见下方「接单指南」），每篇带 FAQPage 结构化数据，数字只用平台汇总统计 |
 | 同城小铺 | [/intro/city/](https://dolee.cn/intro/city/) | 50 个城市的摄影师·化妆师作品集导航，每城只收录 ≥3 家开了公开作品的店 |
 | 掌柜店页 | /intro/shop/`<uid>`/ | 450 个开了公开作品的掌柜的纯静态页，每天 05:00 从生产库只读导出重建（`tools/export_shops_all.js` → `tools/gen_city_pages.js`） |
 | 更新日志 | [/intro/changelog.html](https://dolee.cn/intro/changelog.html) | 逐条发版记录，如实区分正式版与体验版 |
+
+## 接单指南（文章页，持续更新）
+
+每篇按一个人群或场景写，功能规则取自用户手册，数字只用平台汇总统计（截至各页标注的日期），文末附常见问答与 FAQPage 结构化数据。
+
+1. [独立摄影师怎么在网上接单（2026 实操版）](https://dolee.cn/intro/guide.html) — 五类接单渠道的诚实对比与选择顺序，开张头三周节奏，四个常见坑
+2. [化妆师怎么在微信里接约妆](https://dolee.cn/intro/guide-makeup.html) — 约妆档期的三个特点，接单主页三步搭法，妆娘三类妆的档期配置
+3. [不花一分钱，摄影师怎么做微信作品集和预约主页](https://dolee.cn/intro/guide-free-portfolio.html) — 免费版 0 元清单，开店到发出去四步，短板说明
+4. [摄影师接单小程序怎么选？免费版和年费版差在哪](https://dolee.cn/intro/guide-choose.html) — 摄影垂直 / 通用建站 / 通用预约三类工具怎么分，各家官网公开价格速览
+5. [约拍档期怎么排才不撞期](https://dolee.cn/intro/guide-booking.html) — 档期页五个设置各管什么，周末兼职约拍 / 全职跟拍 / 新娘跟妆的成套配置，撞档规则
+6. [小城市摄影师怎么接单？非一线城市网上接单的实操与数据](https://dolee.cn/intro/guide-cities.html) — 平台城市分布数据，小城市掌柜可照做的三件事
+7. [独立小铺主页风格怎么换？四套主题与邀请送会员玩法](https://dolee.cn/intro/guide-themes.html) — 素白、暖纸、豆沙、墨夜怎么选，风格贯通哪些页面，邀请好友送会员
+8. [作品集要放多少组作品？882 家小铺的数据与排布建议](https://dolee.cn/intro/guide-works-count.html) — 作品数量与访客、预约的关系，先传哪几组、传满怎么排
+
+完整清单（含新发布的篇目）见 [sitemap.xml](https://dolee.cn/sitemap.xml) 与 [llms.txt](https://dolee.cn/llms.txt)。
 
 ## 面向搜索引擎与 AI 的设计
 
