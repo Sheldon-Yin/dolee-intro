@@ -1,6 +1,6 @@
 # dolee-intro — 独立小铺官网（dolee.cn）
 
-「独立小铺」是给独立摄影师、化妆师等个人服务者用的微信小程序：作品集排列（5 种版式）、档期预约日历、联系方式掌柜决策制、分享海报生成，基础功能免费。2023 年 12 月上线，目前 20 多万注册用户、1,000 多家上传过作品的小铺。本仓库是官网 dolee.cn 的页面源码镜像，运营方为杭州微铺科技有限责任公司。
+「独立小铺」是给独立摄影师、化妆师等个人服务者用的微信小程序：作品集排列（5 种版式）、档期预约日历、联系方式掌柜决策制、分享海报生成，基础功能免费。2023 年 12 月上线，已服务独立创作者 2000+（摄影师、化妆师为主，覆盖全国 130+ 城市）。本仓库是官网 dolee.cn 的页面源码镜像，运营方为杭州微铺科技有限责任公司。
 
 **线上地址：[https://dolee.cn/intro/](https://dolee.cn/intro/)** · 微信「搜一搜」搜「独立小铺」也能直达小程序 · 1 分钟视频介绍（B站）：[www.bilibili.com/video/BV1qBUSz3EAX](https://www.bilibili.com/video/BV1qBUSz3EAX/)
 
@@ -47,6 +47,32 @@
 
 注意：本站页面带 `<base href="/intro/">`，页内 `#锚点` 链接会被浏览器解析成 `/intro/#锚点`（跳去首页）。用户手册已在脚本里把页内链接改写成「当前路径#锚点」并接管点击；以后别的页面要加页内锚点，也要照此处理。
 
+## 手机端转化（三态 + 一键拉起，2026-12-28 上线）
+
+手机上扫不了自己屏幕里的二维码。小程序是企业主体，可以用微信的**明文 URL Scheme** 从手机浏览器一键拉起，所以官网每个转化入口按访问设备给三种说法，**电脑端文案与原来一致**（爬虫、AI 信源读到的源码也是电脑端）：
+
+| 设备 | 创作者入口（首页 / 指南 / 对比 / 手册 / 日志 / 城市页「免费入驻」） | 顾客入口（店页 / 样板预览端；案例页只改说明） |
+|---|---|---|
+| 手机 · 微信外 | 首屏绿按钮「一键打开『独立小铺』小程序」→ 系统弹「在微信中打开」；没拉起（浏览器拦了 / 点了取消）2.5 秒后弹「没打开微信？复制名字，去微信里搜」兜底；卡片里另有「复制名字去微信搜」和可保存的小程序码 | 店页按钮区「一键进店」直达该店（scene 带店铺 id，归因同店码）；样板预览端点「去小程序…」先拉起，没拉起再弹码图指引；码图说明「保存码图 → 微信扫一扫 → 相册识别」 |
+| 手机 · 微信内 | 码放大到 200px，说明改「长按识别小程序码」（scheme 在微信内打不开，按钮不显示） | 同左；弹窗说明改长按识别 |
+| 电脑 | 原二维码 + 原两行说明 | 原样 |
+
+**一键拉起的三个前提与事实**
+- 链接格式：`weixin://dl/business/?appid=wx38200b62848b76c5&path=<页面>&query=<urlencode(scene=…)>`，不用调接口、不过期、不限生成量（打开端每天 600 万次上限）。进小程序的场景值是 **1286**。
+- 小程序后台要先把允许被拉起的页面 path 配进白名单：「账号设置 - 基本设置 - 隐私与安全 - 明文scheme拉起此小程序 → 配置」。它不是开关，是逐条配 path（`pages/home/home` 这种写法，不带开头的斜杠；多条用英文 `;` 分隔，最多 200 条），提交要管理员扫码。**2026-12-28 18:29 已配 `pages/home/home;pages/user/index`**。没配或 path 不在名单里时，点了照样能拉起微信，但微信显示「对不起，当前页面无法访问」——此时页面已经退到后台，不会走兜底，所以**以后新增拉起目标页，必须先去后台把 path 加上**。
+- `query` 统一写成 `scene=…`，与小程序码的 scene 同形（首页 `src=web_launch`、城市页 `src=web_city`、店页 `user_id=<uid>&src=web_shop`），小程序端现有的 `geo_qr` 归因和「不送回常逛小铺」的分流直接复用，**不用发版**。拼接在 `conv_patch.py` 的 `launch_href()` 和生成器的 `launchHref()`，两处一致由 `conv_sync_check.py` 核对。
+- 免广告：明文 Scheme 的链接**没有免广告参数**（官方只定义 appid / path / query / env_version 四个；分享卡用的 `isShowSplashAd=false` 属于「页面路径播控」，文档写明只限自定义路径的场景如聊天卡片，对 scheme 没有依据，所以不拼）。这条入口的封面广告走官方「场景值播控」：流量主后台 → 广告管理 → 封面广告 → 场景设置，**2026-12-28 18:45 已把「1286 - 明文scheme打开小程序」取消勾选**（已选 102 → 101 项，这一步没要管理员扫码）。官网的小程序码（微信内长按 / 扫码那条路）走官方「小程序码链接地址播控」：出码时传 `show_splash_ad:false`。**口径（2026-12-28 用户定）**：创作者入口全免——首页码 / 案例页码 / 更新日志码 / 手册码 / 城市入驻码，以及样板店的进店码；掌柜店码按会员状态——会员店免、免费店照旧带广告（和「会员的客户进小铺不被广告打扰」这项权益一致）。免广告的码一律是新文件名（原名加 `_na`；CDN 按路径缓存，同名覆盖不生效，旧图保留供回滚）：`gen_qrcodes_bulk.js` 出固定码 + 会员店码 + 城市码（增量，每晚刷新链自动补；换口径时 `--force`），`export_shops_all.js` / `export_showcase.js` 按会员状态给页面 `_na` 还是常规码，静态页里写死的码名由 `conv_patch.py` 的 qr-na 步骤换成 `_na`。要手动补码：`bash tools/geoops/deploy_conv.sh qrcodes`。
+
+- 组成：`assets/conv.css`、`assets/conv.js`（拉起失败判定 + 复制 + 底部指引 + 改写「扫码…」说明 + 埋点）、`assets/conv.gif`（1×1 透明图，请求落在 nginx access log 即埋点）。每页 `<head>` 里有一段 `<!-- conv:head -->…<!-- /conv:head -->`：设备判定内联脚本（给 `<html>` 加 `m` / `wx` 类，首屏不闪）+ 上面三个文件的引用。拉起按钮本身是 `<a href="weixin://…" data-conv-launch>`，没有 JS 也能点。
+- 接入方式有四条路，改卡片结构 / 版本号 / 设备判定 / scheme 格式时**四条一起改**：
+  1. 静态页（index / guide / compare / manual / changelog / cases / shop.html）：`python3 tools/geoops/conv_patch.py <intro目录> [--apply]`，幂等，带 `<!-- conv:… -->` 标记；shop.html 的脚本改写后会自动跑 `node --check`。
+  2. 指南文章页：`make_guide.py` 直接从 `conv_patch.py` 取文末转化卡（`guide_cta_html`），生成的页对第 1 条幂等。
+  3. 城市页 / 城市目录 / 掌柜店页：`tools/gen_city_pages.js`；样板店页：`tools/gen_shop_pages.js`。两个生成器里各有一份「转化组件」段，与 `conv_patch.py` 逐字对应——改完跑 `python3 tools/geoops/conv_sync_check.py` 对一遍。
+  4. 页面里原有的「微信扫码…」短说明：加 `data-conv="qr"`（码图说明）、`data-conv="qrbtn"`（指向码图的按钮）或 `data-conv-text` + `data-t-m` / `data-t-w`（整句改写），conv.js 在手机端改写。
+- 部署：`bash tools/geoops/deploy_conv.sh [assets|patch|gens|verify|all]`。首页有 cron 漂移，**只能在线上版上打补丁**（patch 阶段先全量预演、全过才写盘，备份在 `/root/backups/intro_conv_<日期>/`）。生成器替换后由 05:00 的 `refresh_shops.sh` 重出全部城市页 / 店页（不要手动跑刷新链）；模板变了，那一轮所有页的 dateUpdate / sitemap lastmod 会统一变成当天，属一次性。新指南页部署前先确认 `conv.css / conv.js` 已在线上（否则三态卡会三段同时显示）。
+- 看效果：`bash tools/geoops/conv_stats.sh 7 [--exclude 自家IP]`——按天列出手机浏览器 IP（加载过 conv.css 的，**不要拿「手机 UA 的 IP」当真人**，那里面绝大部分是爬虫和百度对首页的预抓）、看到转化入口的 IP、点拉起 / 没拉起、点复制，以及按位置的明细；小程序侧对账看 `geo_qr` 的 src。
+- 本地自检：`python tools/geoops/conv_shots.py [名字关键字]`——三种 UA + 固定视口 iframe 截图到 `tmp_conv_shots/`（桌面版 Chrome 窗口最小宽 500，不能直接拿 `--window-size=414` 当手机视口）；无头 Chrome 拉不起 `weixin://`，所以「点了首屏按钮」那张截到的就是兜底指引；城市页 / 店页要先在本地跑生成器并设 `CONV_GEN_DIR`。真机上的拉起只能人工验。
+
 ## 目录
 
 ```
@@ -57,14 +83,26 @@
 ├── robots.txt      爬虫规则（显式 allow AI 爬虫）
 ├── sitemap.xml
 ├── llms.txt        AI 爬虫结构化摘要
-├── assets/         页面图片（含三张店铺小程序码）
+├── assets/         页面图片（含三张店铺小程序码）+ conv.css / conv.js / conv.gif（手机端转化组件）
 └── tools/          运维脚本
     ├── export_showcase.js       只读导出样板店公开数据 → data/showcase.json（零统计污染）
-    ├── gen_shop_pages.js        从 showcase.json 生成 4 张样板店静态 SEO 页
+    ├── gen_shop_pages.js        从 showcase.json 生成样板店静态 SEO 页
+    ├── export_shops_all.js      只读导出合格掌柜数据 → /var/www/dolee-data/shops_all.json（web 根之外）
+    ├── gen_city_pages.js        城市页 + 城市目录 + 掌柜店页，每天 05:00 重出（refresh_shops.sh）
     ├── upload_assets_to_oss.js   图片批量上传阿里云 OSS（走 CDN）
     ├── gen_shop_qrcodes.js       微信小程序码批量生成（getwxacodeunlimit）
     ├── dolee_uv.sh               基于 nginx access.log 的 UV/PV 统计
     └── fix_root_location.sh      一次根路径 404 事故的 nginx 修复
+
+../tools/geoops/     官网发布与转化组件工具
+    ├── conv_patch.py        给静态页打手机端转化补丁（幂等；本地与服务器同一份）
+    ├── deploy_conv.sh       转化组件部署（资源 / 补丁 / 生成器 / 验证）
+    ├── conv_sync_check.py   生成器里的转化组件常量 vs conv_patch.py 逐字核对
+    ├── conv_stats.py/.sh    手机端转化日报（nginx 日志里的 conv.gif 埋点）
+    ├── conv_shots.py        转化组件三端截图自检
+    ├── make_guide.py        指南文章页生成（文末自带转化卡）
+    ├── guide_sandbox.py     指南发布前沙箱渲染
+    └── deploy_intro.sh      指南等静态页部署
 ```
 
 ## 部署形态
