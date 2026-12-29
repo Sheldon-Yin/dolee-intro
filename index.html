@@ -217,6 +217,11 @@ s.parentNode.insertBefore(el, s);
   .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 22px; }
 .sc-hint{font-size:15px;color:#07C160;font-weight:600;margin:6px 0 18px;}
 </style>
+<!-- conv:head -->
+<link rel="stylesheet" href="/intro/assets/conv.css?v=1228b">
+<script>(function(){var d=document.documentElement,u=navigator.userAgent||'',w=window.innerWidth||0,t=('ontouchstart' in window)||navigator.maxTouchPoints>1,m=/Mobile|Android|iPhone|iPod|HarmonyOS|OpenHarmony/i.test(u)||(/iPad|Macintosh/.test(u)&&navigator.maxTouchPoints>1)||(t&&w<1024);d.className+=' conv-on'+(m?' m':'')+(/MicroMessenger/i.test(u)?' wx':'');})();</script>
+<script defer src="/intro/assets/conv.js?v=1228b"></script>
+<!-- /conv:head -->
 </head>
 <body>
 
@@ -246,20 +251,19 @@ s.parentNode.insertBefore(el, s);
         <h1>独立小铺<br><span class="thin">服务业独立职业者的</span><br>作品集与档期预约小程序</h1>
         <p class="lead">把作品集、档期日历和客户预约装进一个微信小程序：客户打开你的小铺，看作品、挑日期、发预约，一气呵成。不需要建网站，不需要下载 App，微信里就能转发给任何人。</p>
         <p class="upt">本页内容更新于 2026-12-10 · 产品能力以微信小程序内实际提供为准</p>
-        <div class="hero-cta">
+        <div class="hero-cta"><!-- conv:cta --><a class="conv-cta-m" data-conv-launch data-pg="home-cta" href="weixin://dl/business/?appid=wx38200b62848b76c5&amp;path=pages/home/home&amp;query=scene%3Dsrc%3Dweb_launch">一键打开「独立小铺」小程序</a><a class="conv-cta-w" href="#home-qr">长按下方小程序码直接进入 ↓</a><!-- /conv:cta -->
           <a href="/intro/shop.html" class="pri">网页端预览样板小铺 →</a>
           <a href="/intro/manual.html" class="sec">阅读新版完整用户手册</a>
         </div>
         <div class="facts">
           <div><div class="num">3 年</div><div class="lbl">已服务独立创作者</div></div>
           <div><div class="num">2000+</div><div class="lbl">独立职业者在用</div></div>
-          <div><div class="num"><!-- SERVED_UV:AUTO(由 tools/update_home_stats.js 每日维护,勿手改本区间) -->25.5 万+<!-- /SERVED_UV:AUTO --></div><div class="lbl">已服务用户</div></div>
+          <div><div class="num"><!-- SERVED_UV:AUTO(由 tools/update_home_stats.js 每日维护,勿手改本区间) -->25.6 万+<!-- /SERVED_UV:AUTO --></div><div class="lbl">已服务用户</div></div>
           <div><div class="num">¥0</div><div class="lbl">基础功能永久免费</div></div>
         </div>
       </div>
-      <div class="hero-qr">
-        <img src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index.jpg" alt="独立小铺微信小程序码，微信扫码直接进入">
-        <div class="cap">微信扫码，直接进入小程序<br>也可以在微信「搜一搜」里搜「独立小铺」</div>
+      <div class="hero-qr" id=home-qr>
+        <!-- conv:card:home-hero --><div class="conv" data-pg="home-hero"><div class="conv-m"><div class="conv-t">打开「独立小铺」小程序</div><div class="conv-s">不用下载 App · 基础功能免费</div><a class="conv-btn" data-conv-launch data-pg="home-hero" href="weixin://dl/business/?appid=wx38200b62848b76c5&amp;path=pages/home/home&amp;query=scene%3Dsrc%3Dweb_launch">一键打开微信小程序</a><button type="button" class="conv-link" data-conv-copy data-pg="home-hero">没自动打开？复制名字，去微信搜</button><div class="conv-alt">或保存下面的小程序码，到微信「扫一扫」里点「相册」识别</div><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，可长按保存"></div><div class="conv-w"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码"><div class="conv-t">长按识别小程序码</div><div class="conv-s">直接进入独立小铺</div></div><div class="conv-p"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，微信扫码直接进入"><div class="conv-t">微信扫码，直接进入小程序<br>也可以在微信「搜一搜」里搜「独立小铺」</div></div></div><!-- /conv:card:home-hero -->
       </div>
     </div>
     <div class="wrap hero-shot">
@@ -409,8 +413,8 @@ s.parentNode.insertBefore(el, s);
           <div class="sc-line">汉服与旅拍，4 个专辑、21 个服务档位，累计 88 单预约</div>
           <a class="sc-preview-btn" href="/intro/shop/90/">网页端预览 →</a>
           <div class="sc-qr">
-            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_xingyu_index.jpg" alt="星隅小铺微信小程序码，扫码进入摄影师星隅的小铺">
-            <span>微信扫码进店</span>
+            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_xingyu_index_na.jpg" alt="星隅小铺微信小程序码，扫码进入摄影师星隅的小铺">
+            <span data-conv="qr">微信扫码进店</span>
           </div>
         </div>
         <div class="shop-card">
@@ -420,8 +424,8 @@ s.parentNode.insertBefore(el, s);
           <div class="sc-line">65 组主题作品大画廊，累计 2340 位访客</div>
           <a class="sc-preview-btn" href="/intro/shop/140/">网页端预览 →</a>
           <div class="sc-qr">
-            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_shiyue_index.jpg" alt="拾月·摄影小铺微信小程序码，扫码进入拾月·摄影的小铺">
-            <span>微信扫码进店</span>
+            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_shiyue_index_na.jpg" alt="拾月·摄影小铺微信小程序码，扫码进入拾月·摄影的小铺">
+            <span data-conv="qr">微信扫码进店</span>
           </div>
         </div>
         <div class="shop-card">
@@ -431,8 +435,8 @@ s.parentNode.insertBefore(el, s);
           <div class="sc-line">cos 正片 / 妆造 / 陪拍，15 组作品、5 类可约档期</div>
           <a class="sc-preview-btn" href="/intro/shop/214057/">网页端预览 →</a>
           <div class="sc-qr">
-            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_lili_index.jpg" alt="粒粒小铺微信小程序码，扫码进入摄影师粒粒的小铺">
-            <span>微信扫码进店</span>
+            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_lili_index_na.jpg" alt="粒粒小铺微信小程序码，扫码进入摄影师粒粒的小铺">
+            <span data-conv="qr">微信扫码进店</span>
           </div>
         </div>
         <div class="shop-card">
@@ -442,8 +446,8 @@ s.parentNode.insertBefore(el, s);
           <div class="sc-line">独立摄影妆摄一体，25 组作品，纯展示模式典范</div>
           <a class="sc-preview-btn" href="/intro/shop/238292/">网页端预览 →</a>
           <div class="sc-qr">
-            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_buchiyu_index.jpg" alt="不吃鱼小铺微信小程序码，扫码进入摄影师不吃鱼的小铺">
-            <span>微信扫码进店</span>
+            <img loading="lazy" src="https://cdn.qiongren.online/dolee/intro/assets/qr_buchiyu_index_na.jpg" alt="不吃鱼小铺微信小程序码，扫码进入摄影师不吃鱼的小铺">
+            <span data-conv="qr">微信扫码进店</span>
           </div>
         </div>
       </div>
@@ -563,8 +567,9 @@ s.parentNode.insertBefore(el, s);
         </div>
       </div>
       <div class="start-note">
-        微信扫码进入小程序 → 点「开一家小铺」跟着向导走，1 分钟开张。作品随时上传，档期随时调整，不需要任何资质审核，也不用等。
+        微信扫码，或在微信里搜一搜「独立小铺」进入小程序 → 点「开一家小铺」跟着向导走，1 分钟开张。作品随时上传，档期随时调整，不需要任何资质审核，也不用等。
       </div>
+      <!-- conv:card:home-start --><div class="conv-box"><div class="conv" data-pg="home-start"><div class="conv-m"><div class="conv-t">现在就用手机开一家</div><div class="conv-s">点一下就进小程序，1 分钟开张</div><a class="conv-btn" data-conv-launch data-pg="home-start" href="weixin://dl/business/?appid=wx38200b62848b76c5&amp;path=pages/home/home&amp;query=scene%3Dsrc%3Dweb_launch">一键打开微信小程序</a><button type="button" class="conv-link" data-conv-copy data-pg="home-start">没自动打开？复制名字，去微信搜</button><div class="conv-alt">或保存下面的小程序码，到微信「扫一扫」里点「相册」识别</div><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，可长按保存"></div><div class="conv-w"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码"><div class="conv-t">长按识别小程序码</div><div class="conv-s">直接进入独立小铺</div></div><div class="conv-p"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，微信扫码直接进入"><div class="conv-t">微信扫码，直接进入小程序<br>也可以在微信「搜一搜」里搜「独立小铺」</div></div></div></div><!-- /conv:card:home-start -->
     </div>
   </section>
 
@@ -660,7 +665,7 @@ s.parentNode.insertBefore(el, s);
         <p>接单平台（约拍平台、摄影平台）的模式是平台分发订单，你的客户关系沉淀在平台里；独立小铺的模式是你自己的店：客户直接进你的小铺，联系方式由你掌握，平台不做评价体系、不抽佣、不干预你和客户的沟通与定价。简单说，独立小铺不是给你派单的，是给你开门面的——流量仍来自你的小红书、朋友圈和口碑，小铺负责把来的人接住。</p>
       </div>
 
-      <p style="margin-top:26px;font-size:15px;color:#555" data-guides="1">接单指南·按职业看：<a href="/intro/guide.html" style="color:var(--green);font-weight:600">摄影师接单</a> · <a href="/intro/guide-makeup.html" style="color:var(--green);font-weight:600">化妆师接约妆</a> · <a href="/intro/guide-free-portfolio.html" style="color:var(--green);font-weight:600">免费做微信作品集</a> · <a href="/intro/guide-choose.html" style="color:var(--green);font-weight:600">接单小程序怎么选</a> · <a href="/intro/guide-booking.html" style="color:var(--green);font-weight:600">档期怎么排不撞期</a> · <a href="/intro/guide-cities.html" style="color:var(--green);font-weight:600">接单的人在哪些城市</a> · <a href="/intro/guide-themes.html" style="color:var(--green);font-weight:600">主页风格与邀请好友</a> · <a href="/intro/guide-works-count.html" style="color:var(--green);font-weight:600">作品集放几组</a> · <a href="/intro/guide-pricing.html" style="color:var(--green);font-weight:600">作品集怎么标价</a></p>
+      <p style="margin-top:26px;font-size:15px;color:#555" data-guides="1">接单指南·按职业看：<a href="/intro/guide.html" style="color:var(--green);font-weight:600">摄影师接单</a> · <a href="/intro/guide-makeup.html" style="color:var(--green);font-weight:600">化妆师接约妆</a> · <a href="/intro/guide-free-portfolio.html" style="color:var(--green);font-weight:600">免费做微信作品集</a> · <a href="/intro/guide-choose.html" style="color:var(--green);font-weight:600">接单小程序怎么选</a> · <a href="/intro/guide-booking.html" style="color:var(--green);font-weight:600">档期怎么排不撞期</a> · <a href="/intro/guide-cities.html" style="color:var(--green);font-weight:600">接单的人在哪些城市</a> · <a href="/intro/guide-themes.html" style="color:var(--green);font-weight:600">主页风格与邀请好友</a> · <a href="/intro/guide-works-count.html" style="color:var(--green);font-weight:600">作品集放几组</a> · <a href="/intro/guide-pricing.html" style="color:var(--green);font-weight:600">作品集怎么标价</a> · <a href="/intro/guide-pet.html" style="color:var(--green);font-weight:600">宠物摄影接预约</a></p>
     </div>
   </section>
 
