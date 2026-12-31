@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/intro/">
+<meta name="dateUpdate" content="2026-12-31">
+<title>预约字段怎么设？让顾客一次填齐，你不用再追问 - 独立小铺</title>
+<meta name="description" content="独立小铺预约字段设置指南：入口「预约设置 → 预约要填的信息」，最多 10 项、四种类型（单行、多行、图片每项最多 3 张、选项），可设必填；尺码妆造用选项、参考图用图片；改了不影响已提交的预约，预约详情一键复制，免费可用，附 6 问。">
+<meta name="keywords" content="独立小铺预约字段,预约要填的信息,自定义预约字段,约拍要顾客填什么,预约参考图怎么收,独立小铺预约设置">
+<meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
+<meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
+<meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
+<meta name="sogou_site_verification" content="YC4y5Bygz6" />
+<meta property="og:title" content="预约字段怎么设？让顾客一次填齐，你不用再追问">
+<meta property="og:description" content="独立小铺预约字段设置指南：入口「预约设置 → 预约要填的信息」，最多 10 项、四种类型（单行、多行、图片每项最多 3 张、选项），可设必填；尺码妆造用选项、参考图用图片；改了不影响已提交的预约，预约详情一键复制，免费可用，附 6 问。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dolee.cn/intro/guide-booking-fields.html">
+<link rel="canonical" href="https://dolee.cn/intro/guide-booking-fields.html"><link rel="icon" href="/favicon.ico">
+<meta property="bytedance:published_time" content="2026-12-31T09:00:00+08:00" />
+<meta property="bytedance:updated_time" content="2026-12-31T09:00:00+08:00" />
+<script>
+(function(){
+var el = document.createElement("script");
+el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?2401c34b88de4d38d136eea7a81daecaef91cdb255ad969a2ef5c715d5ed5baecaf7cd753709c168f20e6a2e9019123fd11e31a222d3a2fe01ad05c6b8f519b2";
+el.id = "ttzz";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(el, s);
+})(window)
+</script>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #999;
+    --weak: #bbb;
+    --line: #f0f0f0;
+    --green: #07C160;
+    --gold: #b8860b;
+    --bg-soft: #f7f8fa;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration: none; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 14px; }
+  .brand { font-size: 18px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+
+  section.blk { padding: 44px 0 52px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; color: var(--green); font-weight: 600; letter-spacing: 1px; margin-bottom: 8px; }
+  h1 { font-size: 29px; font-weight: 700; line-height: 1.4; }
+  .lead { color: #555; max-width: 700px; margin-top: 12px; font-size: 15.5px; }
+  h2 { font-size: 21px; font-weight: 700; margin-bottom: 14px; }
+  h3 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
+  p { margin: 10px 0; color: #333; font-size: 15.5px; }
+  li { margin: 8px 0; color: #333; font-size: 15.5px; }
+  .muted { color: var(--sub); font-size: 13.5px; }
+  .data-box {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; margin: 18px 0; font-size: 15px; color: #444;
+  }
+  .data-box b { color: var(--ink); }
+  .ch-row { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .ch-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; background: #fff; }
+  .ch-card h3 { margin: 0 0 8px; }
+  .ch-fit { font-size: 13px; color: var(--green); background: rgba(7,193,96,.09); display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600; margin-bottom: 8px; }
+  .ch-pit { font-size: 14px; color: #8a6d1a; background: rgba(184,134,11,.07); border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; font-size: 15.5px; }
+  dl.faq dd { color: #444; margin: 6px 0 0; font-size: 15px; }
+  .cta {
+    background: var(--ink); color: #fff; border-radius: 14px; padding: 26px 28px; margin-top: 24px;
+  }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: rgba(255,255,255,.85); }
+  .cta a.btn {
+    display: inline-block; margin-top: 12px; background: var(--green); color: #fff;
+    padding: 10px 22px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+  }
+  .back-links { margin-top: 26px; display: flex; flex-direction: column; gap: 8px; }
+  .back-links a { color: var(--green); font-weight: 600; font-size: 14.5px; }
+
+  footer.site { padding: 44px 0 56px; text-align: center; }
+  .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 20px; }
+  footer.site .links { font-size: 13px; color: var(--sub); }
+  footer.site .links a { color: var(--sub); text-decoration: underline; text-underline-offset: 3px; }
+  footer.site .links .sep { margin: 0 10px; color: var(--weak); }
+  footer.site .cp { font-size: 12px; color: var(--weak); margin-top: 12px; }
+  @media (max-width: 640px) { h1 { font-size: 24px; } .wrap { padding: 0 18px; } }
+</style>
+<!-- conv:head -->
+<link rel="stylesheet" href="/intro/assets/conv.css?v=1228b">
+<script>(function(){var d=document.documentElement,u=navigator.userAgent||'',w=window.innerWidth||0,t=('ontouchstart' in window)||navigator.maxTouchPoints>1,m=/Mobile|Android|iPhone|iPod|HarmonyOS|OpenHarmony/i.test(u)||(/iPad|Macintosh/.test(u)&&navigator.maxTouchPoints>1)||(t&&w<1024);d.className+=' conv-on'+(m?' m':'')+(/MicroMessenger/i.test(u)?' wx':'');})();</script>
+<script defer src="/intro/assets/conv.js?v=1228b"></script>
+<!-- /conv:head -->
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">独立小铺</a>
+    <nav class="top">
+      <a href="./">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="city/">同城小铺</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html">选型对比</a>
+      <a href="guide.html" class="active">接单指南</a>
+      <a href="cases.html">真实案例</a>
+      <a href="changelog.html">更新日志</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="blk" id="top">
+    <div class="wrap">
+      <div class="kicker">独立小铺功能教程 · 2026-12-31 更新</div>
+      <h1>预约字段怎么设？四种类型，各管一件事</h1>
+      <p class="lead">接一单要在微信里追问多少轮？「拍当天穿什么尺码」「有没有妆造需求」「能不能发几张想拍的感觉给我」，问题都差不多，每一单都问一遍。自定义预约字段（预约要填的信息）把这些固定问题变成预约单里的栏目：顾客提交预约时一次填齐，你接单时一张单全看全。最多 10 项，四种类型，可设必填，免费可用。规则以用户手册与现行版本为准。</p>
+    </div>
+  </section>
+<section class="blk" id="intro">
+    <div class="wrap">
+      
+      <p>接一单要在微信里追问多少轮？「拍当天穿什么尺码」「有没有妆造需求」「能不能发几张想拍的感觉给我」，问题都差不多，每一单都问一遍，问完还得自己记。自定义预约字段（预约要填的信息）把这些固定问题变成预约单里的栏目：顾客提交预约时一次填齐，你接单时一张单全看全。最多 10 项，四种类型，可设必填，免费可用。规则以<a href="manual.html" style="color:var(--green);font-weight:600;">用户手册</a>与现行版本为准。</p>
+    </div>
+  </section>
+<section class="blk" id="s2">
+    <div class="wrap">
+      <h2>入口在预约设置里</h2>
+      <p>「档期管理」页和「设置」页都有「预约设置」入口，进去就能看到「预约要填的信息」。这里加的每一项，都会出现在顾客的预约表单里：最多 10 项，每项可设必填。预约相关的其它规则（接单时间、预约时间限制、已约时段禁止再约）也收口在这一页，配完字段顺手就能把附近的规则一起看了。</p>
+    </div>
+  </section>
+<section class="blk" id="s3">
+    <div class="wrap">
+      <h2>四种类型，各问各的事</h2>
+      <p>字段类型就四种：单行、多行、图片（每项最多 3 张）、选项。没有单独的「数字」类型，身高、件数这类就让顾客在单行文本里填数字。</p><ul><li>单行是短答案。微信号、小红书号、拍摄地点、身高，都适合单行；</li><li>选项让顾客点选、不用打字。尺码（S / M / L）、妆造需求（自带妆造 / 需要妆造）、疫苗情况（已接种 / 未接种完）。一个选项字段最多 20 个选项，每个名称 10 字以内、不重复；可以设单选或多选，多选还能限制最多选几个；</li><li>多行是长一点的描述。想拍的想法、风格要求、身体情况备注；</li><li>图片收参考图、付款截图、疫苗本，每项最多 3 张。</li></ul><p>不知道该问什么，从最近三单的微信记录里找：你反复追问的问题，就是该变成栏目的问题。拍照的常问尺码、身高和参考图，化妆的常问妆造需求和到场时间，按自己的职业和拍摄类型倒推，别照抄别人的清单。</p><p>每项都有一个名称，还可以留一句填写提示（顾客没输入时显示的占位文字），把「要填什么格式」写在提示里能省掉返工。</p><p>栏目是替你省时间的，别做成问卷。固定问的就 3~5 项，其余想起来再加，上限 10 项，够用。</p>
+    </div>
+  </section>
+<section class="blk" id="s4">
+    <div class="wrap">
+      <h2>必填只给缺了没法拍的项</h2>
+      <p>每一项都可以设必填，设了必填的项顾客没填，提交时会被拦下提示。所以必填要吝啬。用户手册给的建议是把微信号设成必填，接受预约后你要能联系上人；需要的话再加一项「拍摄地点」，或让顾客传参考图。像「想拍的想法」「参考图」这类有了更好、没有也能拍的，设成选填，别把顾客挡在提交这一步。</p>
+    </div>
+  </section>
+<section class="blk" id="s5">
+    <div class="wrap">
+      <h2>改字段，老预约不受影响</h2>
+      <p>字段随时能改：加一项、删一项、改必填，都不影响已经提交的预约，顾客提交那一刻，填的内容就随单存档了。没配置过自定义字段的店完全不受影响，老预约单完全兼容。所以不用等「想清楚再配」：先配最急的两三项，用两周再调。</p>
+    </div>
+  </section>
+<section class="blk" id="s6">
+    <div class="wrap">
+      <h2>顾客填的内容，有三个地方能看</h2>
+      <p>提交的预约在「消息」里的「预约」，点开预约详情，填的内容都在里面，文本可以一键复制。你接受预约后生成的日程，顶部有一张关联预约单的缩略卡，顾客填的自定义字段逐项列在上面（图片是缩略图），点开就能看完整预约单；顾客取消预约的话日程不删，卡上会标出来。提交之前顾客自己也有一步确认面板，填过的内容会列出来让他核对一遍，减少填错的返工。</p>
+    </div>
+  </section>
+<section class="blk" id="s7">
+    <div class="wrap">
+      <h2>这项功能不收费</h2>
+      <p>自定义预约字段是免费功能：官方产品清单里写着，免费版「全套档期预约与防撞档规则、自定义预约字段、联系申请、纯展示模式、海报生成、作品导出、记账与 30 天访客趋势全部免费可用」。最多 10 项是产品上限，不是免费额度，跟开不开会员无关。</p><p>字段配好后想再进一步：档期本身的排法看<a href="guide-booking.html" style="color:var(--green);font-weight:600;">档期设置指南</a>，价目怎么挂在<a href="guide-pricing.html" style="color:var(--green);font-weight:600;">作品集怎么标价</a>；想看一套按职业配好的字段示例（品种、疫苗、上门地址），看<a href="guide-pet.html" style="color:var(--green);font-weight:600;">宠物摄影师怎么接预约</a>。</p>
+    </div>
+  </section>
+<section class="blk" id="s8">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <dl class="faq"><dt>预约字段在哪里设置？</dt><dd>「档期管理」页或「设置」页进「预约设置」，打开「预约要填的信息」。最多 10 项，每项可设必填；改了字段不影响已经提交的预约。</dd><dt>自定义预约字段收费吗？</dt><dd>不收费。官方产品清单里，自定义预约字段列在免费版可用清单里；最多 10 项是产品上限，不是免费额度，跟会员无关。</dd><dt>顾客能传参考图吗？</dt><dd>能。字段类型选「图片」，顾客最多传 3 张；付款截图、疫苗本照片同理，都可以用图片字段收。</dd><dt>尺码、妆造需求这种，怎么让顾客选而不打字？</dt><dd>用「选项」字段：一个字段最多 20 个选项，每个名称 10 字以内、不重复；可设单选或多选，多选还能限制最多选几个。顾客点一下就选好，你收到的答案也规整。</dd><dt>改了字段，之前提交的预约会要求顾客补填吗？</dt><dd>不会。顾客提交那一刻填的内容已随单存档，之后加项、删项、改必填都不影响已提交的预约；没配置过字段的店也完全不受影响。</dd><dt>顾客填的内容我在哪里看？</dt><dd>「消息 → 预约」里点开预约详情，内容都在，文本可一键复制；接受预约后日程顶部有预约单缩略卡，自定义字段逐项列在上面（图片是缩略图），点开看完整单。</dd></dl>
+    </div>
+  </section>
+  <section class="blk" id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>让预约单替你把该问的问完</h2>
+        <p>独立小铺是给按档期接单的摄影师、化妆师用的微信小程序：顾客看作品、挑日子、按你设的字段一次填齐、发预约，你在「消息 → 预约」里接受就成。自定义预约字段免费可用——微信搜「独立小铺」，把追问交给预约单。</p>
+        <a class="btn" href="./">了解独立小铺 →</a>
+      </div>
+      <!-- conv:card:guide-cta --><div class="conv-box"><div class="conv" data-pg="guide-cta"><div class="conv-m"><div class="conv-t">打开小程序，免费开张</div><div class="conv-s">不用下载 App · 免费版就能开店接预约</div><a class="conv-btn" data-conv-launch data-pg="guide-cta" href="weixin://dl/business/?appid=wx38200b62848b76c5&amp;path=pages/home/home&amp;query=scene%3Dsrc%3Dweb_launch">一键打开微信小程序</a><button type="button" class="conv-link" data-conv-copy data-pg="guide-cta">没自动打开？复制名字，去微信搜</button><div class="conv-alt">或保存下面的小程序码，到微信「扫一扫」里点「相册」识别</div><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，可长按保存"></div><div class="conv-w"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码"><div class="conv-t">长按识别小程序码</div><div class="conv-s">直接进入独立小铺</div></div><div class="conv-p"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，微信扫码直接进入"><div class="conv-t">微信扫码，直接进入小程序<br>也可以在微信「搜一搜」里搜「独立小铺」</div></div></div></div><!-- /conv:card:guide-cta -->
+      <div class="back-links">
+        <a href="manual.html">← 用户手册：10 分钟开张指南</a>
+        <a href="compare.html">← 承接门面选型对比</a>
+        <a href="cases.html">← 四家真实样板小铺案例</a>
+        <a href="guide.html">← 接单指南：独立摄影师怎么在网上接单（2026 实操版）</a>
+        <a href="guide-makeup.html">← 接单指南：化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法</a>
+        <a href="guide-free-portfolio.html">← 接单指南：不花一分钱，摄影师怎么做微信作品集和预约主页</a>
+        <a href="guide-choose.html">← 接单指南：摄影师接单小程序怎么选？免费版和年费版差在哪</a>
+        <a href="guide-booking.html">← 接单指南：约拍档期怎么排才不撞期？摄影师、化妆师的档期设置指南</a>
+        <a href="guide-cities.html">← 接单指南：小城市摄影师怎么接单？非一线城市网上接单的实操与数据</a>
+        <a href="guide-themes.html">← 接单指南：独立小铺主页风格怎么换？四套主题与邀请送会员玩法</a>
+        <a href="guide-works-count.html">← 接单指南：作品集要放多少组作品？882 家小铺的数据与排布建议</a>
+        <a href="guide-pricing.html">← 接单指南：作品集怎么标价？953 家小铺里，作品上挂着价签的只有 13 家</a>
+        <a href="guide-pet.html">← 接单指南：宠物摄影师怎么接预约？把该问的提前问完</a>
+        <a href="guide-free-options.html">← 接单指南：不花钱做作品集：哪些工具有免费版</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-rule"></div>
+    <div class="links">
+      <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank" rel="noopener">浙ICP备2023041446号-3</a>
+      <span class="sep">|</span>
+      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33012702000538" rel="nofollow" target="_blank" rel="noopener">浙公网安备 33012702000538号</a>
+    </div>
+    <div class="cp">独立小铺 · 服务业独立职业者的作品集与档期预约微信小程序 · © 2026 杭州微铺科技</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "预约字段怎么设？让顾客一次填齐，你不用再追问",
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "url": "https://dolee.cn/intro/guide-booking-fields.html",
+  "publisher": { "@type": "Organization", "name": "杭州微铺科技" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "预约字段在哪里设置？", "acceptedAnswer": { "@type": "Answer", "text": "「档期管理」页或「设置」页进「预约设置」，打开「预约要填的信息」。最多 10 项，每项可设必填；改了字段不影响已经提交的预约。" } },
+    { "@type": "Question", "name": "自定义预约字段收费吗？", "acceptedAnswer": { "@type": "Answer", "text": "不收费。官方产品清单里，自定义预约字段列在免费版可用清单里；最多 10 项是产品上限，不是免费额度，跟会员无关。" } },
+    { "@type": "Question", "name": "顾客能传参考图吗？", "acceptedAnswer": { "@type": "Answer", "text": "能。字段类型选「图片」，顾客最多传 3 张；付款截图、疫苗本照片同理，都可以用图片字段收。" } },
+    { "@type": "Question", "name": "尺码、妆造需求这种，怎么让顾客选而不打字？", "acceptedAnswer": { "@type": "Answer", "text": "用「选项」字段：一个字段最多 20 个选项，每个名称 10 字以内、不重复；可设单选或多选，多选还能限制最多选几个。顾客点一下就选好，你收到的答案也规整。" } },
+    { "@type": "Question", "name": "改了字段，之前提交的预约会要求顾客补填吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。顾客提交那一刻填的内容已随单存档，之后加项、删项、改必填都不影响已提交的预约；没配置过字段的店也完全不受影响。" } },
+    { "@type": "Question", "name": "顾客填的内容我在哪里看？", "acceptedAnswer": { "@type": "Answer", "text": "「消息 → 预约」里点开预约详情，内容都在，文本可一键复制；接受预约后日程顶部有预约单缩略卡，自定义字段逐项列在上面（图片是缩略图），点开看完整单。" } }
+  ]
+}
+</script>
+</body>
+</html>
