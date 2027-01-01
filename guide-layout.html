@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base href="/intro/">
+<meta name="dateUpdate" content="2027-01-01">
+<title>作品墙五种排列怎么选？独立小铺主页排版指南 - 独立小铺</title>
+<meta name="description" content="独立小铺作品墙五种排列怎么选：一排二（默认）、大图一排一、瀑布流、大图+瀑布、一排三各是什么样，在「作品 → 管理 → 主页排列」随时换；单组作品详情页可在编辑页「展示排列」单独设；置顶、拖动排序与访客浏览影响，附 6 问。">
+<meta name="keywords" content="作品墙排列,独立小铺主页排版,作品集排版怎么选,瀑布流和一排二区别,作品置顶排序,独立小铺排列版式">
+<meta name="baidu-site-verification" content="codeva-irflJlZeFr" />
+<meta name="baidu-site-verification" content="codeva-SX8bYJkuwM" />
+<meta name="msvalidate.01" content="E82DB29CC58197048041CEEF1268A600" />
+<meta name="sogou_site_verification" content="YC4y5Bygz6" />
+<meta property="og:title" content="作品墙五种排列怎么选？独立小铺主页排版指南">
+<meta property="og:description" content="独立小铺作品墙五种排列怎么选：一排二（默认）、大图一排一、瀑布流、大图+瀑布、一排三各是什么样，在「作品 → 管理 → 主页排列」随时换；单组作品详情页可在编辑页「展示排列」单独设；置顶、拖动排序与访客浏览影响，附 6 问。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dolee.cn/intro/guide-layout.html">
+<link rel="canonical" href="https://dolee.cn/intro/guide-layout.html"><link rel="icon" href="/favicon.ico">
+<meta property="bytedance:published_time" content="2027-01-01T09:00:00+08:00" />
+<meta property="bytedance:updated_time" content="2027-01-01T09:00:00+08:00" />
+<script>
+(function(){
+var el = document.createElement("script");
+el.src = "https://lf1-cdn-tos.bytegoofy.com/goofy/ttzz/push.js?2401c34b88de4d38d136eea7a81daecaef91cdb255ad969a2ef5c715d5ed5baecaf7cd753709c168f20e6a2e9019123fd11e31a222d3a2fe01ad05c6b8f519b2";
+el.id = "ttzz";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(el, s);
+})(window)
+</script>
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --sub: #999;
+    --weak: #bbb;
+    --line: #f0f0f0;
+    --green: #07C160;
+    --gold: #b8860b;
+    --bg-soft: #f7f8fa;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    color: var(--ink);
+    background: #fff;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration: none; }
+
+  header.site {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,.94); backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; gap: 14px; }
+  .brand { font-size: 18px; font-weight: 700; letter-spacing: 1px; white-space: nowrap; }
+  nav.top { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+  nav.top::-webkit-scrollbar { display: none; }
+  nav.top a { font-size: 14px; color: #666; white-space: nowrap; flex: none; padding: 4px 0; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a.active { color: var(--ink); font-weight: 600; border-bottom: 2px solid var(--ink); }
+
+  section.blk { padding: 44px 0 52px; border-bottom: 1px solid var(--line); }
+  .kicker { font-size: 13px; color: var(--green); font-weight: 600; letter-spacing: 1px; margin-bottom: 8px; }
+  h1 { font-size: 29px; font-weight: 700; line-height: 1.4; }
+  .lead { color: #555; max-width: 700px; margin-top: 12px; font-size: 15.5px; }
+  h2 { font-size: 21px; font-weight: 700; margin-bottom: 14px; }
+  h3 { font-size: 17px; font-weight: 700; margin: 22px 0 8px; }
+  p { margin: 10px 0; color: #333; font-size: 15.5px; }
+  li { margin: 8px 0; color: #333; font-size: 15.5px; }
+  .muted { color: var(--sub); font-size: 13.5px; }
+  .data-box {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 12px;
+    padding: 18px 22px; margin: 18px 0; font-size: 15px; color: #444;
+  }
+  .data-box b { color: var(--ink); }
+  .ch-row { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 20px; }
+  .ch-card { border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; background: #fff; }
+  .ch-card h3 { margin: 0 0 8px; }
+  .ch-fit { font-size: 13px; color: var(--green); background: rgba(7,193,96,.09); display: inline-block; padding: 2px 10px; border-radius: 999px; font-weight: 600; margin-bottom: 8px; }
+  .ch-pit { font-size: 14px; color: #8a6d1a; background: rgba(184,134,11,.07); border-radius: 8px; padding: 8px 12px; margin-top: 10px; }
+  dl.faq dt { font-weight: 700; margin-top: 18px; font-size: 15.5px; }
+  dl.faq dd { color: #444; margin: 6px 0 0; font-size: 15px; }
+  .cta {
+    background: var(--ink); color: #fff; border-radius: 14px; padding: 26px 28px; margin-top: 24px;
+  }
+  .cta h2 { color: #fff; margin-bottom: 8px; }
+  .cta p { color: rgba(255,255,255,.85); }
+  .cta a.btn {
+    display: inline-block; margin-top: 12px; background: var(--green); color: #fff;
+    padding: 10px 22px; border-radius: 999px; font-weight: 600; font-size: 14.5px;
+  }
+  .back-links { margin-top: 26px; display: flex; flex-direction: column; gap: 8px; }
+  .back-links a { color: var(--green); font-weight: 600; font-size: 14.5px; }
+
+  footer.site { padding: 44px 0 56px; text-align: center; }
+  .foot-rule { width: 88px; height: 1px; background: rgba(0,0,0,.12); margin: 0 auto 20px; }
+  footer.site .links { font-size: 13px; color: var(--sub); }
+  footer.site .links a { color: var(--sub); text-decoration: underline; text-underline-offset: 3px; }
+  footer.site .links .sep { margin: 0 10px; color: var(--weak); }
+  footer.site .cp { font-size: 12px; color: var(--weak); margin-top: 12px; }
+  @media (max-width: 640px) { h1 { font-size: 24px; } .wrap { padding: 0 18px; } }
+</style>
+<!-- conv:head -->
+<link rel="stylesheet" href="/intro/assets/conv.css?v=1228b">
+<script>(function(){var d=document.documentElement,u=navigator.userAgent||'',w=window.innerWidth||0,t=('ontouchstart' in window)||navigator.maxTouchPoints>1,m=/Mobile|Android|iPhone|iPod|HarmonyOS|OpenHarmony/i.test(u)||(/iPad|Macintosh/.test(u)&&navigator.maxTouchPoints>1)||(t&&w<1024);d.className+=' conv-on'+(m?' m':'')+(/MicroMessenger/i.test(u)?' wx':'');})();</script>
+<script defer src="/intro/assets/conv.js?v=1228b"></script>
+<!-- /conv:head -->
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">独立小铺</a>
+    <nav class="top">
+      <a href="./">产品介绍</a>
+      <a href="shop.html">样板预览</a>
+      <a href="city/">同城小铺</a>
+      <a href="manual.html">用户手册</a>
+      <a href="compare.html">选型对比</a>
+      <a href="guide.html" class="active">接单指南</a>
+      <a href="cases.html">真实案例</a>
+      <a href="changelog.html">更新日志</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="blk" id="top">
+    <div class="wrap">
+      <div class="kicker">排版教程 · 2027-01-01 更新</div>
+      <h1>作品墙五种排列怎么选</h1>
+      <p class="lead">作品传上去了，访客进店第一眼看到的作品墙长什么样，取决于「主页排列」这个免费设置。独立小铺的主页作品墙有五种排列（默认一排二），单组作品的详情页还能单独设。规则以用户手册和 2026 年 12 月现行版本为准。</p>
+    </div>
+  </section>
+<section class="blk" id="intro">
+    <div class="wrap">
+      
+      <p>作品集放几组，决定「有多少内容」（这件事在<a href="guide-works-count.html" style="color:var(--green);font-weight:600;">作品集要放多少组作品</a>里写过）；排列版式决定「这些内容以什么样子出现」。同一套作品，一排二是齐整的两列，换成大图一排一就是整行通铺，气质完全不同。这个设置不花钱、随时换，值得花五分钟认真选一次。</p>
+    </div>
+  </section>
+<section class="blk" id="s2">
+    <div class="wrap">
+      <h2>五种排列，各是什么样</h2>
+      <p>主页作品墙的五种排列，名称是：<b>一排二</b>（默认）、<b>大图一排一</b>、<b>瀑布流</b>、<b>大图+瀑布</b>、<b>一排三</b>。用户手册的排版对比里，对各家的描述原话是：</p><div class="data-box"><b>一排二（默认）</b>：两列排开；置顶的作品排在最前<br><b>大图一排一</b>：每组作品独占一行<br><b>瀑布流</b>：左右两列按原图比例高低错落<br><b>大图+瀑布</b>：第一组作品做成头图，下面接两列<br><b>一排三</b>：三列小图，一屏看到更多作品</div><p>再补三条现行版本的卡片规则，选型时要用到：</p><ul><li>大图类的卡跟封面原图比例走：大图一排一、大图+瀑布的头图位置，横版封面整张露出，竖版封顶 4:5。</li><li>一排二、一排三是固定比例的格子卡：横版封面会被裁到接近竖版 4:5 的框里；竖版不受影响。</li><li>瀑布流每张按原图比例显示：横竖版都不裁，所以两列高低错落。</li></ul><p>另外，挂了档位的作品，价格贴在卡片右下角、和备注同一行；一排三的小卡同样带备注与价格。这层展示跟排列无关，选哪种都一样（没挂档位的作品自然没有价签）。</p>
+    </div>
+  </section>
+<section class="blk" id="s3">
+    <div class="wrap">
+      <h2>在哪儿换，换的是哪一层</h2>
+      <ul><li>主页作品墙：作品 → 管理 → 主页排列，选完即存，随时换。</li><li>单组作品的看图排版：在作品编辑页「展示排列」里单独设。主页用一个排法，某组最得意的作品点开后再换一个排法，两层互不影响。</li><li>排列只管「作品」这个 tab。专辑是另一种卡样：2026 年 12 月改版后是一排一件的通栏卡、图在上文字在下，不随主页排列变。想让顾客进店先看专辑，在专辑管理页打开「优先展示专辑」。两层设置的完整路径都在<a href="manual.html" style="color:var(--green);font-weight:600;">用户手册</a>的「我想……」里。</li></ul>
+    </div>
+  </section>
+<section class="blk" id="s4">
+    <div class="wrap">
+      <h2>置顶和排序怎么配合</h2>
+      <p>作品墙的顺序是三层规则：<b>置顶 &gt; 手动排序 &gt; 时间层</b>。</p><ul><li>置顶：作品页长按卡片（或点卡片右上角的「···」）置顶，它就固定在最前，不受后面新传的作品影响。</li><li>手动排序：作品管理页长按拖拽，保存即生效。</li><li>时间层：没手动排过序的新作品排最前，按发布时间倒序。你不动它，最新的作品自动站在前排。</li></ul><p>两个容易误解的点：</p><ol><li>置顶只管「排最前」。2026 年 12 月顾客主页改版后，置顶的作品不再被放大成头图；想要「开门就是一张大图」的效果，用大图+瀑布，它的第一组就是头图。</li><li>不想给看的设「未公开」。顾客看不到，自己还留着，比删除稳妥。</li></ol>
+    </div>
+  </section>
+<section class="blk" id="s5">
+    <div class="wrap">
+      <h2>对访客浏览的影响</h2>
+      <ul><li>封面裁切：竖版人像在哪种排列里都安全；横版在大图类整张露出、在格子类（一排二、一排三）会被裁。封面横竖的比例分布，直接决定哪种排列「不浪费」你的图。</li><li>一屏密度：一排三 &gt; 一排二 &gt; 大图类。作品多、想让人快速扫完，密度高的占优；作品少、想让每张都体面，大图类占优。</li><li>打开速度：作品多不用担心：超过 18 套分批渲染（2026 年 12 月版本），页面先把当前屏画出来。</li><li>标签筛选在排列之上：每组最多 5 个标签，主页顶部出筛选按钮；标签超过 4 个时右端出「全部 N 个」，点开是全部标签。排列决定图怎么铺，标签决定人怎么筛。</li></ul>
+    </div>
+  </section>
+<section class="blk" id="s6">
+    <div class="wrap">
+      <h2>按封面的横竖来选</h2>
+      <p>产品官方没有「哪种适合什么题材」的说明，下面是从上面这些规则推导的选法，供参考：</p><ul><li>封面以竖版人像为主（写真、亲子、婚纱大多如此）：一排二、一排三、瀑布流都合适，竖版不被裁。要整齐、有目录感选一排二；组数多、想一屏多看选一排三；想让每张按自己的比例舒展选瀑布流。</li><li>封面以横版场景为主（外景、旅拍、环境人像）：大图一排一或大图+瀑布，横版整张露出不被裁；第一组特别能打就用大图+瀑布让它当头图。</li><li>竖横混合、组数多：瀑布流，各按各的比例，谁也不裁谁。</li><li>作品还少（刚开店）：大图+瀑布或大图一排一，几组作品也能排出气势；等传到十几组再换回网格类，靠密度取胜。</li></ul><p>换了不满意随时换回去，作品本身、标签、专辑、预约都不受影响。主页风格（配色主题）是另一个设置，见<a href="guide-themes.html" style="color:var(--green);font-weight:600;">主页风格怎么换</a>。</p>
+    </div>
+  </section>
+<section class="blk" id="s7">
+    <div class="wrap">
+      <h2>常见问答</h2>
+      <dl class="faq"><dt>独立小铺主页作品有哪几种排列？</dt><dd>五种：一排二（默认）、大图一排一、瀑布流、大图+瀑布、一排三。主页作品墙和单组作品的详情页各设各的，可以不一样。</dd><dt>作品墙排列在哪里设置？</dt><dd>作品 → 管理 → 主页排列，选完即存、随时换。单组作品点开后的看图排版，在作品编辑页「展示排列」里单独设。</dd><dt>置顶的作品会被放大成头图吗？</dt><dd>不会。2026 年 12 月顾客主页改版后，置顶只负责把作品排到最前，不再放大成头图。想要头图效果用「大图+瀑布」：它的第一组作品就是头图。</dd><dt>瀑布流和一排二有什么区别？</dt><dd>一排二是固定比例的两列格子，整齐，但横版封面会被裁；瀑布流左右两列按原图比例高低错落，横竖版都完整，代价是边缘不那么齐。竖版为主选一排二，横竖混杂选瀑布流。</dd><dt>换排列对访客和预约有影响吗？</dt><dd>影响的是浏览观感：封面裁切、一屏密度、大图效果都跟着变；作品内容、标签、专辑、档期与预约都不受影响，随时换得回来。</dd><dt>作品很多、怕主页太长加载慢怎么办？</dt><dd>2026 年 12 月版本对作品多的店做过优化：超过 18 套分批渲染、切 tab 先画当前屏。排列照选，速度的事交给版本；真在意首屏观感，把最拿手的几组置顶或用大图+瀑布做头图。</dd></dl>
+    </div>
+  </section>
+  <section class="blk" id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <h2>五分钟，换个门面</h2>
+        <p>独立小铺是给按档期接单的摄影师、化妆师用的微信小程序：作品集、价目、档期日历装进一个页面，客户看作品、挑日子、发预约。主页五种排列随时换、免费版就能用——微信搜「独立小铺」换一个试试。</p>
+        <a class="btn" href="./">了解独立小铺 →</a>
+      </div>
+      <!-- conv:card:guide-cta --><div class="conv-box"><div class="conv" data-pg="guide-cta"><div class="conv-m"><div class="conv-t">打开小程序，免费开张</div><div class="conv-s">不用下载 App · 免费版就能开店接预约</div><a class="conv-btn" data-conv-launch data-pg="guide-cta" href="weixin://dl/business/?appid=wx38200b62848b76c5&amp;path=pages/home/home&amp;query=scene%3Dsrc%3Dweb_launch">一键打开微信小程序</a><button type="button" class="conv-link" data-conv-copy data-pg="guide-cta">没自动打开？复制名字，去微信搜</button><div class="conv-alt">或保存下面的小程序码，到微信「扫一扫」里点「相册」识别</div><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，可长按保存"></div><div class="conv-w"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码"><div class="conv-t">长按识别小程序码</div><div class="conv-s">直接进入独立小铺</div></div><div class="conv-p"><img class="conv-qr" src="https://cdn.qiongren.online/dolee/intro/assets/qrcode_index_na.jpg" alt="独立小铺微信小程序码，微信扫码直接进入"><div class="conv-t">微信扫码，直接进入小程序<br>也可以在微信「搜一搜」里搜「独立小铺」</div></div></div></div><!-- /conv:card:guide-cta -->
+      <div class="back-links">
+        <a href="manual.html">← 用户手册：10 分钟开张指南</a>
+        <a href="compare.html">← 承接门面选型对比</a>
+        <a href="cases.html">← 四家真实样板小铺案例</a>
+        <a href="guide.html">← 接单指南：独立摄影师怎么在网上接单（2026 实操版）</a>
+        <a href="guide-makeup.html">← 接单指南：化妆师怎么在微信里接约妆？作品集+价目+档期的免费搭法</a>
+        <a href="guide-free-portfolio.html">← 接单指南：不花一分钱，摄影师怎么做微信作品集和预约主页</a>
+        <a href="guide-choose.html">← 接单指南：摄影师接单小程序怎么选？免费版和年费版差在哪</a>
+        <a href="guide-booking.html">← 接单指南：约拍档期怎么排才不撞期？摄影师、化妆师的档期设置指南</a>
+        <a href="guide-cities.html">← 接单指南：小城市摄影师怎么接单？非一线城市网上接单的实操与数据</a>
+        <a href="guide-themes.html">← 接单指南：独立小铺主页风格怎么换？四套主题与邀请送会员玩法</a>
+        <a href="guide-works-count.html">← 接单指南：作品集要放多少组作品？882 家小铺的数据与排布建议</a>
+        <a href="guide-pricing.html">← 接单指南：作品集怎么标价？953 家小铺里，作品上挂着价签的只有 13 家</a>
+        <a href="guide-pet.html">← 接单指南：宠物摄影师怎么接预约？把该问的提前问完</a>
+        <a href="guide-free-options.html">← 接单指南：不花钱做作品集：哪些工具有免费版</a>
+        <a href="guide-booking-fields.html">← 接单指南：预约字段怎么设？让顾客一次填齐，你不用再追问</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-rule"></div>
+    <div class="links">
+      <a href="https://beian.miit.gov.cn/" rel="nofollow" target="_blank" rel="noopener">浙ICP备2023041446号-3</a>
+      <span class="sep">|</span>
+      <a href="https://beian.mps.gov.cn/#/query/webSearch?code=33012702000538" rel="nofollow" target="_blank" rel="noopener">浙公网安备 33012702000538号</a>
+    </div>
+    <div class="cp">独立小铺 · 服务业独立职业者的作品集与档期预约微信小程序 · © 2026 杭州微铺科技</div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "作品墙五种排列怎么选？独立小铺主页排版指南",
+  "datePublished": "2027-01-01",
+  "dateModified": "2027-01-01",
+  "url": "https://dolee.cn/intro/guide-layout.html",
+  "publisher": { "@type": "Organization", "name": "杭州微铺科技" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "独立小铺主页作品有哪几种排列？", "acceptedAnswer": { "@type": "Answer", "text": "五种：一排二（默认）、大图一排一、瀑布流、大图+瀑布、一排三。主页作品墙和单组作品的详情页各设各的，可以不一样。" } },
+    { "@type": "Question", "name": "作品墙排列在哪里设置？", "acceptedAnswer": { "@type": "Answer", "text": "作品 → 管理 → 主页排列，选完即存、随时换。单组作品点开后的看图排版，在作品编辑页「展示排列」里单独设。" } },
+    { "@type": "Question", "name": "置顶的作品会被放大成头图吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。2026 年 12 月顾客主页改版后，置顶只负责把作品排到最前，不再放大成头图。想要头图效果用「大图+瀑布」：它的第一组作品就是头图。" } },
+    { "@type": "Question", "name": "瀑布流和一排二有什么区别？", "acceptedAnswer": { "@type": "Answer", "text": "一排二是固定比例的两列格子，整齐，但横版封面会被裁；瀑布流左右两列按原图比例高低错落，横竖版都完整，代价是边缘不那么齐。竖版为主选一排二，横竖混杂选瀑布流。" } },
+    { "@type": "Question", "name": "换排列对访客和预约有影响吗？", "acceptedAnswer": { "@type": "Answer", "text": "影响的是浏览观感：封面裁切、一屏密度、大图效果都跟着变；作品内容、标签、专辑、档期与预约都不受影响，随时换得回来。" } },
+    { "@type": "Question", "name": "作品很多、怕主页太长加载慢怎么办？", "acceptedAnswer": { "@type": "Answer", "text": "2026 年 12 月版本对作品多的店做过优化：超过 18 套分批渲染、切 tab 先画当前屏。排列照选，速度的事交给版本；真在意首屏观感，把最拿手的几组置顶或用大图+瀑布做头图。" } }
+  ]
+}
+</script>
+</body>
+</html>
