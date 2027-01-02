@@ -14,7 +14,7 @@
 | 用户手册 | [/intro/manual.html](https://dolee.cn/intro/manual.html) | 2026-12-05 重组版：先看「搭出来长这样」（7 张真实界面效果图切换 + 同一组作品主页排版对比（默认排法之外还能换 5 种））→ 10 分钟开张四步 → 「我想……」6 组 22 条设置配方 + 3 个顺手小工具（电脑端全展开；手机端收起成 6 行目录，搜索和页内链接会自动展开）→ 掌柜们最常问的 28 问（带 FAQPage 结构化数据）→ 顾客指南与免费/会员对照；保留站内即时搜索与掌柜/顾客角色筛选 |
 | 选型对比 | [/intro/compare.html](https://dolee.cn/intro/compare.html) | 自建网站 / 入驻平台 / 小程序工具三条路的成本与取舍，另有「多工具拼凑 vs 一体化」专节 |
 | 真实案例 | [/intro/cases.html](https://dolee.cn/intro/cases.html) | 四位在用样板掌柜的小铺案例，支持网页端在线预览与扫码进店 |
-| 接单指南 | [/intro/guide.html](https://dolee.cn/intro/guide.html) 等 13 篇 | 按人群与场景写的实操指南（清单见下方「接单指南」），每篇带 FAQPage 结构化数据，数字只用平台汇总统计 |
+| 接单指南 | [/intro/guide.html](https://dolee.cn/intro/guide.html) 等 14 篇 | 按人群与场景写的实操指南（清单见下方「接单指南」），每篇带 FAQPage 结构化数据，数字只用平台汇总统计 |
 | 同城小铺 | [/intro/city/](https://dolee.cn/intro/city/) | 50 个城市的摄影师·化妆师作品集导航，每城只收录 ≥3 家开了公开作品的店 |
 | 掌柜店页 | /intro/shop/`<uid>`/ | 450 个开了公开作品的掌柜的纯静态页，每天 05:00 从生产库只读导出重建（`tools/export_shops_all.js` → `tools/gen_city_pages.js`） |
 | 更新日志 | [/intro/changelog.html](https://dolee.cn/intro/changelog.html) | 逐条发版记录，如实区分正式版与体验版 |
@@ -36,6 +36,7 @@
 11. [不花钱做作品集：哪些工具有免费版](https://dolee.cn/intro/guide-free-options.html) — 8 款常被搜到的工具免费版各卡在哪（额度取自各官网），长期免费版和到期的试用怎么分，什么人免费版就够
 12. [预约字段怎么设？让顾客一次填齐，你不用再追问](https://dolee.cn/intro/guide-booking-fields.html) — 最多 10 项，单行 / 多行 / 图片 / 选项四种类型各问各的事，必填只给缺了没法拍的项，改字段不影响已提交的预约
 13. [作品墙五种排列怎么选？独立小铺主页排版指南](https://dolee.cn/intro/guide-layout.html) — 主页五种排列各是什么样、在「作品 → 管理 → 主页排列」随时换；封面以横版为主还是竖版为主，决定选哪种；置顶、拖动排序怎么配合
+14. [儿童亲子摄影怎么接预约？预约设置的做法](https://dolee.cn/intro/guide-kids.html) — 档期按场次配、预约字段让家长一次填齐（附可照抄的五项清单）、时间限制挡临时单、改期规则写进服务约定，确认到拍摄当天的链路
 
 完整清单（含新发布的篇目）见 [sitemap.xml](https://dolee.cn/sitemap.xml) 与 [llms.txt](https://dolee.cn/llms.txt)。
 
